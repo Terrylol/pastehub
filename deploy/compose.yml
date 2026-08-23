@@ -72,7 +72,7 @@ services:
       - seaweedfs-data:/data
       - ./seaweedfs-entrypoint.sh:/etc/seaweedfs/entrypoint.sh:ro
     healthcheck:
-      test: ["CMD-SHELL", "wget -q --spider http://localhost:8333/ || exit 1"]
+      test: ["CMD-SHELL", "nc -z localhost 8333"]
       interval: 5s
       timeout: 3s
       retries: 20
