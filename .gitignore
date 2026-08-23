@@ -9,3 +9,7 @@ backend/target/
 
 # Local runtime data
 infra/data/
+
+# Deployment secrets
+.env
+deploy/.env

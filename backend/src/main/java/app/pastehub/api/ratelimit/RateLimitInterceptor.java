@@ -25,6 +25,8 @@ public class RateLimitInterceptor implements HandlerInterceptor {
     private String clientIp(HttpServletRequest request) {
         String remote = request.getRemoteAddr();
         if (!trustedProxies.isBlank() && java.util.Arrays.stream(trustedProxies.split(",")).map(String::trim).anyMatch(remote::equals)) {
+            String connectingIp = request.getHeader("CF-Connecting-IP");
+            if (connectingIp != null && !connectingIp.isBlank()) return connectingIp.trim();
             String forwarded = request.getHeader("X-Forwarded-For"); if (forwarded != null && !forwarded.isBlank()) return forwarded.split(",")[0].trim();
         }
         return remote;

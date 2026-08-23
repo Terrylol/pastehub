@@ -1,0 +1,106 @@
+services:
+  app:
+    build:
+      context: ..
+      dockerfile: Dockerfile
+    environment:
+      SPRING_PROFILES_ACTIVE: prod
+      PASTEHUB_DB_URL: jdbc:mysql://mysql:3306/pastehub?useUnicode=true&characterEncoding=utf8&serverTimezone=UTC
+      PASTEHUB_DB_USERNAME: pastehub
+      PASTEHUB_DB_PASSWORD: ${MYSQL_PASSWORD:?set MYSQL_PASSWORD in .env}
+      PASTEHUB_REDIS_HOST: redis
+      PASTEHUB_RATE_LIMIT_ENABLED: "true"
+      PASTEHUB_TRUSTED_PROXIES: 172.30.0.5
+      PASTEHUB_S3_ENDPOINT: ${PASTEHUB_S3_ENDPOINT:?set PASTEHUB_S3_ENDPOINT in .env}
+      PASTEHUB_S3_ACCESS_KEY: ${S3_ACCESS_KEY:?set S3_ACCESS_KEY in .env}
+      PASTEHUB_S3_SECRET_KEY: ${S3_SECRET_KEY:?set S3_SECRET_KEY in .env}
+      PASTEHUB_S3_BUCKET: pastehub
+    depends_on:
+      mysql:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+      seaweedfs:
+        condition: service_healthy
+    restart: unless-stopped
+    networks:
+      internal:
+        ipv4_address: 172.30.0.10
+
+  mysql:
+    image: mysql:8.4.7
+    environment:
+      MYSQL_DATABASE: pastehub
+      MYSQL_USER: pastehub
+      MYSQL_PASSWORD: ${MYSQL_PASSWORD:?set MYSQL_PASSWORD in .env}
+      MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD:?set MYSQL_ROOT_PASSWORD in .env}
+    volumes:
+      - mysql-data:/var/lib/mysql
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost", "-upastehub", "-p${MYSQL_PASSWORD}"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+    restart: unless-stopped
+    networks:
+      internal:
+        ipv4_address: 172.30.0.20
+
+  redis:
+    image: redis:7.4.2-alpine
+    command: redis-server --appendonly yes
+    volumes:
+      - redis-data:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+    restart: unless-stopped
+    networks:
+      internal:
+        ipv4_address: 172.30.0.30
+
+  seaweedfs:
+    image: chrislusf/seaweedfs:3.97
+    entrypoint: ["sh", "/etc/seaweedfs/entrypoint.sh"]
+    environment:
+      S3_ACCESS_KEY: ${S3_ACCESS_KEY:?set S3_ACCESS_KEY in .env}
+      S3_SECRET_KEY: ${S3_SECRET_KEY:?set S3_SECRET_KEY in .env}
+      S3_ALLOWED_ORIGIN: ${APP_ORIGIN:?set APP_ORIGIN in .env}
+    volumes:
+      - seaweedfs-data:/data
+      - ./seaweedfs-entrypoint.sh:/etc/seaweedfs/entrypoint.sh:ro
+    healthcheck:
+      test: ["CMD-SHELL", "wget -q --spider http://localhost:8333/ || exit 1"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+    restart: unless-stopped
+    networks:
+      internal:
+        ipv4_address: 172.30.0.40
+
+  cloudflared:
+    image: cloudflare/cloudflared:2026.8.1
+    command: tunnel --no-autoupdate run --token ${CLOUDFLARE_TUNNEL_TOKEN:?set CLOUDFLARE_TUNNEL_TOKEN in .env}
+    depends_on:
+      app:
+        condition: service_started
+      seaweedfs:
+        condition: service_healthy
+    restart: unless-stopped
+    networks:
+      internal:
+        ipv4_address: 172.30.0.5
+
+volumes:
+  mysql-data:
+  redis-data:
+  seaweedfs-data:
+
+networks:
+  internal:
+    ipam:
+      config:
+        - subnet: 172.30.0.0/24
