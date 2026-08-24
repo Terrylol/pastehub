@@ -1,0 +1,11 @@
+.result-meta {
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.result-meta > span {
+  width: 100%;
+  color: #1769e0;
+  font: 600 clamp(34px, 6vw, 58px) / 1 'DM Mono', monospace;
+  letter-spacing: -0.06em;
+}
