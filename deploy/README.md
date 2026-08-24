@@ -42,6 +42,12 @@
 docker compose --env-file .env -f compose.yml up -d --force-recreate seaweedfs
 ```
 
+## 搜索收录验证
+
+- `https://paste.defu5.top/robots.txt` 会指向只包含首页的 `https://paste.defu5.top/sitemap.xml`；临时取件页、创建结果页和 API 会返回 `X-Robots-Tag: noindex, nofollow, nosnippet`，不会被设计为可收录页面。
+- 在 Google Search Console 添加 `defu5.top` 的 Domain Property，完成 DNS 验证后提交 `https://paste.defu5.top/sitemap.xml`。
+- 每次部署后，可检查首页 HTML 是否包含 canonical 与 Open Graph 元信息，并检查 `/t/example` 响应中是否包含上述 `X-Robots-Tag`。
+
 ## 备份、升级与回滚
 
 - 备份前先停止写入，使用 Docker volume backup 工具或宿主机备份系统保存 `mysql-data` 与 `seaweedfs-data` 两个卷；两者都不可缺失。

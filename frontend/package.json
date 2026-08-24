@@ -6,6 +6,7 @@
   "scripts": {
     "dev": "vite",
     "build": "vue-tsc -b && vite build",
+    "test:seo": "node scripts/verify-seo.mjs",
     "preview": "vite preview"
   },
   "dependencies": {
