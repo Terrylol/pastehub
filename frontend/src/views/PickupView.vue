@@ -166,7 +166,17 @@ onBeforeUnmount(() => {
       <p v-if="loading" class="result-loading">{{ tr('Loading…', '加载中…') }}</p>
       <template v-else>
         <h1>{{ tr('Received.', '已收到。') }}</h1>
-        <article class="received-details">
+        <div v-if="needsExplicitOpen" class="sealed">
+          <div class="veil">
+            <button data-testid="open-once" :disabled="opening" @click="open">
+              <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="10" width="14" height="11" rx="3"/><path d="M8 10V7a4 4 0 0 1 8 0v3M12 14v3"/></svg>
+              {{ opening ? tr('Loading…', '加载中…') : tr('Open once', '点击查看') }}
+            </button>
+          </div>
+          <p>{{ tr('This transfer can only be opened once.', '仅可查看一次，刷新或离开后无法再次打开。') }}</p>
+          <span data-testid="countdown" class="countdown">{{ tr('Expires in', '剩余') }} {{ countdown }}</span>
+        </div>
+        <article v-else class="received-details" :class="{ revealed: once }">
           <img
             v-if="imageUrl"
             data-testid="image"
@@ -186,18 +196,19 @@ onBeforeUnmount(() => {
               {{ tr('Copy', '复制') }}
             </button>
           </div>
-          <span data-testid="copy-feedback" class="copy-feedback">{{ copyFeedback }}</span>
+          <span data-testid="copy-feedback" class="copy-feedback" role="status">{{ copyFeedback }}</span>
         </article>
+        <button v-if="!needsExplicitOpen" class="new-transfer" @click="goHome">{{ tr('Create a new delivery', '创建新的投递') }} →</button>
       </template>
     </template>
 
-    <div v-if="needsExplicitOpen" class="result-actions">
-      <button data-testid="open-once" :disabled="opening" class="quiet-action" @click="open">
-        {{ tr('Open once', '打开一次') }}
-      </button>
-    </div>
-    <p v-if="needsExplicitOpen" class="result-loading">
-      {{ tr('This transfer can only be opened once.', '这条投递只能打开一次。') }}
-    </p>
   </section>
 </template>
+<style scoped>
+.sealed{width:min(480px,100%);margin:20px auto;text-align:center;color:#526781;font-size:14px}
+.veil{position:relative;isolation:isolate;overflow:hidden;display:grid;place-items:center;min-height:210px;background:linear-gradient(145deg,#f5faff,#e5eeff);border:1px solid #d4e3fa;border-radius:22px}
+.veil:before{content:'';position:absolute;inset:30px 12%;background:repeating-linear-gradient(#819ec2 0 9px,transparent 9px 28px);filter:blur(6px);opacity:.5;z-index:-1}
+.veil button{display:flex;align-items:center;gap:10px;padding:17px 32px;color:white;background:#145ed7;box-shadow:0 8px 24px #135ac533;border:none;border-radius:15px;font:600 18px system-ui;cursor:pointer}
+.veil button:hover{background:#104eb5}.veil button:disabled{opacity:.7;cursor:wait}
+@media(prefers-reduced-motion:no-preference){.revealed{animation:reveal .28s ease-out}@keyframes reveal{from{opacity:.25;filter:blur(6px)}}}
+</style>

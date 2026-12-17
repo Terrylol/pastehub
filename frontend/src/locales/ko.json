@@ -56,5 +56,11 @@
   "Online Clipboard for Sharing Text and Images Across Devices": "기기 간 텍스트와 이미지 공유를 위한 온라인 클립보드",
   "Share text and images without an account. Expires in 10 minutes.": "로그인 없이 텍스트와 이미지를 공유하세요. 10분 후 만료됩니다.",
   "Guides": "가이드",
-  "Guides for moving text and images.": "텍스트와 이미지를 기기 간에 옮기는 가이드."
+  "Guides for moving text and images.": "텍스트와 이미지를 기기 간에 옮기는 가이드.",
+  "Chrome extension": "Chrome 확장 프로그램",
+  "or": "또는",
+  "Share": "공유",
+  "Menu": "메뉴",
+  "Scan or enter the code on another device.": "다른 기기에서 스캔하거나 코드를 입력하세요.",
+  "Userscript": "유저스크립트"
 }

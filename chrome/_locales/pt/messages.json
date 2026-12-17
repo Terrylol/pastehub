@@ -1,0 +1,137 @@
+{
+ "extName": {
+  "message": "PasteHub"
+ },
+ "extDescription": {
+  "message": "Envie texto, links e imagens pelo navegador e receba em outro dispositivo com um QR ou um código de seis caracteres."
+ },
+ "popupTitle": {
+  "message": "PasteHub"
+ },
+ "brandName": {
+  "message": "PasteHub"
+ },
+ "brandTag": {
+  "message": "PasteHub"
+ },
+ "navSend": {
+  "message": "Enviar"
+ },
+ "navReceive": {
+  "message": "Receber"
+ },
+ "editorPlaceholder": {
+  "message": "Cole texto, uma imagem ou um link…"
+ },
+ "previewAlt": {
+  "message": "Imagem para enviar"
+ },
+ "removeImage": {
+  "message": "Remover imagem"
+ },
+ "currentPage": {
+  "message": "↗ Página atual"
+ },
+ "addImage": {
+  "message": "＋ Imagem"
+ },
+ "captureArea": {
+  "message": "Capturar área visível"
+ },
+ "onceOnly": {
+  "message": "Receber uma única vez"
+ },
+ "validFor": {
+  "message": "Válido por 10 minutos"
+ },
+ "sendNow": {
+  "message": "Enviar agora →"
+ },
+ "uploadNotice": {
+  "message": "O conteúdo é enviado ao servidor do PasteHub após a confirmação. Não há criptografia ponta a ponta."
+ },
+ "qrAlt": {
+  "message": "QR code de recebimento"
+ },
+ "copyCode": {
+  "message": "Copiar código"
+ },
+ "copyLink": {
+  "message": "Copiar link"
+ },
+ "sendAgain": {
+  "message": "Enviar outro"
+ },
+ "pickupHeading": {
+  "message": "Digite o código de 6 caracteres"
+ },
+ "openPickup": {
+  "message": "Abrir página de recebimento →"
+ },
+ "pickupNotice": {
+  "message": "Veja o conteúdo no site do PasteHub. Sem login."
+ },
+ "privacyLink": {
+  "message": "Privacidade"
+ },
+ "openSite": {
+  "message": "Abrir site ↗"
+ },
+ "menuSend": {
+  "message": "Enviar com o PasteHub…"
+ },
+ "errImageType": {
+  "message": "Escolha uma imagem PNG, JPEG ou WebP com menos de 10 MB"
+ },
+ "errNotWebPage": {
+  "message": "Abra a extensão em uma página web normal"
+ },
+ "errCapture": {
+  "message": "Não é possível capturar esta página; cole uma imagem"
+ },
+ "statusWorking": {
+  "message": "Processando, não feche…"
+ },
+ "errInvalid": {
+  "message": "Código inválido ou expirado"
+ },
+ "errGone": {
+  "message": "Esta transferência não está mais disponível"
+ },
+ "errRate": {
+  "message": "Muitas solicitações; tente novamente mais tarde"
+ },
+ "errInput": {
+  "message": "Verifique o que você digitou"
+ },
+ "errTooLarge": {
+  "message": "Conteúdo muito grande"
+ },
+ "errGeneric": {
+  "message": "Falhou; verifique sua conexão e tente de novo"
+ },
+ "errCopy": {
+  "message": "Falha ao copiar; copie o código manualmente"
+ },
+ "copied": {
+  "message": "Copiado"
+ },
+ "expires": {
+  "message": "Escaneie para receber · expira às $1",
+  "placeholders": {
+   "time": {
+    "content": "$1",
+    "example": "12:30"
+   }
+  }
+ },
+ "expiresOnce": {
+  "message": "Receber uma única vez"
+ },
+ "expiredNotice": {
+  "message": "O código de recebimento expirou"
+ },
+ "siteLang": {
+  "message": "pt"
+ }
+}

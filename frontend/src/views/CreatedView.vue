@@ -22,6 +22,13 @@ const router = useRouter()
 const transfer = ref(readStoredTransfer(props.id))
 const kind = ref<TransferKind>(storedTransferKind(props.id) ?? 'text')
 const qr = ref('')
+const left = ref(600)
+const canShare = typeof navigator.share === 'function'
+async function share() {
+  if (!transfer.value || sharingLocked.value || expired.value) return
+  try { await navigator.share({ url: transfer.value.pickupUrl }) }
+  catch (e) { if (!(e instanceof DOMException && e.name === 'AbortError')) await copyText(transfer.value.pickupUrl) }
+}
 const countdown = ref('')
 const copyFeedback = ref('')
 const opened = ref(false)
@@ -49,6 +56,7 @@ function stopTimers() {
 function tick() {
   if (!transfer.value) return
   const remaining = Math.ceil((new Date(transfer.value.expiresAt).getTime() - Date.now()) / 1000)
+  left.value = Math.max(0, remaining)
   if (remaining <= 0) {
     countdown.value = tr('Expired', '已过期')
     expired.value = true
@@ -145,7 +153,8 @@ onBeforeUnmount(() => {
 
 <template>
   <section class="result-minimal">
-    <h1>{{ tr('Sent.', '已发送。') }}</h1>
+    <h1 class="success"><svg class="glyph" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></svg>{{ tr('Sent.', '已发送。') }}</h1>
+    <p class="hint">{{ tr('Scan or enter the code on another device.', '在另一台设备上扫码或输入取件码。') }}</p>
     <article v-if="transfer" class="sent-details">
       <img
         v-if="qr"
@@ -155,11 +164,11 @@ onBeforeUnmount(() => {
         :alt="tr('Pickup QR code', '取件二维码')"
       />
       <strong data-testid="code" class="result-code">{{ transfer.code }}</strong>
-      <p v-if="!sharingLocked" aria-live="polite">{{ opened ? tr('Picked up', '已提取') : tr('Waiting for pickup', '等待提取') }}</p>
+      <p class="state" :class="{ opened }" v-if="!sharingLocked && !expired" aria-live="polite">{{ opened ? tr('Picked up', '已提取') : tr('Waiting for pickup', '等待提取') }}</p>
       <p v-if="sharingLocked" data-testid="opened-notice" class="result-notice">
         {{ tr('This one-time transfer has already been opened.', '这条一次性投递已经被打开过了。') }}
       </p>
-      <div class="result-meta">
+      <div class="result-meta"><progress aria-hidden="true" max="600" :value="left"/>
         <span data-testid="countdown" class="countdown">{{ tr('Expires in', '剩余') }} {{ countdown }}</span>
       </div>
       <div class="result-actions">
@@ -179,6 +188,8 @@ onBeforeUnmount(() => {
         >
           {{ tr('Copy code', '复制码') }}
         </button>
+        <button v-if="canShare" class="quiet-action" :disabled="sharingLocked || expired" @click="share">{{ tr('Share','分享') }}</button>
+        </div><div class="secondary">
         <button data-testid="send-again" class="quiet-action" :disabled="deleting" @click="sendAgain">
           {{ tr('Create a new delivery', '创建新的投递') }}
         </button>
@@ -187,7 +198,7 @@ onBeforeUnmount(() => {
         </button>
       </div>
       <p v-if="error" data-testid="delete-error" class="result-error">{{ error }}</p>
-      <span data-testid="copy-feedback" class="copy-feedback">{{ copyFeedback }}</span>
+      <span data-testid="copy-feedback" class="copy-feedback" role="status">{{ copyFeedback }}</span>
     </article>
   </section>
 </template>

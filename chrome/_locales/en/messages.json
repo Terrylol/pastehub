@@ -1,0 +1,137 @@
+{
+ "extName": {
+  "message": "PasteHub"
+ },
+ "extDescription": {
+  "message": "Send text, links and images from your browser and pick them up on another device with a QR or six-character code."
+ },
+ "popupTitle": {
+  "message": "PasteHub"
+ },
+ "brandName": {
+  "message": "PasteHub"
+ },
+ "brandTag": {
+  "message": "PasteHub"
+ },
+ "navSend": {
+  "message": "Send"
+ },
+ "navReceive": {
+  "message": "Pick up"
+ },
+ "editorPlaceholder": {
+  "message": "Paste text, an image or a link…"
+ },
+ "previewAlt": {
+  "message": "Image to send"
+ },
+ "removeImage": {
+  "message": "Remove image"
+ },
+ "currentPage": {
+  "message": "↗ Current page"
+ },
+ "addImage": {
+  "message": "＋ Image"
+ },
+ "captureArea": {
+  "message": "Capture visible area"
+ },
+ "onceOnly": {
+  "message": "One pickup only"
+ },
+ "validFor": {
+  "message": "Valid for 10 minutes"
+ },
+ "sendNow": {
+  "message": "Send now →"
+ },
+ "uploadNotice": {
+  "message": "Content is uploaded to the PasteHub server after you confirm. Not end-to-end encrypted."
+ },
+ "qrAlt": {
+  "message": "Pickup QR code"
+ },
+ "copyCode": {
+  "message": "Copy pickup code"
+ },
+ "copyLink": {
+  "message": "Copy link"
+ },
+ "sendAgain": {
+  "message": "Send another"
+ },
+ "pickupHeading": {
+  "message": "Enter the 6-character code"
+ },
+ "openPickup": {
+  "message": "Open pickup page →"
+ },
+ "pickupNotice": {
+  "message": "View the content on the PasteHub website. No sign-in needed."
+ },
+ "privacyLink": {
+  "message": "Privacy"
+ },
+ "openSite": {
+  "message": "Open website ↗"
+ },
+ "menuSend": {
+  "message": "Send with PasteHub…"
+ },
+ "errImageType": {
+  "message": "Choose a PNG, JPEG or WebP image under 10 MB"
+ },
+ "errNotWebPage": {
+  "message": "Open the extension on a normal web page"
+ },
+ "errCapture": {
+  "message": "Cannot capture this page — paste an image instead"
+ },
+ "statusWorking": {
+  "message": "Working, please keep this open…"
+ },
+ "errInvalid": {
+  "message": "Code is invalid or expired"
+ },
+ "errGone": {
+  "message": "This transfer is no longer available"
+ },
+ "errRate": {
+  "message": "Too many requests — try again later"
+ },
+ "errInput": {
+  "message": "Please check your input"
+ },
+ "errTooLarge": {
+  "message": "Content is too large"
+ },
+ "errGeneric": {
+  "message": "Something failed — check your network and try again"
+ },
+ "errCopy": {
+  "message": "Copy failed — copy the code manually"
+ },
+ "copied": {
+  "message": "Copied"
+ },
+ "expires": {
+  "message": "Scan to pick up · expires $1",
+  "placeholders": {
+   "time": {
+    "content": "$1",
+    "example": "12:30"
+   }
+  }
+ },
+ "expiresOnce": {
+  "message": "One pickup only"
+ },
+ "expiredNotice": {
+  "message": "The pickup code has expired"
+ },
+ "siteLang": {
+  "message": "en"
+ }
+}

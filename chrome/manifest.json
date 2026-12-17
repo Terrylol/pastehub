@@ -1,0 +1,8 @@
+{
+ "manifest_version":3,"minimum_chrome_version":"127","name":"__MSG_extName__","description":"__MSG_extDescription__",
+ "version":"1.1.0","default_locale":"en",
+ "icons":{"16":"16.png","32":"32.png","48":"48.png","128":"128.png"},
+ "action":{"default_popup":"popup.html"},"background":{"service_worker":"worker.js"},
+ "permissions":["activeTab","contextMenus","storage"],"host_permissions":["https://www.defu5.top/*"],
+ "commands":{"_execute_action":{"suggested_key":{"default":"Alt+Shift+P"}}}
+}

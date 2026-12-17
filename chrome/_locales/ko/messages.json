@@ -1,0 +1,137 @@
+{
+ "extName": {
+  "message": "PasteHub"
+ },
+ "extDescription": {
+  "message": "브라우저에서 텍스트, 링크, 이미지를 보내고 QR 코드나 6자리 코드로 다른 기기에서 받으세요."
+ },
+ "popupTitle": {
+  "message": "PasteHub"
+ },
+ "brandName": {
+  "message": "PasteHub"
+ },
+ "brandTag": {
+  "message": "PasteHub"
+ },
+ "navSend": {
+  "message": "보내기"
+ },
+ "navReceive": {
+  "message": "받기"
+ },
+ "editorPlaceholder": {
+  "message": "텍스트, 이미지 또는 링크를 붙여넣으세요…"
+ },
+ "previewAlt": {
+  "message": "보낼 이미지"
+ },
+ "removeImage": {
+  "message": "이미지 삭제"
+ },
+ "currentPage": {
+  "message": "↗ 현재 페이지"
+ },
+ "addImage": {
+  "message": "＋ 이미지"
+ },
+ "captureArea": {
+  "message": "화면 캡처"
+ },
+ "onceOnly": {
+  "message": "한 번만 받기"
+ },
+ "validFor": {
+  "message": "10분 동안 유효"
+ },
+ "sendNow": {
+  "message": "지금 보내기 →"
+ },
+ "uploadNotice": {
+  "message": "확인 후 PasteHub 서버로 업로드됩니다. 종단 간 암호화는 아닙니다."
+ },
+ "qrAlt": {
+  "message": "수령 QR 코드"
+ },
+ "copyCode": {
+  "message": "수령 코드 복사"
+ },
+ "copyLink": {
+  "message": "링크 복사"
+ },
+ "sendAgain": {
+  "message": "계속 보내기"
+ },
+ "pickupHeading": {
+  "message": "6자리 수령 코드 입력"
+ },
+ "openPickup": {
+  "message": "수령 페이지 열기 →"
+ },
+ "pickupNotice": {
+  "message": "PasteHub 사이트에서 내용을 확인하세요. 로그인이 필요 없습니다."
+ },
+ "privacyLink": {
+  "message": "개인정보"
+ },
+ "openSite": {
+  "message": "웹사이트 열기 ↗"
+ },
+ "menuSend": {
+  "message": "PasteHub로 보내기…"
+ },
+ "errImageType": {
+  "message": "10 MB 이하의 PNG, JPEG, WebP 이미지를 선택하세요"
+ },
+ "errNotWebPage": {
+  "message": "일반 웹페이지에서 확장 프로그램을 열어 주세요"
+ },
+ "errCapture": {
+  "message": "이 페이지는 캡처할 수 없습니다. 이미지를 붙여넣으세요"
+ },
+ "statusWorking": {
+  "message": "처리 중입니다. 창을 닫지 마세요…"
+ },
+ "errInvalid": {
+  "message": "수령 코드가 잘못되었거나 만료되었습니다"
+ },
+ "errGone": {
+  "message": "이 전송은 더 이상 사용할 수 없습니다"
+ },
+ "errRate": {
+  "message": "요청이 너무 많습니다. 잠시 후 다시 시도하세요"
+ },
+ "errInput": {
+  "message": "입력 내용을 확인하세요"
+ },
+ "errTooLarge": {
+  "message": "내용이 너무 큽니다"
+ },
+ "errGeneric": {
+  "message": "실패했습니다. 네트워크를 확인한 뒤 다시 시도하세요"
+ },
+ "errCopy": {
+  "message": "복사하지 못했습니다. 코드를 직접 복사하세요"
+ },
+ "copied": {
+  "message": "복사됨"
+ },
+ "expires": {
+  "message": "스캔해서 받기 · 만료 $1",
+  "placeholders": {
+   "time": {
+    "content": "$1",
+    "example": "12:30"
+   }
+  }
+ },
+ "expiresOnce": {
+  "message": "한 번만 받기"
+ },
+ "expiredNotice": {
+  "message": "수령 코드가 만료되었습니다"
+ },
+ "siteLang": {
+  "message": "ko"
+ }
+}

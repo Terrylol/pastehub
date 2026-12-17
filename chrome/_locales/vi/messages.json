@@ -1,0 +1,137 @@
+{
+ "extName": {
+  "message": "PasteHub"
+ },
+ "extDescription": {
+  "message": "Gửi văn bản, liên kết và hình ảnh ngay trong trình duyệt, rồi nhận ở thiết bị khác bằng mã QR hoặc mã 6 ký tự."
+ },
+ "popupTitle": {
+  "message": "PasteHub"
+ },
+ "brandName": {
+  "message": "PasteHub"
+ },
+ "brandTag": {
+  "message": "PasteHub"
+ },
+ "navSend": {
+  "message": "Gửi"
+ },
+ "navReceive": {
+  "message": "Nhận"
+ },
+ "editorPlaceholder": {
+  "message": "Dán văn bản, hình ảnh hoặc liên kết…"
+ },
+ "previewAlt": {
+  "message": "Hình ảnh cần gửi"
+ },
+ "removeImage": {
+  "message": "Bỏ hình ảnh"
+ },
+ "currentPage": {
+  "message": "↗ Trang hiện tại"
+ },
+ "addImage": {
+  "message": "＋ Hình ảnh"
+ },
+ "captureArea": {
+  "message": "Chụp vùng đang hiển thị"
+ },
+ "onceOnly": {
+  "message": "Chỉ nhận được một lần"
+ },
+ "validFor": {
+  "message": "Hiệu lực 10 phút"
+ },
+ "sendNow": {
+  "message": "Gửi ngay →"
+ },
+ "uploadNotice": {
+  "message": "Sau khi xác nhận, nội dung được tải lên máy chủ PasteHub. Không mã hóa đầu cuối."
+ },
+ "qrAlt": {
+  "message": "Mã QR nhận"
+ },
+ "copyCode": {
+  "message": "Sao chép mã nhận"
+ },
+ "copyLink": {
+  "message": "Sao chép liên kết"
+ },
+ "sendAgain": {
+  "message": "Gửi tiếp"
+ },
+ "pickupHeading": {
+  "message": "Nhập mã 6 ký tự"
+ },
+ "openPickup": {
+  "message": "Mở trang nhận →"
+ },
+ "pickupNotice": {
+  "message": "Xem nội dung trên trang PasteHub. Không cần đăng nhập."
+ },
+ "privacyLink": {
+  "message": "Quyền riêng tư"
+ },
+ "openSite": {
+  "message": "Mở trang web ↗"
+ },
+ "menuSend": {
+  "message": "Gửi bằng PasteHub…"
+ },
+ "errImageType": {
+  "message": "Chọn ảnh PNG, JPEG hoặc WebP nhỏ hơn 10 MB"
+ },
+ "errNotWebPage": {
+  "message": "Hãy mở tiện ích trên một trang web bình thường"
+ },
+ "errCapture": {
+  "message": "Không thể chụp trang này, hãy dán ảnh"
+ },
+ "statusWorking": {
+  "message": "Đang xử lý, đừng đóng…"
+ },
+ "errInvalid": {
+  "message": "Mã không hợp lệ hoặc đã hết hạn"
+ },
+ "errGone": {
+  "message": "Nội dung chuyển này không còn khả dụng"
+ },
+ "errRate": {
+  "message": "Quá nhiều yêu cầu, hãy thử lại sau"
+ },
+ "errInput": {
+  "message": "Vui lòng kiểm tra nội dung đã nhập"
+ },
+ "errTooLarge": {
+  "message": "Nội dung quá lớn"
+ },
+ "errGeneric": {
+  "message": "Thất bại, hãy kiểm tra mạng rồi thử lại"
+ },
+ "errCopy": {
+  "message": "Sao chép thất bại, hãy tự sao chép mã"
+ },
+ "copied": {
+  "message": "Đã sao chép"
+ },
+ "expires": {
+  "message": "Quét mã để nhận · hết hạn lúc $1",
+  "placeholders": {
+   "time": {
+    "content": "$1",
+    "example": "12:30"
+   }
+  }
+ },
+ "expiresOnce": {
+  "message": "Chỉ nhận được một lần"
+ },
+ "expiredNotice": {
+  "message": "Mã nhận đã hết hạn"
+ },
+ "siteLang": {
+  "message": "vi"
+ }
+}

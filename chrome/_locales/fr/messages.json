@@ -1,0 +1,137 @@
+{
+ "extName": {
+  "message": "PasteHub"
+ },
+ "extDescription": {
+  "message": "Envoyez texte, liens et images depuis le navigateur et récupérez-les sur un autre appareil par QR ou code à 6 caractères."
+ },
+ "popupTitle": {
+  "message": "PasteHub"
+ },
+ "brandName": {
+  "message": "PasteHub"
+ },
+ "brandTag": {
+  "message": "PasteHub"
+ },
+ "navSend": {
+  "message": "Envoyer"
+ },
+ "navReceive": {
+  "message": "Récupérer"
+ },
+ "editorPlaceholder": {
+  "message": "Collez du texte, une image ou un lien…"
+ },
+ "previewAlt": {
+  "message": "Image à envoyer"
+ },
+ "removeImage": {
+  "message": "Retirer l'image"
+ },
+ "currentPage": {
+  "message": "↗ Page actuelle"
+ },
+ "addImage": {
+  "message": "＋ Image"
+ },
+ "captureArea": {
+  "message": "Capturer la zone visible"
+ },
+ "onceOnly": {
+  "message": "Récupération unique"
+ },
+ "validFor": {
+  "message": "Valable 10 minutes"
+ },
+ "sendNow": {
+  "message": "Envoyer →"
+ },
+ "uploadNotice": {
+  "message": "Le contenu est envoyé au serveur PasteHub après confirmation. Ce n’est pas chiffré de bout en bout."
+ },
+ "qrAlt": {
+  "message": "QR code de récupération"
+ },
+ "copyCode": {
+  "message": "Copier le code"
+ },
+ "copyLink": {
+  "message": "Copier le lien"
+ },
+ "sendAgain": {
+  "message": "Envoyer un autre"
+ },
+ "pickupHeading": {
+  "message": "Saisissez le code à 6 caractères"
+ },
+ "openPickup": {
+  "message": "Ouvrir la page de récupération →"
+ },
+ "pickupNotice": {
+  "message": "Consultez le contenu sur le site PasteHub. Aucune connexion requise."
+ },
+ "privacyLink": {
+  "message": "Confidentialité"
+ },
+ "openSite": {
+  "message": "Ouvrir le site ↗"
+ },
+ "menuSend": {
+  "message": "Envoyer avec PasteHub…"
+ },
+ "errImageType": {
+  "message": "Choisissez une image PNG, JPEG ou WebP de moins de 10 Mo"
+ },
+ "errNotWebPage": {
+  "message": "Ouvrez l'extension sur une page web normale"
+ },
+ "errCapture": {
+  "message": "Impossible de capturer cette page, collez une image"
+ },
+ "statusWorking": {
+  "message": "Traitement en cours, ne fermez pas…"
+ },
+ "errInvalid": {
+  "message": "Code invalide ou expiré"
+ },
+ "errGone": {
+  "message": "Ce transfert n'est plus disponible"
+ },
+ "errRate": {
+  "message": "Trop de requêtes, réessayez plus tard"
+ },
+ "errInput": {
+  "message": "Vérifiez votre saisie"
+ },
+ "errTooLarge": {
+  "message": "Contenu trop volumineux"
+ },
+ "errGeneric": {
+  "message": "Échec, vérifiez votre réseau puis réessayez"
+ },
+ "errCopy": {
+  "message": "Échec de la copie, copiez le code manuellement"
+ },
+ "copied": {
+  "message": "Copié"
+ },
+ "expires": {
+  "message": "Scannez pour récupérer · expire à $1",
+  "placeholders": {
+   "time": {
+    "content": "$1",
+    "example": "12:30"
+   }
+  }
+ },
+ "expiresOnce": {
+  "message": "Récupération unique"
+ },
+ "expiredNotice": {
+  "message": "Le code de récupération a expiré"
+ },
+ "siteLang": {
+  "message": "fr"
+ }
+}

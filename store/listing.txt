@@ -1,0 +1,10 @@
+得福传输 · PasteHub | 12 种语言界面 | 1.1.0
+官网 https://www.defu5.top/en/extension/
+隐私 https://www.defu5.top/en/extension/privacy/
+
+在电脑上选中地址，手机扫码带走。也可以把手机上的图片发到电脑：在插件里输入六位取件码，即可打开网页接收。支持右键选中文字或链接、填入当前网址、截取可见区域、粘贴图片。发送前可预览并选择仅取一次。无需注册，十分钟过期。每次一段文字（最多一万字符）或一张 PNG/JPEG/WebP 图片（最多 10 MB）。不支持任意文件，不保存长期历史。内容经服务器中转，并非端到端加密，勿传敏感信息。
+
+PasteHub — temporary transfers (12-language interface)
+Select a passage, review it in the popup and send it to your phone with a QR code. To receive an image from another device, enter its six-character code to open the pickup page. Share the current URL, visible screenshot, up to 10,000 characters or one PNG, JPEG or WebP image up to 10 MB. No accounts, general file transfers or persistent history. Transfers expire in ten minutes and can be limited to one pickup. Server-mediated, not end-to-end encrypted. Avoid sensitive data.
+
+提交说明：只上传 pastehub-1.1.0.zip。截图选 screen- 开头的 PNG。单一用途：临时跨设备传递用户指定的文字、链接与图片。界面语言跟随浏览器语言，支持英语、简体中文、繁体中文、日语、韩语、西班牙语、法语、德语、葡萄牙语、俄语、越南语、印尼语共 12 种；扩展名称、描述、右键菜单、弹窗文案与错误提示均已本地化。权限说明见隐私页。无远程执行代码，QR 库本地打包。按实际情况披露网站内容、用户所选 URL、可能包含个人通信或个人信息的内容及服务处理网络信息的情况，不要声明完全不处理数据。测试：打开弹窗输入 hello，点立即发送，保存取件码后在取件页输入；切换浏览器语言可确认界面语言随之切换。无需账号。

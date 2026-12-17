@@ -137,6 +137,16 @@ describe('home view', () => {
     expect((wrapper.find('textarea').element as HTMLTextAreaElement).value).toBe('draft text')
   })
 
+  it('opens a typed code once on the sixth character', async () => {
+    fetchMock.mockResolvedValue(jsonResponse(200, { id: 'picked' }))
+    const wrapper = await mountHome()
+    const digits = wrapper.findAll('.demo-code-boxes input')
+    for (const [index, digit] of [...'abc123'].entries()) await digits[index]!.setValue(digit)
+    await flushPromises()
+    expect(fetchMock).toHaveBeenCalledTimes(1)
+    expect(router.currentRoute.value.path).toBe('/t/picked')
+  })
+
   it('picks up automatically when a full code is pasted', async () => {
     fetchMock.mockImplementation(async (input: RequestInfo | URL) => {
       const url = String(input)

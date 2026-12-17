@@ -119,6 +119,596 @@
           "a": "可以。任何平台的浏览器都支持，两台设备不在同一个网络也没问题。"
         }
       ]
+    },
+    "zh-TW": {
+      "title": "不用 App，把手機上的文字傳到電腦",
+      "description": "幾秒鐘把連結、地址、驗證碼或筆記從手機傳到電腦。不用安裝、不用註冊、不用寄信給自己。PasteHub 用六位取件碼接力，內容十分鐘後自動失效。",
+      "h1": "把手機上的文字傳到電腦",
+      "lead": "你在手機上看到一個連結，走回電腦前，驗證碼卻留在手機那頭。有一條更短的路，不需要寄信給自己。",
+      "sections": [
+        {
+          "h2": "三步版本",
+          "body": [
+            "在手機上開啟 https://www.defu5.top ，把文字貼進輸入框，按傳送（桌面上可以按 Ctrl 加 Enter）。",
+            "螢幕上會出現六位取件碼和一個 QR 碼。",
+            "在電腦上開啟同一個網址，在取件碼欄位輸入那六個字元，內容就出來了。點複製，貼到你需要的地方。"
+          ]
+        },
+        {
+          "h2": "為什麼不寄信給自己",
+          "body": [
+            "郵件當然可以，但你要在公用電腦或公司電腦上登入，還要記得登出。有些機器乾脆把網頁信箱禁掉。",
+            "即時通訊工具需要掃碼登入，第一次用要等二維碼工作階段建立。如果那台電腦不屬於你，這個工作階段會留在別人的機器上。",
+            "PasteHub 兩樣都不需要。電腦只在一個公開頁面輸入六個字元，十分鐘後這個碼就失效。"
+          ]
+        },
+        {
+          "h2": "另一台裝置不在旁邊的時候",
+          "body": [
+            "取件頁面同時提供分享連結，透過你信任的任何方式送到另一台裝置即可。",
+            "如果希望內容只能被開啟一次，傳送前勾選「限看一次」。第一個開啟的裝置拿到內容，之後所有人（包括你自己）都打不開了。",
+            "接收端開啟內容後，傳送頁面會顯示「已領取」，但不會透露是誰開啟的。"
+          ]
+        },
+        {
+          "h2": "特別適合這樣用",
+          "body": [
+            "想在電腦大螢幕上開啟的連結。",
+            "地址、物流單號、訂單編號。",
+            "在手機上起了個頭、想在鍵盤上接著寫的句子。",
+            "想在電腦上看清楚的截圖，最大 10 MB。"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "需要安裝什麼嗎？",
+          "a": "不需要。任何現代瀏覽器都能用。也可以把頁面加入主畫面，像個小應用程式一樣開啟，但這是可選的。"
+        },
+        {
+          "q": "我的文字安全嗎？",
+          "a": "傳輸過程使用 HTTPS，但內容會經過伺服器，不是端對端加密。請不要用它傳遞密碼或金鑰。"
+        },
+        {
+          "q": "之後內容會怎樣？",
+          "a": "傳送十分鐘後過期，伺服器會按排程清理。"
+        },
+        {
+          "q": "iPhone 和 Windows 電腦之間能用嗎？",
+          "a": "可以。任何平台的瀏覽器都支援，兩台裝置不在同一個網路也沒問題。"
+        }
+      ]
+    },
+    "ja": {
+      "title": "アプリなしでスマホの文字をPCに送る",
+      "description": "リンク、住所、コード、メモを数秒でスマホからPCへ。インストール不要、アカウント不要、自分へのメールも不要。PasteHubは6文字の受け取りコードを使い、内容は10分後に消えます。",
+      "h1": "スマホの文字をPCに送る",
+      "lead": "スマホでリンクを見つけた。そしたらデスクにいるのに、コードは部屋の反対側にあります。自分にメールを送らなくて済む最短の手順はこれです。",
+      "sections": [
+        {
+          "h2": "3ステップ版",
+          "body": [
+            "スマホで https://www.defu5.top を開き、テキストを貼り付けて送信します。デスクトップのキーボードなら Ctrl + Enter でも送信できます。",
+            "画面に6文字のコードとQRコードが表示されます。",
+            "PCで同じサイトを開き、受け取りコード欄にその6文字を入力するとテキストが表示されます。コピーを押して、必要な場所に貼り付けましょう。"
+          ]
+        },
+        {
+          "h2": "なぜ自分にメールしないのか",
+          "body": [
+            "メールでも送れますが、共有PCや職場のPCではログインが必要で、あとからログアウトするのを忘れがちです。一部のオフィス環境ではWebメールがブロックされていることもあります。",
+            "チャットアプリは最初の1通をやる前にQRログインのセッションが必要です。そのPCが他人のものだと、セッションは他人のマシンのまま残ります。",
+            "PasteHubはどちらも要りません。PCは公開ページに6文字を入力するだけで、10分後にはコードが使えなくなります。"
+          ]
+        },
+        {
+          "h2": "もう一台の端末がそばにないとき",
+          "body": [
+            "受け取りページには共有リンクもあります。すでに信頼できる経路で別の端末に送ってください。",
+            "内容をちょうど一度だけ読ませたい場合は、送信前に「一度だけ表示」にチェックを入れます。最初に開いた端末が内容を受け取り、あとから開こうとしても失敗します。あなたであっても例外ではありません。",
+            "受け取り側で内容を開くと、送信側の画面には取得済みと表示されますが、誰が開いたかは表示されません。"
+          ]
+        },
+        {
+          "h2": "この使い方に向いているもの",
+          "body": [
+            "大きい画面で開きたいリンク。",
+            "住所、追跡番号、予約番号。",
+            "スマホで書き始めてキーボードで仕上げたい文章。",
+            "PCで確認したいスクリーンショット（最大10MB）。"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "何かをインストールする必要がありますか？",
+          "a": "必要ありません。主なブラウザでそのまま使えます。ページはホーム画面に追加して小さなアプリのように使うこともできますが、任意です。"
+        },
+        {
+          "q": "私のテキストは安全ですか？",
+          "a": "HTTPSで送信されますが、途中でサーバーを経由するため、エンドツーエンド暗号化ではありません。パスワードや鍵の送信には使わないでください。"
+        },
+        {
+          "q": "その後はどうなりますか？",
+          "a": "送信から10分後に期限切れになり、サーバーは定期スケジュールで削除します。"
+        },
+        {
+          "q": "iPhoneとWindows PCの間でも使えますか？",
+          "a": "はい。どのOSのブラウザでも動き、2台の端末が別のネットワークにいても問題ありません。"
+        }
+      ]
+    },
+    "ko": {
+      "title": "앱 없이 휴대폰의 텍스트를 PC로 보내기",
+      "description": "링크, 주소, 코드, 메모를 몇 초 만에 휴대폰에서 PC로 옮기세요. 설치도, 계정도, 자기에게 이메일 보내기도 필요 없습니다. PasteHub는 6자리 수신 코드를 쓰고 10분 뒤에 내용을 지웁니다.",
+      "h1": "휴대폰의 텍스트를 PC로 보내기",
+      "lead": "휴대폰에서 링크를 찾았는데, 이제 책상에 앉아 있고 코드는 방 반대편에 있습니다. 자기에게 메일을 보내지 않는 가장 빠른 길은 이렇습니다.",
+      "sections": [
+        {
+          "h2": "세 단계 요약",
+          "body": [
+            "휴대폰에서 https://www.defu5.top 을 열고 텍스트를 입력창에 붙여 넣으세요. 전송을 누르거나 데스크톱 키보드에서 Ctrl + Enter를 누릅니다.",
+            "화면에 6자리 코드와 QR 코드가 나타납니다.",
+            "PC에서 같은 사이트를 열고 수신 코드 칸에 그 여섯 글자를 입력하면 텍스트가 나옵니다. 복사를 누르고 필요한 곳에 붙여 넣으세요."
+          ]
+        },
+        {
+          "h2": "왜 자기에게 메일을 보내지 않나요",
+          "body": [
+            "메일로도 되지만, 공유 PC나 회사 PC에서는 로그인해야 하고 나중에 로그아웃하는 걸 잊기 쉽습니다. 어떤 사무실 PC는 웹메일 자체를 막아 놓기도 합니다.",
+            "메신저 앱은 첫 메시지를 보내기 전에 QR 로그인 세션이 필요합니다. 그 PC가 남의 것이면 세션은 그 사람 PC에 남습니다.",
+            "PasteHub는 둘 다 필요 없습니다. PC는 공개 페이지에 여섯 글자만 입력하면 되고, 10분 뒤 코드는 더 이상 먹통입니다."
+          ]
+        },
+        {
+          "h2": "다른 기기가 곁에 없을 때",
+          "body": [
+            "수신 페이지에는 공유 링크도 있습니다. 이미 신뢰하는 어떤 경로로든 그 링크를 다른 기기로 보내세요.",
+            "내용을 딱 한 번만 읽게 하고 싶다면 보내기 전에 '한 번만 보기'를 체크하세요. 첫 번째로 연 기기가 내용을 받고, 그다음 시도는 누구도 실패합니다. 본인도 마찬가지입니다.",
+            "받는 쪽에서 내용을 열면 보낸 화면에는 수신 완료라고 표시되지만, 누가 열었는지는 알려주지 않습니다."
+          ]
+        },
+        {
+          "h2": "이런 데 특히 잘 맞습니다",
+          "body": [
+            "큰 화면에서 열고 싶은 링크.",
+            "주소, 운송장 번호, 예약 번호.",
+            "휴대폰에서 시작한 문장을 키보드로 이어 쓰고 싶은 경우.",
+            "PC에서 자세히 보고 싶은 스크린샷, 최대 10MB."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "뭐 설치해야 하나요?",
+          "a": "아무것도 설치하지 않습니다. 대부분의 브라우저에서 동작합니다. 페이지를 홈 화면에 추가해 작은 앱처럼 쓸 수도 있지만 선택 사항입니다."
+        },
+        {
+          "q": "제 텍스트는 안전한가요?",
+          "a": "HTTPS로 전송되지만 중간에 서버를 거치므로 종단 간 암호화는 아닙니다. 비밀번호나 키를 보내는 데 쓰지 마세요."
+        },
+        {
+          "q": "그다음에는 어떻게 되나요?",
+          "a": "보낸 지 10분 뒤에 만료되고, 서버는 정해진 주기에 따라 삭제합니다."
+        },
+        {
+          "q": "iPhone과 Windows PC 사이에서도 되나요?",
+          "a": "네. 어떤 OS의 브라우저에서도 동작하며, 두 기기가 서로 다른 네트워크에 있어도 상관없습니다."
+        }
+      ]
+    },
+    "es": {
+      "title": "Envía texto de tu móvil a tu ordenador sin instalar nada",
+      "description": "Mueve un enlace, una dirección, un código o una nota del móvil al ordenador en segundos. Sin instalar nada, sin cuenta y sin mandarte un correo. PasteHub usa un código de recogida de seis caracteres y borra el contenido a los diez minutos.",
+      "h1": "Envía texto de tu móvil a tu ordenador",
+      "lead": "Has encontrado un enlace en el móvil. Ahora estás en tu mesa y el código se ha quedado al otro lado de la habitación. Este es el camino más corto sin mandarte un correo a ti mismo.",
+      "sections": [
+        {
+          "h2": "La versión de tres pasos",
+          "body": [
+            "En el móvil, abre https://www.defu5.top y pega el texto en el cuadro. Pulsa enviar, o usa Ctrl y Enter en un teclado de escritorio.",
+            "En pantalla aparecen un código de seis caracteres y un código QR.",
+            "En el ordenador, abre el mismo sitio, escribe los seis caracteres en el cuadro de recogida y el texto estará ahí. Pulsa copiar y pégalo donde lo necesites."
+          ]
+        },
+        {
+          "h2": "Por qué no mandarte un correo",
+          "body": [
+            "El correo funciona, pero implica iniciar sesión en un ordenador compartido o de la oficina y acordarte de volver a cerrarla. En algunos equipos de oficina el correo web está bloqueado por completo.",
+            "Las apps de mensajería necesitan una sesión de inicio por QR antes de que funcione el primer mensaje. Si el ordenador es de otra persona, esa sesión se queda en su máquina.",
+            "PasteHub no necesita ninguna de las dos. El ordenador solo teclea seis caracteres en una página pública y el código deja de funcionar a los diez minutos."
+          ]
+        },
+        {
+          "h2": "Cuando el otro dispositivo no está al lado",
+          "body": [
+            "La página de recogida también ofrece un enlace para compartir. Envíalo al otro dispositivo por cualquier canal en el que ya confíes.",
+            "Si quieres que el contenido se pueda leer exactamente una vez, marca la casilla de una sola vista antes de enviar. El primer dispositivo que lo abre recibe el contenido y cualquier intento posterior falla, incluso el tuyo.",
+            "Cuando el lado receptor abre el contenido, la página del remitente indica que fue recogido, sin revelar quién lo abrió."
+          ]
+        },
+        {
+          "h2": "Para qué funciona muy bien",
+          "body": [
+            "Enlaces que quieres abrir en una pantalla más grande.",
+            "Direcciones, números de seguimiento y referencias de reserva.",
+            "Fragmentos que empezaste a escribir en el móvil y quieres terminar con teclado.",
+            "Una captura de pantalla que quieres ver en el ordenador, hasta diez megabytes."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "¿Tengo que instalar algo?",
+          "a": "No. Funciona en cualquier navegador moderno. También puedes añadir la página a tu pantalla de inicio para usarla como una app pequeña, pero es opcional."
+        },
+        {
+          "q": "¿Mi texto es privado?",
+          "a": "Viaja por HTTPS, pero pasa por el servidor de camino, así que no tiene cifrado de extremo a extremo. No lo uses para contraseñas o claves."
+        },
+        {
+          "q": "¿Qué pasa con el texto después?",
+          "a": "Caduca a los diez minutos de enviarlo y el servidor lo borra siguiendo una rutina periódica."
+        },
+        {
+          "q": "¿Funciona entre un iPhone y un PC con Windows?",
+          "a": "Sí. Sirve cualquier navegador en cualquier plataforma, incluso si los dos dispositivos están en redes distintas."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Envoyez le texte de votre téléphone à votre ordinateur sans application",
+      "description": "Déplacez un lien, une adresse, un code ou une note du téléphone à l'ordinateur en quelques secondes. Sans installation, sans compte et sans vous envoyer un e-mail. PasteHub utilise un code de retrait à six caractères et efface le contenu au bout de dix minutes.",
+      "h1": "Envoyez le texte de votre téléphone à votre ordinateur",
+      "lead": "Vous avez trouvé un lien sur votre téléphone. Vous êtes maintenant à votre bureau et le code est resté de l'autre côté de la pièce. Voici le chemin le plus court sans vous envoyer un e-mail à vous-même.",
+      "sections": [
+        {
+          "h2": "La version en trois étapes",
+          "body": [
+            "Sur votre téléphone, ouvrez https://www.defu5.top et collez le texte dans la zone. Appuyez sur envoyer, ou utilisez Ctrl et Entrée sur un clavier d'ordinateur.",
+            "Un code à six caractères et un QR code apparaissent à l'écran.",
+            "Sur votre ordinateur, ouvrez le même site, saisissez les six caractères dans la zone de retrait et le texte est là. Cliquez sur copier et collez-le où vous en avez besoin."
+          ]
+        },
+        {
+          "h2": "Pourquoi ne pas s'envoyer un e-mail",
+          "body": [
+            "L'e-mail fonctionne, mais il faut se connecter sur un ordinateur partagé ou professionnel et penser à se déconnecter ensuite. Sur certaines machines de bureau, la messagerie web est complètement bloquée.",
+            "Les applications de messagerie exigent une session de connexion par QR code avant que le premier message ne fonctionne. Si l'ordinateur appartient à quelqu'un d'autre, cette session reste sur sa machine.",
+            "PasteHub n'exige ni l'un ni l'autre. L'ordinateur tape six caractères dans une page publique, et le code cesse de fonctionner dix minutes plus tard."
+          ]
+        },
+        {
+          "h2": "Quand l'autre appareil n'est pas à côté de vous",
+          "body": [
+            "La page de retrait propose aussi un lien de partage. Envoyez ce lien à l'autre appareil par un canal auquel vous faites déjà confiance.",
+            "Si vous voulez que le contenu soit lisible exactement une fois, cochez la case « vue unique » avant l'envoi. Le premier appareil qui l'ouvre reçoit le contenu, et toute tentative suivante échoue, y compris la vôtre.",
+            "Une fois le contenu ouvert du côté récepteur, la page d'envoi indique qu'il a été retiré, sans révéler qui l'a ouvert."
+          ]
+        },
+        {
+          "h2": "Ce qui fonctionne très bien",
+          "body": [
+            "Les liens que vous voulez ouvrir sur un plus grand écran.",
+            "Les adresses, numéros de suivi et références de réservation.",
+            "Les bribes commencées sur le téléphone que vous voulez finir au clavier.",
+            "Une capture d'écran à voir sur l'ordinateur, jusqu'à dix mégaoctets."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Dois-je installer quelque chose ?",
+          "a": "Non. Cela fonctionne dans n'importe quel navigateur moderne. La page peut aussi être ajoutée à l'écran d'accueil pour se comporter comme une petite application, mais c'est facultatif."
+        },
+        {
+          "q": "Mon texte est-il privé ?",
+          "a": "Il transite en HTTPS, mais il passe par le serveur sur le chemin : il n'est pas chiffré de bout en bout. Ne l'utilisez pas pour des mots de passe ou des clés."
+        },
+        {
+          "q": "Que devient le texte ensuite ?",
+          "a": "Il expire dix minutes après l'envoi et le serveur le supprime selon un calendrier régulier."
+        },
+        {
+          "q": "Est-ce que ça marche entre un iPhone et un PC Windows ?",
+          "a": "Oui. Tout navigateur sur toute plateforme fonctionne, même si les deux appareils sont sur des réseaux différents."
+        }
+      ]
+    },
+    "de": {
+      "title": "Text vom Handy an den Computer senden, ganz ohne App",
+      "description": "Bringen Sie Link, Adresse, Code oder Notiz in Sekunden vom Handy auf den Computer. Keine Installation, kein Konto, keine E-Mail an sich selbst. PasteHub nutzt einen sechsstelligen Abrufcode und löscht den Inhalt nach zehn Minuten.",
+      "h1": "Text vom Handy an den Computer senden",
+      "lead": "Sie haben einen Link auf dem Handy gefunden. Jetzt sitzen Sie am Schreibtisch und der Code liegt auf der anderen Seite des Zimmers. Das ist der kürzeste Weg, ganz ohne E-Mail an sich selbst.",
+      "sections": [
+        {
+          "h2": "Die Drei-Schritte-Version",
+          "body": [
+            "Öffnen Sie auf dem Handy https://www.defu5.top und fügen Sie den Text in das Feld ein. Tippen Sie auf Senden, oder drücken Sie auf einer Desktop-Tastatur Strg und Enter.",
+            "Auf dem Bildschirm erscheinen ein sechsstelliger Code und ein QR-Code.",
+            "Öffnen Sie am Computer dieselbe Seite, tippen Sie die sechs Zeichen in das Abruffenster, und der Text ist da. Klicken Sie auf Kopieren und fügen Sie ihn dort ein, wo Sie ihn brauchen."
+          ]
+        },
+        {
+          "h2": "Warum nicht einfach eine E-Mail an sich selbst",
+          "body": [
+            "E-Mail geht, bedeutet aber: sich auf einem gemeinsam genutzten oder dienstlichen Rechner anmelden und sich danach auch wieder abmelden. Manche Büromaschinen blockieren Webmail komplett.",
+            "Messenger-Apps brauchen vor der ersten Nachricht eine QR-Anmeldung. Gehört der Rechner jemand anderem, bleibt diese Sitzung auf dessen Maschine.",
+            "PasteHub braucht beides nicht. Der Computer tippt nur sechs Zeichen in eine öffentliche Seite, und der Code funktioniert zehn Minuten später nicht mehr."
+          ]
+        },
+        {
+          "h2": "Wenn das andere Gerät nicht danebensteht",
+          "body": [
+            "Die Abrufseite bietet auch einen Freigabe-Link. Schicken Sie diesen Link über einen Kanal, dem Sie bereits vertrauen, an das andere Gerät.",
+            "Wenn der Inhalt genau einmal gelesen werden darf, haken Sie vor dem Senden das Feld für die einmalige Ansicht ab. Das erste Gerät, das ihn öffnet, bekommt den Inhalt, jeder spätere Versuch scheitert, auch Ihrer.",
+            "Wenn die Empfängerseite den Inhalt öffnet, zeigt die Senderseite, dass er abgeholt wurde, ohne zu verraten, wer ihn geöffnet hat."
+          ]
+        },
+        {
+          "h2": "Wofür sich das besonders eignet",
+          "body": [
+            "Links, die Sie auf einem größeren Bildschirm öffnen wollen.",
+            "Adressen, Sendungsnummern und Buchungsreferenzen.",
+            "Textfragmente, die Sie auf dem Handy begonnen haben und am Keyboard fertigschreiben möchten.",
+            "Ein Screenshot, den Sie am Computer ansehen wollen, bis zehn Megabyte."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Muss ich etwas installieren?",
+          "a": "Nein. Es läuft in jedem modernen Browser. Die Seite lässt sich auch zum Startbildschirm hinzufügen und verhält sich dann wie eine kleine App, das ist aber freiwillig."
+        },
+        {
+          "q": "Ist mein Text privat?",
+          "a": "Er wird per HTTPS übertragen, passiert unterwegs aber den Server und ist daher nicht durchgehend verschlüsselt. Senden Sie damit keine Passwörter oder Schlüssel."
+        },
+        {
+          "q": "Was passiert danach mit dem Text?",
+          "a": "Er läuft zehn Minuten nach dem Senden ab und wird vom Server in einem festen Turnus gelöscht."
+        },
+        {
+          "q": "Funktioniert das zwischen iPhone und Windows-PC?",
+          "a": "Ja. Jeder Browser auf jeder Plattform funktioniert, auch wenn die beiden Geräte in unterschiedlichen Netzen hängen."
+        }
+      ]
+    },
+    "pt": {
+      "title": "Envie texto do celular para o computador sem aplicativo",
+      "description": "Mova um link, endereço, código ou nota do celular para o computador em segundos. Sem instalar nada, sem conta e sem e-mail para si mesmo. O PasteHub usa um código de retirada de seis caracteres e apaga o conteúdo depois de dez minutos.",
+      "h1": "Envie texto do celular para o computador",
+      "lead": "Você achou um link no celular. Agora está na mesa e o código ficou do outro lado da sala. Este é o caminho mais curto sem se mandar e-mail para si mesmo.",
+      "sections": [
+        {
+          "h2": "A versão em três passos",
+          "body": [
+            "No celular, abra https://www.defu5.top e cole o texto na caixa. Toque em enviar, ou use Ctrl e Enter num teclado de desktop.",
+            "Um código de seis caracteres e um QR code aparecem na tela.",
+            "No computador, abra o mesmo site, digite os seis caracteres na caixa de retirada e o texto estará lá. Toque em copiar e cole onde precisar."
+          ]
+        },
+        {
+          "h2": "Por que não se mandar um e-mail",
+          "body": [
+            "E-mail funciona, mas significa entrar numa conta em um computador compartilhado ou do trabalho e lembrar de sair depois. Em algumas máquinas de escritório o webmail é bloqueado.",
+            "Apps de mensagens exigem uma sessão de login por QR antes do primeiro mensagem funcionar. Se o computador é de outra pessoa, essa sessão fica na máquina dela.",
+            "O PasteHub não precisa de nada disso. O computador só digita seis caracteres numa página pública, e o código deixa de funcionar dez minutos depois."
+          ]
+        },
+        {
+          "h2": "Quando o outro aparelho não está do lado",
+          "body": [
+            "A página de retirada também tem um link de compartilhamento. Envie esse link para o outro aparelho por qualquer canal em que você já confia.",
+            "Se quiser que o conteúdo possa ser lido exatamente uma vez, marque a caixa de visualização única antes de enviar. O primeiro aparelho que abrir recebe o conteúdo, e qualquer tentativa depois falha, inclusive a sua.",
+            "Depois que o lado receptor abre o conteúdo, a página do remetente mostra que ele foi retirado, sem revelar quem abriu."
+          ]
+        },
+        {
+          "h2": "O que funciona muito bem",
+          "body": [
+            "Links que você quer abrir numa tela maior.",
+            "Endereços, códigos de rastreio e números de reserva.",
+            "Trechos que você começou a digitar no celular e quer terminar no teclado.",
+            "Um print que você quer ver no computador, até dez megabytes."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Preciso instalar alguma coisa?",
+          "a": "Não. Funciona em qualquer navegador moderno. A página também pode ser adicionada à tela inicial para se comportar como um app pequeno, mas isso é opcional."
+        },
+        {
+          "q": "Meu texto fica privado?",
+          "a": "Ele viaja por HTTPS, mas passa pelo servidor no caminho, então não tem criptografia ponta a ponta. Não use para senhas ou chaves."
+        },
+        {
+          "q": "O que acontece com o texto depois?",
+          "a": "Ele expira dez minutos depois do envio e o servidor o apaga em uma rotina periódica."
+        },
+        {
+          "q": "Funciona entre um iPhone e um PC com Windows?",
+          "a": "Sim. Qualquer navegador em qualquer plataforma funciona, mesmo com os dois aparelhos em redes diferentes."
+        }
+      ]
+    },
+    "ru": {
+      "title": "Отправьте текст с телефона на компьютер без приложения",
+      "description": "Перенесите ссылку, адрес, код или заметку с телефона на компьютер за секунды. Без установки, без аккаунта и без письма самому себе. PasteHub использует шестизначный код получения и стирает содержимое через десять минут.",
+      "h1": "Отправьте текст с телефона на компьютер",
+      "lead": "Вы нашли ссылку на телефоне. Теперь вы за столом, а код остался на другом конце комнаты. Вот самый короткий путь без письма самому себе.",
+      "sections": [
+        {
+          "h2": "Вариант в три шага",
+          "body": [
+            "На телефоне откройте https://www.defu5.top и вставьте текст в поле. Нажмите «Отправить» или нажмите Ctrl и Enter на клавиатуре компьютера.",
+            "На экране появятся шестизначный код и QR-код.",
+            "На компьютере откройте тот же сайт, введите шесть символов в поле получения, и текст окажется на экране. Нажмите «Копировать» и вставьте его туда, где нужно."
+          ]
+        },
+        {
+          "h2": "Почему не отправить письмо самому себе",
+          "body": [
+            "Почта работает, но это значит войти в аккаунт на общем или рабочем компьютере и не забыть потом выйти. На некоторых офисных машинах веб-почта отключена полностью.",
+            "Мессенджерам нужна QR-сессия входа, прежде чем заработает первое сообщение. Если компьютер принадлежит другому человеку, эта сессия останется на его машине.",
+            "PasteHub не нужно ни того, ни другого. Компьютер лишь вводит шесть символов в публичной странице, а через десять минут код перестаёт работать."
+          ]
+        },
+        {
+          "h2": "Если второе устройство не рядом",
+          "body": [
+            "На странице получения есть и ссылка для отправки. Перешлите её на другое устройство любым каналом, которому вы уже доверяете.",
+            "Если нужно, чтобы содержимое читалось ровно один раз, перед отправкой отметьте «один просмотр». Первое устройство, открывшее ссылку, получит содержимое, а все последующие попытки провалятся, в том числе ваша.",
+            "Когда получатель открывает содержимое, на странице отправителя видно, что оно забрано, но не видно, кто его открыл."
+          ]
+        },
+        {
+          "h2": "Что особенно удобно переносить",
+          "body": [
+            "Ссылки, которые вы хотите открыть на большом экране.",
+            "Адреса, трек-номера и номера брони.",
+            "Фрагменты текста, которые вы начали набирать на телефоне и хотите дописать на клавиатуре.",
+            "Скриншот, который нужно рассмотреть на компьютере, до десяти мегабайт."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Нужно ли что-то устанавливать?",
+          "a": "Нет. Работает в любом современном браузере. Страницу можно также добавить на домашний экран, и она будет вести себя как маленькое приложение, но это по желанию."
+        },
+        {
+          "q": "Мой текст приватен?",
+          "a": "Он передаётся по HTTPS, но по дороге проходит через сервер, поэтому сквозного шифрования нет. Не передавайте так пароли и ключи."
+        },
+        {
+          "q": "Что будет с текстом потом?",
+          "a": "Через десять минут после отправки он истекает, а сервер удаляет его по расписанию."
+        },
+        {
+          "q": "Работает ли между iPhone и ПК на Windows?",
+          "a": "Да. Подойдёт любой браузер на любой платформе, даже если устройства в разных сетях."
+        }
+      ]
+    },
+    "vi": {
+      "title": "Gửi chữ từ điện thoại sang máy tính mà không cần ứng dụng",
+      "description": "Chuyển một liên kết, địa chỉ, mã hoặc ghi chú từ điện thoại sang máy tính chỉ trong vài giây. Không cài đặt, không tài khoản, không gửi email cho chính mình. PasteHub dùng mã nhận gồm sáu ký tự và xóa nội dung sau mười phút.",
+      "h1": "Gửi chữ từ điện thoại sang máy tính",
+      "lead": "Bạn tìm thấy một liên kết trên điện thoại. Giờ bạn đã ngồi tới bàn làm việc, còn mã vẫn nằm bên kia căn phòng. Đây là đường ngắn nhất mà không phải gửi email cho chính mình.",
+      "sections": [
+        {
+          "h2": "Bản ba bước",
+          "body": [
+            "Trên điện thoại, mở https://www.defu5.top và dán đoạn văn bản vào ô nhập. Bấm gửi, hoặc nhấn Ctrl và Enter trên bàn phím máy tính.",
+            "Trên màn hình hiện ra một mã sáu ký tự và một mã QR.",
+            "Trên máy tính, mở cùng trang đó, gõ sáu ký tự vào ô nhận mã, nội dung sẽ hiện ra. Bấm sao chép rồi dán vào nơi bạn cần."
+          ]
+        },
+        {
+          "h2": "Tại sao không gửi email cho chính mình",
+          "body": [
+            "Email cũng dùng được, nhưng phải đăng nhập trên máy tính dùng chung hoặc máy tính công ty, rồi nhớ đăng xuất sau đó. Có máy trong văn phòng còn chặn hẳn thư điện tử trên web.",
+            "Ứng dụng nhắn tin cần một phiên đăng nhập bằng QR trước khi tin nhắn đầu tiên hoạt động. Nếu máy tính là của người khác, phiên đó sẽ nằm lại trên máy của họ.",
+            "PasteHub không cần cả hai. Máy tính chỉ gõ sáu ký tự vào một trang công khai, và mã hết hạn sau mười phút."
+          ]
+        },
+        {
+          "h2": "Khi thiết bị bên kia không ở cạnh",
+          "body": [
+            "Trang nhận cũng có một liên kết chia sẻ. Gửi liên kết đó sang thiết bị kia bằng bất kỳ kênh nào bạn đã tin dùng.",
+            "Nếu muốn nội dung chỉ đọc được đúng một lần, hãy tích ô \"xem một lần\" trước khi gửi. Thiết bị mở đầu tiên sẽ nhận nội dung, và mọi lần thử sau đó đều thất bại, kể cả bạn.",
+            "Sau khi phía nhận mở nội dung, trang của người gửi hiển thị nội dung đã được lấy, nhưng không nói ai đã mở."
+          ]
+        },
+        {
+          "h2": "Những thứ hợp để dùng",
+          "body": [
+            "Các liên kết bạn muốn mở trên màn hình lớn hơn.",
+            "Địa chỉ, mã vận đơn và mã đặt chỗ.",
+            "Những đoạn bạn đã gõ dở trên điện thoại và muốn viết tiếp bằng bàn phím.",
+            "Ảnh chụp màn hình muốn xem trên máy tính, tối đa 10 MB."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Có phải cài gì không?",
+          "a": "Không. Chạy được trên mọi trình duyệt hiện đại. Cũng có thể thêm trang vào màn hình chính để dùng như một ứng dụng nhỏ, nhưng không bắt buộc."
+        },
+        {
+          "q": "Nội dung của tôi có riêng tư không?",
+          "a": "Nó truyền qua HTTPS nhưng vẫn đi qua máy chủ nên không được mã hóa đầu cuối. Đừng dùng để gửi mật khẩu hay khóa."
+        },
+        {
+          "q": "Sau đó nội dung sẽ ra sao?",
+          "a": "Hết hạn mười phút sau khi gửi và máy chủ xóa theo lịch định kỳ."
+        },
+        {
+          "q": "Dùng giữa iPhone và máy tính Windows được không?",
+          "a": "Được. Mọi trình duyệt trên mọi hệ điều hành đều chạy, kể cả khi hai thiết bị ở hai mạng khác nhau."
+        }
+      ]
+    },
+    "id": {
+      "title": "Kirim teks dari ponsel ke komputer tanpa aplikasi",
+      "description": "Pindahkan tautan, alamat, kode, atau catatan dari ponsel ke komputer dalam hitungan detik. Tanpa pemasangan, tanpa akun, tanpa email ke diri sendiri. PasteHub memakai kode pengambilan enam karakter dan menghapus konten setelah sepuluh menit.",
+      "h1": "Kirim teks dari ponsel ke komputer",
+      "lead": "Anda menemukan sebuah tautan di ponsel. Sekarang Anda sudah di meja, sementara kodenya ada di seberang ruangan. Ini jalur terpendek tanpa emailing diri sendiri.",
+      "sections": [
+        {
+          "h2": "Versi tiga langkah",
+          "body": [
+            "Di ponsel, buka https://www.defu5.top dan tempel teksnya ke kotak. Tekan kirim, atau pakai Ctrl dan Enter pada keyboard desktop.",
+            "Di layar muncul kode enam karakter dan kode QR.",
+            "Di komputer, buka situs yang sama, ketik enam karakter itu ke kotak pengambilan, dan teksnya muncul. Tekan salin lalu tempel di tempat yang Anda butuhkan."
+          ]
+        },
+        {
+          "h2": "Mengapa tidak emailing diri sendiri",
+          "body": [
+            "Email bisa, tapi artinya masuk akun di komputer bersama atau komputer kantor lalu ingat untuk keluar lagi. Beberapa mesin kantor memblokir webmail sepenuhnya.",
+            "Aplikasi pesan butuh sesi login QR sebelum pesan pertama berfungsi. Kalau komputer itu milik orang lain, sesinya akan tertinggal di mesinnya.",
+            "PasteHub tidak butuh keduanya. Komputer hanya mengetik enam karakter di halaman publik, dan kodenya berhenti berlaku sepuluh menit kemudian."
+          ]
+        },
+        {
+          "h2": "Kalau perangkat lain tidak ada di sebelah",
+          "body": [
+            "Halaman pengambilan juga punya tautan berbagi. Kirim tautan itu ke perangkat lain lewat kanal apa pun yang sudah Anda percaya.",
+            "Kalau Anda ingin kontennya hanya bisa dibaca tepat satu kali, centang kotak sekali lihat sebelum mengirim. Perangkat yang pertama membuka yang mendapat kontennya, dan setiap percobaan berikutnya gagal, termasuk Anda.",
+            "Setelah sisi penerima membuka konten, halaman pengirim menandai bahwa konten sudah diambil, tanpa membuka siapa yang membukanya."
+          ]
+        },
+        {
+          "h2": "Yang paling cocok untuk ini",
+          "body": [
+            "Tautan yang ingin Anda buka di layar lebih besar.",
+            "Alamat, nomor resi, dan nomor pemesanan.",
+            "Potongan teks yang sudah Anda mulai di ponsel dan ingin diteruskan dengan keyboard.",
+            "Tangkapan layar yang ingin dilihat di komputer, maksimal sepuluh megabyte."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Apakah saya perlu memasang apa pun?",
+          "a": "Tidak. Bisa jalan di peramban modern mana pun. Halamannya juga bisa ditambahkan ke layar utama agar terasa seperti aplikasi kecil, tapi itu opsional."
+        },
+        {
+          "q": "Apakah teks saya pribadi?",
+          "a": "Dikirim lewat HTTPS, tetapi melewati server dalam perjalanannya, jadi tidak terenkripsi ujung ke ujung. Jangan pakai untuk kata sandi atau kunci."
+        },
+        {
+          "q": "Apa yang terjadi dengan teksnya setelah itu?",
+          "a": "Berlaku habis sepuluh menit sejak dikirim, lalu dihapus server secara berkala."
+        },
+        {
+          "q": "Apakah bisa antara iPhone dan PC Windows?",
+          "a": "Bisa. Peramban apa pun di platform apa pun bekerja, bahkan kalau kedua perangkat berada di jaringan berbeda."
+        }
+      ]
     }
   }
 }

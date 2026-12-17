@@ -43,8 +43,8 @@
   "Received image": "收到的图片",
   "Save image": "保存图片",
   "Copy": "复制",
-  "Open once": "打开一次",
-  "This transfer can only be opened once.": "这条投递只能打开一次。",
+  "Open once": "点击查看",
+  "This transfer can only be opened once.": "仅可查看一次，刷新或离开后无法再次打开。",
   "Temporary delivery": "临时投递",
   "This content is": "这条内容已经",
   "no longer here.": "不在这里了。",
@@ -56,5 +56,11 @@
   "Online Clipboard for Sharing Text and Images Across Devices": "在线剪贴板，跨设备传输文字和图片",
   "Share text and images without an account. Expires in 10 minutes.": "无需登录，跨设备分享文本与图片，10 分钟后自动过期。",
   "Guides": "使用指南",
-  "Guides for moving text and images.": "跨设备传输文字和图片的实用指南。"
+  "Guides for moving text and images.": "跨设备传输文字和图片的实用指南。",
+  "Chrome extension": "Chrome 扩展",
+  "or": "或",
+  "Share": "分享",
+  "Menu": "菜单",
+  "Scan or enter the code on another device.": "在另一台设备上扫码或输入取件码。",
+  "Userscript": "油猴脚本"
 }

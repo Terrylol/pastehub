@@ -56,5 +56,11 @@
   "Online Clipboard for Sharing Text and Images Across Devices": "線上剪貼簿，跨裝置傳送文字與圖片",
   "Share text and images without an account. Expires in 10 minutes.": "免登入，跨裝置分享文字與圖片，10 分鐘後自動過期。",
   "Guides": "使用指南",
-  "Guides for moving text and images.": "跨裝置傳送文字與圖片的實用指南。"
+  "Guides for moving text and images.": "跨裝置傳送文字與圖片的實用指南。",
+  "Chrome extension": "Chrome 擴充功能",
+  "or": "或",
+  "Share": "分享",
+  "Menu": "選單",
+  "Scan or enter the code on another device.": "在另一台裝置上掃碼或輸入取件碼。",
+  "Userscript": "油猴腳本"
 }

@@ -79,6 +79,8 @@ describe('PickupView', () => {
 
     expect(fetchMock.mock.calls.map((call) => String(call[0]))).toEqual(['/api/v1/transfers/abc/meta'])
     expect(wrapper.get('[data-testid="open-once"]').exists()).toBe(true)
+    expect(wrapper.find('[data-testid="content"]').exists()).toBe(false)
+    expect(wrapper.find('[data-testid="copy"]').exists()).toBe(false)
     void wrapper.get('[data-testid="open-once"]').trigger('click')
 
     await wrapper.get('[data-testid="open-once"]').trigger('click')

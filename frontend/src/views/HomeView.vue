@@ -16,6 +16,7 @@ const draft = ref('')
 const image = ref<File | null>(null)
 const preview = ref('')
 const once = ref(false)
+const dragging = ref(false)
 const creating = ref(false)
 const sendError = ref('')
 const pickupError = ref('')
@@ -51,12 +52,14 @@ function chooseImage(event: Event) {
 }
 
 function onDrop(event: DragEvent) {
+  dragging.value = false
   event.preventDefault()
   const file = event.dataTransfer?.files?.[0]
   if (file) acceptImage(file)
 }
 
 function onDragOver(event: DragEvent) {
+  dragging.value = true
   event.preventDefault()
 }
 
@@ -88,6 +91,8 @@ function onWindowKeydown(event: KeyboardEvent) {
 
 function onCodeInput(index: number, event: Event) {
   codeDigits.value[index] = (event.target as HTMLInputElement).value.replace(/[^a-zA-Z0-9]/g, '').slice(-1).toUpperCase()
+  pickupError.value = ''
+  if (pickupCode.value.length === 6) { void pickup(); return }
   if (codeDigits.value[index] && index < 5) nextTick(() => codeInputs.value[index + 1]?.focus())
 }
 
@@ -109,7 +114,7 @@ function onCodePaste(event: ClipboardEvent) {
 
 async function pickup(code = pickupCode.value) {
   const value = code.trim().toUpperCase()
-  if (value.length !== 6) return
+  if (pickingUp.value || value.length !== 6) return
   pickingUp.value = true
   pickupError.value = ''
   try {
@@ -171,7 +176,7 @@ onBeforeUnmount(() => window.removeEventListener('keydown', onWindowKeydown))
     <p class="hero-caption">{{ tr('No sign-up. No installation. Gone in 10 minutes.', '无需登录，无需安装，10 分钟后自动过期。') }}</p>
 
     <form
-      class="demo-composer"
+      class="demo-composer" :class="{ dragging }" @dragleave="dragging=false"
       @submit.prevent="createTransfer"
       @paste="pasteImage"
       @drop="onDrop"
@@ -191,22 +196,24 @@ onBeforeUnmount(() => window.removeEventListener('keydown', onWindowKeydown))
         <strong>{{ image.name }}</strong>
         <button type="button" @click="clearImage">{{ tr('Remove', '移除') }}</button>
       </div>
+      <div v-if="!image" class="counter">{{ content.length }} / 10000</div>
       <div class="demo-composer-bar">
-        <label class="demo-file-button">
+        <label class="demo-file-button"><svg class="glyph" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 3h14q2 0 2 2v14q0 2-2 2H5q-2 0-2-2V5q0-2 2-2M3 17l6-6 4 4 3-3 5 5M16 7v1"/></svg>
           {{ tr('Image', '图片') }}
-          <input type="file" accept="image/jpeg,image/png,image/webp" hidden @change="chooseImage" />
+          <input type="file" accept="image/jpeg,image/png,image/webp" class="file-input" @change="chooseImage" />
         </label>
         <label class="demo-once">
           <input type="checkbox" v-model="once" />
           <span>{{ tr('One-time view', '仅可查看一次') }}</span>
         </label>
-        <button type="submit" :disabled="creating">
-          {{ creating ? tr('Sending…', '发送中…') : tr('Send', '发送') }} <span>↗</span>
+        <button :class="{ ready: image || content.trim() }" type="submit" :disabled="creating">
+          {{ creating ? tr('Sending…', '发送中…') : tr('Send', '发送') }} <svg class="glyph" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg>
         </button>
       </div>
     </form>
-    <p v-if="sendError" class="form-error">{{ sendError }}</p>
+    <p v-if="sendError" class="form-error" role="alert">{{ sendError }}</p>
 
+    <div class="divider">{{ tr('or','或') }}</div>
     <form class="demo-pickup" @submit.prevent="pickup()">
       <label>{{ tr('Pick up with code', '用取件码取件') }}</label>
       <div class="demo-code-boxes" @paste="onCodePaste">
@@ -215,7 +222,7 @@ onBeforeUnmount(() => window.removeEventListener('keydown', onWindowKeydown))
           :key="index"
           :ref="element => { if (element) codeInputs[index] = element as HTMLInputElement }"
           :value="codeDigits[index]"
-          inputmode="text"
+          :readonly="pickingUp" :class="{ filled: codeDigits[index] }" inputmode="text" autocomplete="off"
           maxlength="1"
           :aria-label="`${tr('Code digit','取件码第')} ${index + 1}`"
           @input="onCodeInput(index, $event)"
@@ -225,7 +232,7 @@ onBeforeUnmount(() => window.removeEventListener('keydown', onWindowKeydown))
       <button :disabled="pickupCode.length !== 6 || pickingUp">
         {{ pickingUp ? tr('Opening…', '打开中…') : tr('Pick up', '取件') }}
       </button>
-      <p v-if="pickupError" class="form-error">{{ pickupError }}</p>
+      <p v-if="pickupError" class="form-error" role="alert">{{ pickupError }}</p>
     </form>
   </section>
 </template>

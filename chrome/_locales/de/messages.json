@@ -1,0 +1,137 @@
+{
+ "extName": {
+  "message": "PasteHub"
+ },
+ "extDescription": {
+  "message": "Sende Text, Links und Bilder aus dem Browser und empfange sie auf einem anderen Gerät per QR- oder sechsstelligem Code."
+ },
+ "popupTitle": {
+  "message": "PasteHub"
+ },
+ "brandName": {
+  "message": "PasteHub"
+ },
+ "brandTag": {
+  "message": "PasteHub"
+ },
+ "navSend": {
+  "message": "Senden"
+ },
+ "navReceive": {
+  "message": "Abholen"
+ },
+ "editorPlaceholder": {
+  "message": "Text, Bild oder Link einfügen…"
+ },
+ "previewAlt": {
+  "message": "Zu sendendes Bild"
+ },
+ "removeImage": {
+  "message": "Bild entfernen"
+ },
+ "currentPage": {
+  "message": "↗ Aktuelle Seite"
+ },
+ "addImage": {
+  "message": "＋ Bild"
+ },
+ "captureArea": {
+  "message": "Sichtbaren Bereich aufnehmen"
+ },
+ "onceOnly": {
+  "message": "Nur einmal abholbar"
+ },
+ "validFor": {
+  "message": "10 Minuten gültig"
+ },
+ "sendNow": {
+  "message": "Jetzt senden →"
+ },
+ "uploadNotice": {
+  "message": "Inhalte werden nach dem Bestätigen auf den PasteHub-Server hochgeladen. Keine Ende-zu-Ende-Verschlüsselung."
+ },
+ "qrAlt": {
+  "message": "Abhol-QR-Code"
+ },
+ "copyCode": {
+  "message": "Abholcode kopieren"
+ },
+ "copyLink": {
+  "message": "Link kopieren"
+ },
+ "sendAgain": {
+  "message": "Weiter senden"
+ },
+ "pickupHeading": {
+  "message": "6-stelligen Abholcode eingeben"
+ },
+ "openPickup": {
+  "message": "Abholseite öffnen →"
+ },
+ "pickupNotice": {
+  "message": "Inhalt auf der PasteHub-Website ansehen. Keine Anmeldung nötig."
+ },
+ "privacyLink": {
+  "message": "Datenschutz"
+ },
+ "openSite": {
+  "message": "Website öffnen ↗"
+ },
+ "menuSend": {
+  "message": "Mit PasteHub senden…"
+ },
+ "errImageType": {
+  "message": "Wähle ein PNG-, JPEG- oder WebP-Bild unter 10 MB"
+ },
+ "errNotWebPage": {
+  "message": "Öffne die Erweiterung auf einer normalen Webseite"
+ },
+ "errCapture": {
+  "message": "Diese Seite lässt sich nicht aufnehmen – bitte Bild einfügen"
+ },
+ "statusWorking": {
+  "message": "Wird verarbeitet, bitte nicht schließen…"
+ },
+ "errInvalid": {
+  "message": "Code ungültig oder abgelaufen"
+ },
+ "errGone": {
+  "message": "Diese Übertragung ist nicht mehr verfügbar"
+ },
+ "errRate": {
+  "message": "Zu viele Anfragen, bitte später erneut versuchen"
+ },
+ "errInput": {
+  "message": "Bitte Eingabe prüfen"
+ },
+ "errTooLarge": {
+  "message": "Inhalt ist zu groß"
+ },
+ "errGeneric": {
+  "message": "Fehlgeschlagen – bitte Netzwerk prüfen und erneut versuchen"
+ },
+ "errCopy": {
+  "message": "Kopieren fehlgeschlagen – bitte Code manuell kopieren"
+ },
+ "copied": {
+  "message": "Kopiert"
+ },
+ "expires": {
+  "message": "Zum Abholen scannen · läuft um $1 ab",
+  "placeholders": {
+   "time": {
+    "content": "$1",
+    "example": "12:30"
+   }
+  }
+ },
+ "expiresOnce": {
+  "message": "Nur einmal abholbar"
+ },
+ "expiredNotice": {
+  "message": "Der Abholcode ist abgelaufen"
+ },
+ "siteLang": {
+  "message": "de"
+ }
+}

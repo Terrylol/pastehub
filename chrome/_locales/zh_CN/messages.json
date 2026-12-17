@@ -1,0 +1,137 @@
+{
+ "extName": {
+  "message": "得福传输 · PasteHub"
+ },
+ "extDescription": {
+  "message": "在浏览器里发送文字、网页链接和图片，用二维码或六位取件码跨设备接收。"
+ },
+ "popupTitle": {
+  "message": "得福传输"
+ },
+ "brandName": {
+  "message": "得福传输"
+ },
+ "brandTag": {
+  "message": "PASTEHUB"
+ },
+ "navSend": {
+  "message": "发送"
+ },
+ "navReceive": {
+  "message": "取件"
+ },
+ "editorPlaceholder": {
+  "message": "粘贴文字、图片或链接…"
+ },
+ "previewAlt": {
+  "message": "待发送图片"
+ },
+ "removeImage": {
+  "message": "移除图片"
+ },
+ "currentPage": {
+  "message": "↗ 当前网页"
+ },
+ "addImage": {
+  "message": "＋ 图片"
+ },
+ "captureArea": {
+  "message": "截取可见区域"
+ },
+ "onceOnly": {
+  "message": "仅可提取一次"
+ },
+ "validFor": {
+  "message": "10 分钟有效"
+ },
+ "sendNow": {
+  "message": "立即发送 →"
+ },
+ "uploadNotice": {
+  "message": "确认后上传到得福服务器，非端到端加密。"
+ },
+ "qrAlt": {
+  "message": "取件二维码"
+ },
+ "copyCode": {
+  "message": "复制取件码"
+ },
+ "copyLink": {
+  "message": "复制链接"
+ },
+ "sendAgain": {
+  "message": "继续发送"
+ },
+ "pickupHeading": {
+  "message": "输入 6 位取件码"
+ },
+ "openPickup": {
+  "message": "打开取件页 →"
+ },
+ "pickupNotice": {
+  "message": "在得福官网查看内容，无需登录。"
+ },
+ "privacyLink": {
+  "message": "隐私说明"
+ },
+ "openSite": {
+  "message": "打开官网 ↗"
+ },
+ "menuSend": {
+  "message": "用得福传输发送…"
+ },
+ "errImageType": {
+  "message": "请选择 10 MB 内的 PNG、JPEG 或 WebP"
+ },
+ "errNotWebPage": {
+  "message": "请在普通网页上打开插件"
+ },
+ "errCapture": {
+  "message": "此页面无法截图，请粘贴图片"
+ },
+ "statusWorking": {
+  "message": "处理中，请勿关闭…"
+ },
+ "errInvalid": {
+  "message": "取件码无效或已过期"
+ },
+ "errGone": {
+  "message": "已失效"
+ },
+ "errRate": {
+  "message": "操作频繁，请稍后再试"
+ },
+ "errInput": {
+  "message": "请检查输入内容"
+ },
+ "errTooLarge": {
+  "message": "内容过大"
+ },
+ "errGeneric": {
+  "message": "操作失败，请检查网络后重试"
+ },
+ "errCopy": {
+  "message": "复制失败，请手动复制取件码"
+ },
+ "copied": {
+  "message": "已复制"
+ },
+ "expires": {
+  "message": "扫码取件 · $1 到期",
+  "placeholders": {
+   "time": {
+    "content": "$1",
+    "example": "12:30"
+   }
+  }
+ },
+ "expiresOnce": {
+  "message": "仅限一次"
+ },
+ "expiredNotice": {
+  "message": "取件码已到期"
+ },
+ "siteLang": {
+  "message": "zh"
+ }
+}

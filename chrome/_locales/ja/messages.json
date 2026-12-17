@@ -1,0 +1,137 @@
+{
+ "extName": {
+  "message": "PasteHub"
+ },
+ "extDescription": {
+  "message": "ブラウザからテキストやリンク、画像を送信し、QRコードや6桁のコードで別の端末で受け取れます。"
+ },
+ "popupTitle": {
+  "message": "PasteHub"
+ },
+ "brandName": {
+  "message": "PasteHub"
+ },
+ "brandTag": {
+  "message": "PasteHub"
+ },
+ "navSend": {
+  "message": "送信"
+ },
+ "navReceive": {
+  "message": "受取"
+ },
+ "editorPlaceholder": {
+  "message": "テキスト・画像・リンクを貼り付け…"
+ },
+ "previewAlt": {
+  "message": "送信する画像"
+ },
+ "removeImage": {
+  "message": "画像を削除"
+ },
+ "currentPage": {
+  "message": "↗ 現在のページ"
+ },
+ "addImage": {
+  "message": "＋ 画像"
+ },
+ "captureArea": {
+  "message": "表示領域をキャプチャ"
+ },
+ "onceOnly": {
+  "message": "一度だけ取得可能"
+ },
+ "validFor": {
+  "message": "10分間有効"
+ },
+ "sendNow": {
+  "message": "今すぐ送信 →"
+ },
+ "uploadNotice": {
+  "message": "確認後、PasteHub のサーバーへアップロードされます。エンドツーエンド暗号化ではありません。"
+ },
+ "qrAlt": {
+  "message": "受取 QR コード"
+ },
+ "copyCode": {
+  "message": "受取コードをコピー"
+ },
+ "copyLink": {
+  "message": "リンクをコピー"
+ },
+ "sendAgain": {
+  "message": "続けて送信"
+ },
+ "pickupHeading": {
+  "message": "6桁の受取コードを入力"
+ },
+ "openPickup": {
+  "message": "受取ページを開く →"
+ },
+ "pickupNotice": {
+  "message": "PasteHub のサイトで内容を確認できます。ログインは不要です。"
+ },
+ "privacyLink": {
+  "message": "プライバシー"
+ },
+ "openSite": {
+  "message": "サイトを開く ↗"
+ },
+ "menuSend": {
+  "message": "PasteHub で送信…"
+ },
+ "errImageType": {
+  "message": "10 MB 以下の PNG・JPEG・WebP 画像を選んでください"
+ },
+ "errNotWebPage": {
+  "message": "通常のウェブページで拡張機能を開いてください"
+ },
+ "errCapture": {
+  "message": "このページはキャプチャできません。画像を貼り付けてください"
+ },
+ "statusWorking": {
+  "message": "処理中です。閉じないでください…"
+ },
+ "errInvalid": {
+  "message": "受取コードが無効か、期限切れです"
+ },
+ "errGone": {
+  "message": "この転送は無効になりました"
+ },
+ "errRate": {
+  "message": "操作が頻繁すぎます。しばらくしてから試してください"
+ },
+ "errInput": {
+  "message": "入力内容を確認してください"
+ },
+ "errTooLarge": {
+  "message": "コンテンツが大きすぎます"
+ },
+ "errGeneric": {
+  "message": "失敗しました。ネットワークを確認して再試行してください"
+ },
+ "errCopy": {
+  "message": "コピーに失敗しました。受取コードを手動でコピーしてください"
+ },
+ "copied": {
+  "message": "コピーしました"
+ },
+ "expires": {
+  "message": "スキャンして受取 · 有効期限 $1",
+  "placeholders": {
+   "time": {
+    "content": "$1",
+    "example": "12:30"
+   }
+  }
+ },
+ "expiresOnce": {
+  "message": "一度だけ取得可能"
+ },
+ "expiredNotice": {
+  "message": "受取コードの有効期限が切れました"
+ },
+ "siteLang": {
+  "message": "ja"
+ }
+}

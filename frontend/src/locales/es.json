@@ -56,5 +56,11 @@
   "Online Clipboard for Sharing Text and Images Across Devices": "Portapapeles en línea para compartir texto e imágenes",
   "Share text and images without an account. Expires in 10 minutes.": "Comparte texto e imágenes sin registrarte. Caducan en 10 minutos.",
   "Guides": "Guías",
-  "Guides for moving text and images.": "Guías para mover texto e imágenes."
+  "Guides for moving text and images.": "Guías para mover texto e imágenes.",
+  "Chrome extension": "Extensión de Chrome",
+  "or": "o",
+  "Share": "Compartir",
+  "Menu": "Menú",
+  "Scan or enter the code on another device.": "Escanea o introduce el código en otro dispositivo.",
+  "Userscript": "Script de usuario"
 }

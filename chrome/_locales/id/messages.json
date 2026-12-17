@@ -1,0 +1,137 @@
+{
+ "extName": {
+  "message": "PasteHub"
+ },
+ "extDescription": {
+  "message": "Kirim teks, tautan, dan gambar langsung dari peramban, lalu terima di perangkat lain dengan kode QR atau kode enam karakter."
+ },
+ "popupTitle": {
+  "message": "PasteHub"
+ },
+ "brandName": {
+  "message": "PasteHub"
+ },
+ "brandTag": {
+  "message": "PasteHub"
+ },
+ "navSend": {
+  "message": "Kirim"
+ },
+ "navReceive": {
+  "message": "Ambil"
+ },
+ "editorPlaceholder": {
+  "message": "Tempel teks, gambar, atau tautan…"
+ },
+ "previewAlt": {
+  "message": "Gambar yang akan dikirim"
+ },
+ "removeImage": {
+  "message": "Hapus gambar"
+ },
+ "currentPage": {
+  "message": "↗ Halaman saat ini"
+ },
+ "addImage": {
+  "message": "＋ Gambar"
+ },
+ "captureArea": {
+  "message": "Tangkap area yang terlihat"
+ },
+ "onceOnly": {
+  "message": "Hanya bisa diambil sekali"
+ },
+ "validFor": {
+  "message": "Berlaku 10 menit"
+ },
+ "sendNow": {
+  "message": "Kirim sekarang →"
+ },
+ "uploadNotice": {
+  "message": "Konten diunggah ke server PasteHub setelah Anda mengonfirmasi. Bukan enkripsi ujung ke ujung."
+ },
+ "qrAlt": {
+  "message": "Kode QR pengambilan"
+ },
+ "copyCode": {
+  "message": "Salin kode pengambilan"
+ },
+ "copyLink": {
+  "message": "Salin tautan"
+ },
+ "sendAgain": {
+  "message": "Kirim lagi"
+ },
+ "pickupHeading": {
+  "message": "Masukkan kode 6 karakter"
+ },
+ "openPickup": {
+  "message": "Buka halaman pengambilan →"
+ },
+ "pickupNotice": {
+  "message": "Lihat kontennya di situs PasteHub. Tanpa akun."
+ },
+ "privacyLink": {
+  "message": "Privasi"
+ },
+ "openSite": {
+  "message": "Buka situs ↗"
+ },
+ "menuSend": {
+  "message": "Kirim dengan PasteHub…"
+ },
+ "errImageType": {
+  "message": "Pilih gambar PNG, JPEG, atau WebP di bawah 10 MB"
+ },
+ "errNotWebPage": {
+  "message": "Buka ekstensi di halaman web biasa"
+ },
+ "errCapture": {
+  "message": "Halaman ini tidak bisa ditangkap, tempel gambar saja"
+ },
+ "statusWorking": {
+  "message": "Memproses, jangan tutup…"
+ },
+ "errInvalid": {
+  "message": "Kode tidak valid atau sudah kedaluwarsa"
+ },
+ "errGone": {
+  "message": "Transfer ini sudah tidak tersedia"
+ },
+ "errRate": {
+  "message": "Terlalu banyak permintaan, coba lagi nanti"
+ },
+ "errInput": {
+  "message": "Periksa kembali isian Anda"
+ },
+ "errTooLarge": {
+  "message": "Konten terlalu besar"
+ },
+ "errGeneric": {
+  "message": "Gagal, periksa jaringan lalu coba lagi"
+ },
+ "errCopy": {
+  "message": "Gagal menyalin, salin kode secara manual"
+ },
+ "copied": {
+  "message": "Tersalin"
+ },
+ "expires": {
+  "message": "Pindai untuk mengambil · berakhir pukul $1",
+  "placeholders": {
+   "time": {
+    "content": "$1",
+    "example": "12:30"
+   }
+  }
+ },
+ "expiresOnce": {
+  "message": "Hanya bisa diambil sekali"
+ },
+ "expiredNotice": {
+  "message": "Kode pengambilan sudah kedaluwarsa"
+ },
+ "siteLang": {
+  "message": "id"
+ }
+}

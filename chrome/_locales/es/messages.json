@@ -1,0 +1,137 @@
+{
+ "extName": {
+  "message": "PasteHub"
+ },
+ "extDescription": {
+  "message": "Envía texto, enlaces e imágenes desde el navegador y recíbelo en otro dispositivo con un QR o un código de seis caracteres."
+ },
+ "popupTitle": {
+  "message": "PasteHub"
+ },
+ "brandName": {
+  "message": "PasteHub"
+ },
+ "brandTag": {
+  "message": "PasteHub"
+ },
+ "navSend": {
+  "message": "Enviar"
+ },
+ "navReceive": {
+  "message": "Recibir"
+ },
+ "editorPlaceholder": {
+  "message": "Pega texto, una imagen o un enlace…"
+ },
+ "previewAlt": {
+  "message": "Imagen para enviar"
+ },
+ "removeImage": {
+  "message": "Quitar imagen"
+ },
+ "currentPage": {
+  "message": "↗ Página actual"
+ },
+ "addImage": {
+  "message": "＋ Imagen"
+ },
+ "captureArea": {
+  "message": "Capturar área visible"
+ },
+ "onceOnly": {
+  "message": "Una sola descarga"
+ },
+ "validFor": {
+  "message": "Válido 10 minutos"
+ },
+ "sendNow": {
+  "message": "Enviar ahora →"
+ },
+ "uploadNotice": {
+  "message": "El contenido se sube al servidor de PasteHub tras confirmar. No es cifrado de extremo a extremo."
+ },
+ "qrAlt": {
+  "message": "Código QR de recogida"
+ },
+ "copyCode": {
+  "message": "Copiar código"
+ },
+ "copyLink": {
+  "message": "Copiar enlace"
+ },
+ "sendAgain": {
+  "message": "Enviar otro"
+ },
+ "pickupHeading": {
+  "message": "Introduce el código de 6 caracteres"
+ },
+ "openPickup": {
+  "message": "Abrir página de recogida →"
+ },
+ "pickupNotice": {
+  "message": "Consulta el contenido en el sitio de PasteHub. Sin iniciar sesión."
+ },
+ "privacyLink": {
+  "message": "Privacidad"
+ },
+ "openSite": {
+  "message": "Abrir sitio web ↗"
+ },
+ "menuSend": {
+  "message": "Enviar con PasteHub…"
+ },
+ "errImageType": {
+  "message": "Elige una imagen PNG, JPEG o WebP de menos de 10 MB"
+ },
+ "errNotWebPage": {
+  "message": "Abre la extensión en una página web normal"
+ },
+ "errCapture": {
+  "message": "No se puede capturar esta página; pega una imagen"
+ },
+ "statusWorking": {
+  "message": "Procesando, no cierres esto…"
+ },
+ "errInvalid": {
+  "message": "El código no es válido o ha caducado"
+ },
+ "errGone": {
+  "message": "Esta transferencia ya no está disponible"
+ },
+ "errRate": {
+  "message": "Demasiadas solicitudes; inténtalo más tarde"
+ },
+ "errInput": {
+  "message": "Revisa lo que has introducido"
+ },
+ "errTooLarge": {
+  "message": "El contenido es demasiado grande"
+ },
+ "errGeneric": {
+  "message": "Ha fallado; comprueba tu red e inténtalo de nuevo"
+ },
+ "errCopy": {
+  "message": "No se pudo copiar; copia el código a mano"
+ },
+ "copied": {
+  "message": "Copiado"
+ },
+ "expires": {
+  "message": "Escanea para recoger · caduca a las $1",
+  "placeholders": {
+   "time": {
+    "content": "$1",
+    "example": "12:30"
+   }
+  }
+ },
+ "expiresOnce": {
+  "message": "Una sola descarga"
+ },
+ "expiredNotice": {
+  "message": "El código de recogida ha caducado"
+ },
+ "siteLang": {
+  "message": "es"
+ }
+}

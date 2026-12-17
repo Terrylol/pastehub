@@ -95,6 +95,476 @@
           "a": "不需要。扫二维码或者输入六个字符就够了。"
         }
       ]
+    },
+    "zh-TW": {
+      "title": "把手機上的截圖傳到電腦",
+      "description": "用 QR 碼把照片或截圖送到另一台裝置。PasteHub 圖片保留十分鐘，不用註冊也不用裝 App，單張上限 10 MB。",
+      "h1": "把手機上的截圖傳到電腦",
+      "lead": "截兩次圖太浪費，傳到聊天工具又會留在對方的聊天記錄裡。有一條不留痕跡的路。",
+      "sections": [
+        {
+          "h2": "怎麼用",
+          "body": [
+            "在有圖片的裝置上開啟 https://www.defu5.top ，按 Ctrl 加 V 直接貼上截圖，或把檔案拖到頁面上。",
+            "圖片會直接上傳到儲存空間，頁面給你一個六位取件碼和 QR 碼。",
+            "在另一台裝置上掃 QR 碼，或輸入六個字元，圖片就出來了，倒計時結束前都能儲存。",
+            "按儲存即可。全程沒有帳號，聊天記錄裡也不會留下副本。"
+          ]
+        },
+        {
+          "h2": "為什麼不讓它進聊天工具",
+          "body": [
+            "所有聊天工具都會把檔案留下來。這份副本比傳輸本身活得更久，之後在別人的裝置上還能被搜尋到。",
+            "十分鐘的臨時傳輸是另一種形態：圖片在你搬運它的過程中存在，然後消失。",
+            "如果只允許一個接收者開啟，用「限看一次」，第一次開啟即銷毀。"
+          ]
+        },
+        {
+          "h2": "幾個限制",
+          "body": [
+            "圖片最大 10 MB，支援 JPEG、PNG 和 WebP。",
+            "內容會經過伺服器，不是端對端加密。敏感檔案請不要用這個方式傳送。",
+            "目前只支援文字和圖片，還沒有檔案傳輸。"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "多久之內要取走？",
+          "a": "傳送後十分鐘。超過時間碼就失效。"
+        },
+        {
+          "q": "可以傳任意檔案嗎？",
+          "a": "目前只能傳圖片，最大 10 MB。文件和壓縮檔還不支援。"
+        },
+        {
+          "q": "接收方需要註冊嗎？",
+          "a": "不需要。掃 QR 碼或輸入六個字元就夠了。"
+        }
+      ]
+    },
+    "ja": {
+      "title": "スマホのスクリーンショットをPCに送る",
+      "description": "QRコードで写真やスクリーンショットを別の端末へ。PasteHubは画像を10分だけ保持し、アカウントもアプリも不要、アップロードは10MBまでです。",
+      "h1": "スマホのスクリーンショットをPCに送る",
+      "lead": "スクリーンショットを2回撮るのは無駄です。チャットアプリに送ると相手の履歴にコピーが残ります。何も残さない方法があります。",
+      "sections": [
+        {
+          "h2": "使い方",
+          "body": [
+            "画像のある端末で https://www.defu5.top を開きます。Ctrl + V でクリップボードのスクリーンショットをそのまま貼り付け、ファイルをページにドラッグしてもかまいません。",
+            "アップロードはストレージへ直接行われ、ページが6文字のコードとQRコードを返します。",
+            "もう一台の端末でQRコードをスキャンするか6文字を入力します。画像が表示され、カウントダウンが終わるまで保存できます。",
+            "保存ボタンで保存してください。チャット履歴には何も残らず、途中までアカウント登録も不要でした。"
+          ]
+        },
+        {
+          "h2": "なぜチャットアプリに置かないのか",
+          "body": [
+            "どのメッセージアプリもファイルを保存します。そのコピーは転送より長く残り、後から端末の所有者に見つかることもあります。",
+            "10分の一時的な転送は別の形です。画像はあなたが運んでいる間だけ存在し、運んだ後は消えます。",
+            "開く相手を一人のみに限定したい場合は「一度だけ表示」を使ってください。最初に開いた時点で消費されます。"
+          ]
+        },
+        {
+          "h2": "知っておくべき制限",
+          "body": [
+            "画像は最大10MB。形式はJPEG、PNG、WebPです。",
+            "内容はサーバーを経由するため、エンドツーエンド暗号化ではありません。機密書類は送らないでください。",
+            "ファイル転送はまだなく、対応しているのはテキストと画像だけです。"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "どのくらいの間に受け取ればよいですか？",
+          "a": "送信から10分間です。それ以降はコードが使えなくなります。"
+        },
+        {
+          "q": "どんなファイルでも送れますか？",
+          "a": "今のところ画像のみ、最大10MBです。書類やアーカイブはまだ対応していません。"
+        },
+        {
+          "q": "受け取る側にアカウントは必要ですか？",
+          "a": "不要です。QRコードをスキャンするか6文字を入力すれば十分です。"
+        }
+      ]
+    },
+    "ko": {
+      "title": "휴대폰 스크린샷을 PC로 옮기기",
+      "description": "QR 코드로 사진이나 스크린샷을 다른 기기로 넘기세요. PasteHub는 이미지를 10분만 보관하고, 계정도 앱도 필요 없으며, 업로드는 10MB까지입니다.",
+      "h1": "휴대폰 스크린샷을 PC로 옮기기",
+      "lead": "스크린샷을 두 번 찍는 건 낭비입니다. 채팅 앱으로 보내면 상대의 기록에 사본이 남습니다. 아무것도 남기지 않는 방법이 있습니다.",
+      "sections": [
+        {
+          "h2": "사용 방법",
+          "body": [
+            "이미지가 있는 기기에서 https://www.defu5.top 을 여세요. Ctrl + V 로 클립보드의 스크린샷을 그대로 붙여 넣거나, 파일을 페이지로 끌어다 놓으세요.",
+            "업로드는 저장소로 바로 진행되고, 화면에는 6자리 코드와 QR 코드가 함께 나타납니다.",
+            "다른 기기에서 QR 코드를 스캔하거나 여섯 글자를 입력하면 이미지가 뜨고, 카운트다운이 끝날 때까지 저장할 수 있습니다.",
+            "저장 버튼으로 저장하세요. 채팅 기록에는 아무것도 남지 않고, 중간에 계정도 만들지 않았습니다."
+          ]
+        },
+        {
+          "h2": "왜 채팅 앱에 안 남기는가",
+          "body": [
+            "모든 메시지 앱은 파일을 보관합니다. 그 사본은 전송보다 오래 남고 나중에 기기 주인이 찾아낼 수도 있습니다.",
+            "10분짜리 임시 전송은 다른 방식입니다. 이미지는 옮기는 동안에만 존재하고, 옮기고 나면 사라집니다.",
+            "열 수 있는 사람을 한 명으로 제한하려면 '한 번만 보기'를 쓰세요. 처음 열면 바로 소비됩니다."
+          ]
+        },
+        {
+          "h2": "알아둘 제한",
+          "body": [
+            "이미지는 최대 10MB, 형식은 JPEG, PNG, WebP입니다.",
+            "내용이 서버를 거치므로 종단 간 암호화가 아닙니다. 민감한 문서는 이 방법으로 보내지 마세요.",
+            "파일 전송은 아직 없고, 텍스트와 이미지만 지원합니다."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "얼마나 안에 받아야 하나요?",
+          "a": "보낸 지 10분 안입니다. 그 시간이 지나면 코드가 더 이상 먹통이 됩니다."
+        },
+        {
+          "q": "어떤 파일이든 보낼 수 있나요?",
+          "a": "지금은 이미지만, 최대 10MB까지 가능합니다. 문서와 압축 파일은 아직 지원하지 않습니다."
+        },
+        {
+          "q": "받는 쪽에 계정이 필요한가요?",
+          "a": "필요 없습니다. QR 코드를 스캔하거나 여섯 글자를 입력하면 됩니다."
+        }
+      ]
+    },
+    "es": {
+      "title": "Mueve una captura de pantalla del móvil al ordenador",
+      "description": "Copia una foto o captura a otro dispositivo con un código QR. PasteHub guarda las imágenes durante diez minutos, no necesita cuenta ni app y limita las subidas a 10 MB.",
+      "h1": "Mueve una captura de pantalla del móvil al ordenador",
+      "lead": "Hacer la captura dos veces es un desperdicio. Mandarla por una app de chat deja una copia en el historial de otra persona. Hay una forma que no deja rastro.",
+      "sections": [
+        {
+          "h2": "Cómo funciona",
+          "body": [
+            "Abre https://www.defu5.top en el dispositivo que tiene la imagen. Pulsa Ctrl y V para pegar la captura directamente del portapapeles, o arrastra el archivo a la página.",
+            "La subida va directa al almacenamiento y la página te da un código de seis caracteres con un código QR al lado.",
+            "En el otro dispositivo, escanea el código QR o escribe los seis caracteres. La imagen aparece y está disponible hasta que se agote el temporizador.",
+            "Guárdala con el botón de guardar. No queda nada en ningún historial de chat y en ningún momento hizo falta una cuenta."
+          ]
+        },
+        {
+          "h2": "Por qué el archivo nunca aterriza en una app de chat",
+          "body": [
+            "Todas las apps de mensajería guardan el archivo. Esa copia sobrevive a la transferencia y luego puede buscar quien sea dueño del dispositivo.",
+            "Una transferencia temporal de diez minutos tiene otra forma: la imagen existe mientras la mueves y después desaparece.",
+            "Si solo una persona debe poder abrirla, usa la opción de una sola vista. Se consume al abrirla por primera vez."
+          ]
+        },
+        {
+          "h2": "Límites que conviene conocer",
+          "body": [
+            "Imágenes de hasta diez megabytes, en JPEG, PNG o WebP.",
+            "El contenido pasa por el servidor, así que no tiene cifrado de extremo a extremo. No mandes documentos sensibles por esta vía.",
+            "Todavía no hay transferencia de archivos, solo texto e imágenes."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "¿Cuánto tiempo tengo para recogerla?",
+          "a": "Diez minutos desde que la envías. Pasado ese tiempo el código deja de funcionar."
+        },
+        {
+          "q": "¿Puedo enviar cualquier tipo de archivo?",
+          "a": "Por ahora solo imágenes, hasta diez megabytes. Los documentos y los archivos comprimidos todavía no son compatibles."
+        },
+        {
+          "q": "¿El receptor necesita una cuenta?",
+          "a": "No. Basta con escanear el código QR o escribir seis caracteres."
+        }
+      ]
+    },
+    "fr": {
+      "title": "Transférez une capture d'écran de votre téléphone à votre ordinateur",
+      "description": "Copiez une photo ou une capture vers un autre appareil avec un QR code. PasteHub garde les images dix minutes, ne demande ni compte ni application et limite l'envoi à 10 Mo.",
+      "h1": "Transférez une capture d'écran de votre téléphone à votre ordinateur",
+      "lead": "Faire une capture deux fois, c'est du gaspillage. L'envoyer via une application de messagerie laisse une copie dans l'historique de quelqu'un d'autre. Voici une méthode qui ne laisse rien.",
+      "sections": [
+        {
+          "h2": "Comment ça marche",
+          "body": [
+            "Ouvrez https://www.defu5.top sur l'appareil qui contient l'image. Appuyez sur Ctrl et V pour coller une capture directement depuis le presse-papiers, ou faites glisser le fichier sur la page.",
+            "L'envoi part directement vers le stockage, et la page vous remet un code à six caractères avec un QR code à côté.",
+            "Sur l'autre appareil, scannez le QR code ou saisissez les six caractères. L'image s'affiche et reste disponible jusqu'à la fin du compte à rebours.",
+            "Enregistrez-la avec le bouton d'enregistrement. Rien ne reste dans un historique de discussion et aucun compte n'a été nécessaire à un moment quelconque."
+          ]
+        },
+        {
+          "h2": "Pourquoi le fichier n'atterrit jamais dans une application de messagerie",
+          "body": [
+            "Chaque application de messagerie conserve le fichier. Cette copie survit au transfert et peut être retrouvée plus tard par le propriétaire de l'appareil.",
+            "Un transfert temporaire de dix minutes a une autre forme : l'image existe pendant que vous la déplacez, puis elle disparaît.",
+            "Si un seul destinataire doit pouvoir l'ouvrir, utilisez l'option « vue unique ». Elle est consommée à la première ouverture."
+          ]
+        },
+        {
+          "h2": "Les limites à connaître",
+          "body": [
+            "Images jusqu'à dix mégaoctets, en JPEG, PNG ou WebP.",
+            "Le contenu passe par le serveur, il n'est donc pas chiffré de bout en bout. N'envoyez pas de documents sensibles par ce canal.",
+            "Il n'y a pas encore de transfert de fichiers, seulement du texte et des images."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Combien de temps ai-je pour le récupérer ?",
+          "a": "Dix minutes après l'envoi. Passé ce délai, le code ne fonctionne plus."
+        },
+        {
+          "q": "Puis-je envoyer n'importe quel type de fichier ?",
+          "a": "Pour l'instant, des images uniquement, jusqu'à dix mégaoctets. Les documents et les archives ne sont pas encore pris en charge."
+        },
+        {
+          "q": "Le destinataire a-t-il besoin d'un compte ?",
+          "a": "Non. Scanner le QR code ou saisir six caractères suffit."
+        }
+      ]
+    },
+    "de": {
+      "title": "Screenshot vom Handy auf den Computer bringen",
+      "description": "Ein Foto oder einen Screenshot per QR-Code auf ein anderes Gerät holen. PasteHub hält Bilder zehn Minuten, braucht weder Konto noch App und begrenzt Uploads auf 10 MB.",
+      "h1": "Screenshot vom Handy auf den Computer bringen",
+      "lead": "Denselben Screenshot zweimal zu machen ist verschwenderisch. Über eine Chat-App zu schicken, hinterlässt eine Kopie im Verlauf anderer. Es gibt einen Weg, der nichts zurücklässt.",
+      "sections": [
+        {
+          "h2": "So funktioniert es",
+          "body": [
+            "Öffnen Sie https://www.defu5.top auf dem Gerät, auf dem sich das Bild befindet. Drücken Sie Strg und V, um einen Screenshot direkt aus der Zwischenablage einzufügen, oder ziehen Sie die Datei auf die Seite.",
+            "Der Upload geht direkt in den Speicher, und die Seite gibt Ihnen einen sechsstelligen Code und daneben einen QR-Code.",
+            "Am anderen Gerät scannen Sie den QR-Code oder tippen die sechs Zeichen ein. Das Bild erscheint und bleibt verfügbar, bis der Countdown abläuft.",
+            "Speichern Sie es mit dem Speichern-Knopf. Es bleibt nichts in einem Chatverlauf, und zu keinem Zeitpunkt war ein Konto nötig."
+          ]
+        },
+        {
+          "h2": "Warum die Datei nie in einer Chat-App landet",
+          "body": [
+            "Jede Messaging-App behält die Datei. Diese Kopie überlebt den Transfer und lässt sich später von demjenigen finden, dem das Gerät gehört.",
+            "Eine zehnminütige temporäre Übertragung hat eine andere Form: Das Bild existiert, während Sie es bewegen, und danach ist es weg.",
+            "Wenn nur ein Empfänger es öffnen darf, nutzen Sie die Einmal-Ansicht. Sie wird beim ersten Öffnen verbraucht."
+          ]
+        },
+        {
+          "h2": "Grenzen, die man kennen sollte",
+          "body": [
+            "Bilder bis zehn Megabyte, als JPEG, PNG oder WebP.",
+            "Der Inhalt läuft durch den Server, ist also nicht durchgehend verschlüsselt. Senden Sie so keine sensiblen Dokumente.",
+            "Es gibt noch keine Dateiübertragung, nur Text und Bilder."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Wie lange habe ich zum Abrufen?",
+          "a": "Zehn Minuten ab dem Senden. Danach funktioniert der Code nicht mehr."
+        },
+        {
+          "q": "Kann ich jeden Dateityp senden?",
+          "a": "Vorher nur Bilder, bis zehn Megabyte. Dokumente und Archive werden noch nicht unterstützt."
+        },
+        {
+          "q": "Braucht der Empfänger ein Konto?",
+          "a": "Nein. Es genügt, den QR-Code zu scannen oder sechs Zeichen einzugeben."
+        }
+      ]
+    },
+    "pt": {
+      "title": "Mova um print do celular para o computador",
+      "description": "Copie uma foto ou print para outro dispositivo com um QR code. O PasteHub guarda imagens por dez minutos, não pede conta nem aplicativo e limita o envio a 10 MB.",
+      "h1": "Mova um print do celular para o computador",
+      "lead": "Tirar o mesmo print duas vezes é desperdício. Mandar por um app de chat deixa uma cópia no histórico de outra pessoa. Existe um jeito que não deixa rastro.",
+      "sections": [
+        {
+          "h2": "Como funciona",
+          "body": [
+            "Abra https://www.defu5.top no dispositivo que tem a imagem. Use Ctrl e V para colar um print direto da área de transferência, ou arraste o arquivo para a página.",
+            "O envio vai direto para o armazenamento, e a página devolve um código de seis caracteres com um QR code ao lado.",
+            "No outro dispositivo, leia o QR code ou digite os seis caracteres. A imagem aparece e fica disponível até o contador zerar.",
+            "Salve com o botão de salvar. Nada fica em nenhum histórico de conversa e em nenhum momento foi preciso ter conta."
+          ]
+        },
+        {
+          "h2": "Por que o arquivo nunca cai em um app de chat",
+          "body": [
+            "Todo app de mensagens guarda o arquivo. Essa cópia sobrevive à transferência e depois pode ser encontrada por quem for dono do aparelho.",
+            "Uma transferência temporária de dez minutos tem outra forma: a imagem existe enquanto você a move e depois simplesmente some.",
+            "Se só uma pessoa pode abrir, use a opção de visualização única. Ela é consumida na primeira abertura."
+          ]
+        },
+        {
+          "h2": "Limites que vale conhecer",
+          "body": [
+            "Imagens de até dez megabytes, em JPEG, PNG ou WebP.",
+            "O conteúdo passa pelo servidor, então não tem criptografia ponta a ponta. Não envie documentos sensíveis assim.",
+            "Ainda não existe transferência de arquivos, apenas texto e imagens."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Quanto tempo eu tenho para retirar?",
+          "a": "Dez minutos a partir do envio. Depois disso o código deixa de funcionar."
+        },
+        {
+          "q": "Posso enviar qualquer tipo de arquivo?",
+          "a": "Por enquanto só imagens, até dez megabytes. Documentos e arquivos compactados ainda não têm suporte."
+        },
+        {
+          "q": "Quem recebe precisa de conta?",
+          "a": "Não. Ler o QR code ou digitar os seis caracteres basta."
+        }
+      ]
+    },
+    "ru": {
+      "title": "Перенесите скриншот с телефона на компьютер",
+      "description": "Скопируйте фото или скриншот на другое устройство по QR-коду. PasteHub хранит изображения десять минут, не требует аккаунта и приложения, а загрузка ограничена 10 МБ.",
+      "h1": "Перенесите скриншот с телефона на компьютер",
+      "lead": "Делать один и тот же скриншот дважды — расточительство. Отправка через мессенджер оставляет копию в чужой истории. Есть способ, который не оставляет ничего.",
+      "sections": [
+        {
+          "h2": "Как это работает",
+          "body": [
+            "Откройте https://www.defu5.top на устройстве, где лежит изображение. Нажмите Ctrl и V, чтобы вставить скриншот прямо из буфера обмена, или перетащите файл на страницу.",
+            "Загрузка идёт сразу в хранилище, а страница выдаёт шестизначный код и QR-код рядом с ним.",
+            "На другом устройстве отсканируйте QR-код или введите шесть символов. Изображение появится и будет доступно до конца отсчёта.",
+            "Сохраните его кнопкой сохранения. Ничего не остаётся в истории чатов, и аккаунт ни разу не понадобился."
+          ]
+        },
+        {
+          "h2": "Почему файл не попадает в мессенджер",
+          "body": [
+            "Любое приложение для сообщений сохраняет файл. Эта копия живёт дольше самой передачи, и её потом может найти тот, кому принадлежит устройство.",
+            "Десятиминутная временная передача устроена иначе: изображение существует, пока вы его переносите, а потом исчезает.",
+            "Если открыть должен только один получатель, включите режим «один просмотр». Он расходуется при первом открытии."
+          ]
+        },
+        {
+          "h2": "Ограничения, о которых стоит знать",
+          "body": [
+            "Изображения до десяти мегабайт, в формате JPEG, PNG или WebP.",
+            "Содержимое проходит через сервер, поэтому сквозного шифрования нет. Не отправляйте так чувствительные документы.",
+            "Передачи файлов пока нет, есть только текст и изображения."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Сколько у меня есть времени на получение?",
+          "a": "Десять минут с момента отправки. После этого код перестаёт работать."
+        },
+        {
+          "q": "Можно отправить файл любого типа?",
+          "a": "Пока только изображения, до десяти мегабайт. Документы и архивы ещё не поддерживаются."
+        },
+        {
+          "q": "Нужен ли получателю аккаунт?",
+          "a": "Нет. Достаточно отсканировать QR-код или ввести шесть символов."
+        }
+      ]
+    },
+    "vi": {
+      "title": "Chuyển ảnh chụp màn hình từ điện thoại sang máy tính",
+      "description": "Chuyển một bức ảnh hoặc ảnh chụp màn hình sang thiết bị khác bằng mã QR. PasteHub giữ ảnh trong mười phút, không cần tài khoản hay ứng dụng, và giới hạn tải lên ở 10 MB.",
+      "h1": "Chuyển ảnh chụp màn hình từ điện thoại sang máy tính",
+      "lead": "Chụp màn hình hai lần là lãng phí. Gửi qua ứng dụng nhắn tin sẽ để lại một bản sao trong lịch sử của người khác. Có cách không để lại gì cả.",
+      "sections": [
+        {
+          "h2": "Cách dùng",
+          "body": [
+            "Mở https://www.defu5.top trên thiết bị đang giữ ảnh. Nhấn Ctrl và V để dán thẳng ảnh chụp màn hình từ bộ nhớ tạm, hoặc kéo tệp vào trang.",
+            "Ảnh được tải thẳng lên nơi lưu trữ, và trang sẽ đưa cho bạn một mã sáu ký tự kèm mã QR.",
+            "Trên thiết bị kia, quét mã QR hoặc gõ sáu ký tự. Ảnh sẽ hiện ra và vẫn lưu được cho tới khi hết thời gian đếm ngược.",
+            "Bấm nút lưu để lưu lại. Không có gì còn sót trong lịch sử chat, và suốt quá trình không cần tài khoản."
+          ]
+        },
+        {
+          "h2": "Vì sao tệp không bao giờ nằm trong ứng dụng nhắn tin",
+          "body": [
+            "Mọi ứng dụng nhắn tin đều lưu lại tệp. Bản sao đó sống lâu hơn lần truyền và sau này chủ máy có thể tìm thấy.",
+            "Một lần truyền tạm thời mười phút mang hình hài khác: ảnh tồn tại suốt lúc bạn chuyển nó, rồi biến mất.",
+            "Nếu chỉ một người nhận được phép mở, hãy dùng tuỳ chọn \"xem một lần\". Nó bị tiêu thụ ngay lần mở đầu tiên."
+          ]
+        },
+        {
+          "h2": "Vài giới hạn nên biết",
+          "body": [
+            "Ảnh tối đa mười megabyte, định dạng JPEG, PNG hoặc WebP.",
+            "Nội dung đi qua máy chủ nên không được mã hóa đầu cuối. Đừng gửi tài liệu nhạy cảm theo cách này.",
+            "Hiện chưa có chức năng chuyển tệp, mới chỉ có văn bản và hình ảnh."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Tôi có bao lâu để lấy?",
+          "a": "Mười phút kể từ lúc gửi. Sau thời điểm đó mã hết hiệu lực."
+        },
+        {
+          "q": "Có thể gửi mọi loại tệp không?",
+          "a": "Hiện chỉ gửi được ảnh, tối đa mười megabyte. Tài liệu và tệp nén chưa được hỗ trợ."
+        },
+        {
+          "q": "Bên nhận có cần tài khoản không?",
+          "a": "Không. Quét mã QR hoặc gõ sáu ký tự là đủ."
+        }
+      ]
+    },
+    "id": {
+      "title": "Pindahkan tangkapan layar dari ponsel ke komputer",
+      "description": "Salin foto atau tangkapan layar ke perangkat lain lewat kode QR. PasteHub menyimpan gambar selama sepuluh menit, tanpa akun dan tanpa aplikasi, serta membatasi unggahan sampai 10 MB.",
+      "h1": "Pindahkan tangkapan layar dari ponsel ke komputer",
+      "lead": "Mengambil tangkapan layar dua kali itu boros. Mengirimnya lewat aplikasi pesan meninggalkan salinan di riwayat orang lain. Ada cara yang tidak meninggalkan apa pun.",
+      "sections": [
+        {
+          "h2": "Cara kerjanya",
+          "body": [
+            "Buka https://www.defu5.top di perangkat yang menyimpan gambarnya. Tekan Ctrl dan V untuk menempel tangkapan layar langsung dari papan klip, atau seret filenya ke halaman.",
+            "Unggahan langsung menuju penyimpanan, dan halaman memberi Anda kode enam karakter beserta kode QR di sebelahnya.",
+            "Di perangkat lain, pindai kode QR atau ketik enam karakter itu. Gambar muncul dan tetap tersedia sampai hitung mundur habis.",
+            "Simpan dengan tombol simpan. Tidak ada yang tertinggal di riwayat percakapan dan tidak pernah perlu akun."
+          ]
+        },
+        {
+          "h2": "Mengapa filenya tidak pernah masuk ke aplikasi pesan",
+          "body": [
+            "Setiap aplikasi pesan menyimpan filenya. Salinan itu bertahan lebih lama daripada transfernya dan bisa ditemukan kemudian oleh pemilik perangkat.",
+            "Transfer sementara sepuluh menit punya bentuk lain: gambar ada selama Anda memindahkannya, lalu hilang.",
+            "Kalau hanya satu penerima yang boleh membuka, pakai opsi sekali lihat. Opsi itu habis terpakai saat pertama dibuka."
+          ]
+        },
+        {
+          "h2": "Batasan yang perlu diketahui",
+          "body": [
+            "Gambar sampai sepuluh megabyte, dalam JPEG, PNG atau WebP.",
+            "Konten melewati server, jadi tidak terenkripsi ujung ke ujung. Jangan mengirim dokumen sensitif dengan cara ini.",
+            "Belum ada transfer file, hanya teks dan gambar."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Berapa lama saya punya waktu mengambilnya?",
+          "a": "Sepuluh menit sejak dikirim. Setelah itu kodenya berhenti berlaku."
+        },
+        {
+          "q": "Bisakah saya mengirim semua jenis file?",
+          "a": "Untuk sekarang hanya gambar, sampai sepuluh megabyte. Dokumen dan arsip belum didukung."
+        },
+        {
+          "q": "Apakah penerima perlu akun?",
+          "a": "Tidak. Cukup pindai kode QR atau ketik enam karakter."
+        }
+      ]
     }
   }
 }

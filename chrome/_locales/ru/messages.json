@@ -1,0 +1,137 @@
+{
+ "extName": {
+  "message": "PasteHub"
+ },
+ "extDescription": {
+  "message": "Отправляйте текст, ссылки и изображения из браузера и получайте их на другом устройстве по QR-коду или шестизначному коду."
+ },
+ "popupTitle": {
+  "message": "PasteHub"
+ },
+ "brandName": {
+  "message": "PasteHub"
+ },
+ "brandTag": {
+  "message": "PasteHub"
+ },
+ "navSend": {
+  "message": "Отправить"
+ },
+ "navReceive": {
+  "message": "Забрать"
+ },
+ "editorPlaceholder": {
+  "message": "Вставьте текст, изображение или ссылку…"
+ },
+ "previewAlt": {
+  "message": "Изображение для отправки"
+ },
+ "removeImage": {
+  "message": "Убрать изображение"
+ },
+ "currentPage": {
+  "message": "↗ Текущая страница"
+ },
+ "addImage": {
+  "message": "＋ Изображение"
+ },
+ "captureArea": {
+  "message": "Снимок видимой области"
+ },
+ "onceOnly": {
+  "message": "Забрать только один раз"
+ },
+ "validFor": {
+  "message": "Действует 10 минут"
+ },
+ "sendNow": {
+  "message": "Отправить →"
+ },
+ "uploadNotice": {
+  "message": "После подтверждения содержимое загружается на сервер PasteHub. Это не сквозное шифрование."
+ },
+ "qrAlt": {
+  "message": "QR-код для получения"
+ },
+ "copyCode": {
+  "message": "Копировать код"
+ },
+ "copyLink": {
+  "message": "Копировать ссылку"
+ },
+ "sendAgain": {
+  "message": "Отправить ещё"
+ },
+ "pickupHeading": {
+  "message": "Введите 6-значный код"
+ },
+ "openPickup": {
+  "message": "Открыть страницу получения →"
+ },
+ "pickupNotice": {
+  "message": "Посмотрите содержимое на сайте PasteHub. Вход не нужен."
+ },
+ "privacyLink": {
+  "message": "Конфиденциальность"
+ },
+ "openSite": {
+  "message": "Открыть сайт ↗"
+ },
+ "menuSend": {
+  "message": "Отправить через PasteHub…"
+ },
+ "errImageType": {
+  "message": "Выберите изображение PNG, JPEG или WebP меньше 10 МБ"
+ },
+ "errNotWebPage": {
+  "message": "Откройте расширение на обычной веб-странице"
+ },
+ "errCapture": {
+  "message": "Не удалось снять эту страницу — вставьте изображение"
+ },
+ "statusWorking": {
+  "message": "Обработка, не закрывайте окно…"
+ },
+ "errInvalid": {
+  "message": "Код недействителен или истёк"
+ },
+ "errGone": {
+  "message": "Эта передача больше недоступна"
+ },
+ "errRate": {
+  "message": "Слишком много запросов, попробуйте позже"
+ },
+ "errInput": {
+  "message": "Проверьте введённые данные"
+ },
+ "errTooLarge": {
+  "message": "Содержимое слишком большое"
+ },
+ "errGeneric": {
+  "message": "Сбой, проверьте сеть и повторите"
+ },
+ "errCopy": {
+  "message": "Не удалось скопировать — скопируйте код вручную"
+ },
+ "copied": {
+  "message": "Скопировано"
+ },
+ "expires": {
+  "message": "Отсканируйте, чтобы забрать · до $1",
+  "placeholders": {
+   "time": {
+    "content": "$1",
+    "example": "12:30"
+   }
+  }
+ },
+ "expiresOnce": {
+  "message": "Забрать только один раз"
+ },
+ "expiredNotice": {
+  "message": "Срок действия кода истёк"
+ },
+ "siteLang": {
+  "message": "ru"
+ }
+}
