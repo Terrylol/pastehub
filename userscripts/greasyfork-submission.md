@@ -20,6 +20,7 @@
 | Greasy Fork 字段 | 填什么 |
 |---|---|
 | 脚本名称 | PasteHub — Quick Share |
+| 许可证 | MIT（写在脚本头部的 `// @license MIT`，不可省略） |
 | 代码 | https://www.defu5.top/extension/pastehub.user.js 的全文 |
 | 功能介绍 | listing.zh-CN.txt 全文 |
 | 类别 | 其他 |
@@ -38,6 +39,7 @@
 | 脚本大小 ≤ 2 MB | 35 KB |
 | 不得指向替代下载源 | 未声明 @updateURL / @downloadURL，更新由 Greasy Fork 托管 |
 | 必须有实际功能 | 划词发送、图片/链接传输、二维码取件，非纯跳转 |
+| 必须声明 @license | 已加 `// @license MIT`，仓库根目录附 MIT LICENSE |
 | 不得含作者自利功能 | 无统计、无广告、无挖矿；不读取页面内容 |
 | 不得高频检查更新 | 无自行更新逻辑 |
 | 允许推广作者官网与仓库 | 已在功能介绍中列出官网与 GitHub 地址 |

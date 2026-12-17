@@ -17,6 +17,7 @@
 // @namespace    https://www.defu5.top/
 // @version      1.0.0
 // @author       Terrylol
+// @license      MIT
 // @homepageURL  https://www.defu5.top/
 // @supportURL   https://github.com/Terrylol/pastehub/issues
 // @match        https://*/*
