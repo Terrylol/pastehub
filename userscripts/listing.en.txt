@@ -1,0 +1,35 @@
+PasteHub — Quick Share (Cross-Device Clipboard)
+
+Select text, a link or an image on any page, confirm, and send it to PasteHub (https://www.defu5.top/). Pick it up on your phone by QR code, or on another computer with a six-character code.
+
+WHAT IT DOES
+· Selection send — select any text and a "↗ PasteHub" button appears next to your cursor. Click it, check the content, send.
+· Links — select a page address and send it, then open it on your phone.
+· Images — select an image on the page, or paste a screenshot. PNG, JPEG and WebP, up to 10 MB.
+· Cross-device clipboard — press Alt + Shift + U to open the panel, then receive with a six-character code.
+· One-time pickup — tick "only once" so the content expires as soon as it is collected.
+· QR pickup — a QR code is shown right after sending.
+
+HOW TO USE
+1. Install Tampermonkey.
+2. Install this script and reload the page.
+3. Select some text on any page. A "↗ PasteHub" button appears.
+4. Click it, verify the content, press Send.
+5. Scan the QR code with your phone, or open https://www.defu5.top/ on another device and type the six-character code.
+
+Shortcuts: Alt + Shift + U opens the panel, Ctrl / ⌘ + Enter sends.
+
+BROWSER SUPPORT
+Chrome, Edge, Firefox and any browser that runs Tampermonkey. Best on desktop.
+
+PRIVACY AND SAFETY
+· The script only talks to the network after you press Send. Content is transferred over HTTPS to www.defu5.top.
+· It never reads or uploads page content on its own, and keeps no browsing history. No analytics, no tracking.
+· Transfers are not end-to-end encrypted. Do not send passwords, private links or sensitive screenshots.
+· Content expires after 10 minutes.
+
+ABOUT
+PasteHub is a temporary cross-device transfer tool. No account, no sign-in, nothing kept.
+Website: https://www.defu5.top/
+Source: https://github.com/Terrylol/pastehub
+Issues: https://github.com/Terrylol/pastehub/issues
