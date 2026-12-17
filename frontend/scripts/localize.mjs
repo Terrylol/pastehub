@@ -14,7 +14,7 @@ const urls=[base]
 for(const c of codes){
  const t=JSON.parse(await readFile(`src/locales/${c}.json`,'utf8'))
  const title='PasteHub - '+t['Online Clipboard for Sharing Text and Images Across Devices'],desc=t['Share text and images without an account. Expires in 10 minutes.']
- if(!desc||Object.keys(t).length!==56)throw Error(c)
+ if(!desc||Object.keys(t).length!==58)throw Error(c)
  const url=base+c+'/';urls.push(url)
  const doc=html.replace('lang="en"',`lang="${c==='zh'?'zh-CN':c}"`).replaceAll('PasteHub - Online Clipboard for Sharing Text and Images Across Devices',title).replace(/(description" content=")[^"]*/g,(_,s)=>s+desc).replace('canonical" href="'+base,'canonical" href="'+url).replace('og:url" content="'+base,'og:url" content="'+url)
  await mkdir(`dist/${c}`,{recursive:true});await writeFile(`dist/${c}/index.html`,render(doc,url,c==='zh'?'zh-CN':c,t))

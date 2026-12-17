@@ -1,0 +1,124 @@
+{
+  "slug": "phone-to-computer",
+  "href": "/guides/phone-to-computer/",
+  "locales": {
+    "en": {
+      "title": "Send text from your phone to your computer without an app",
+      "description": "Move a link, an address, a code or a note from phone to computer in seconds. No install, no account, no email to yourself. PasteHub uses a six character pickup code and wipes the content after ten minutes.",
+      "h1": "Send text from your phone to your computer",
+      "lead": "You found a link on your phone. Now you are at your desk and the code is on the other side of the room. Here is the shortest path that does not involve emailing yourself.",
+      "sections": [
+        {
+          "h2": "The three step version",
+          "body": [
+            "On your phone, open https://www.defu5.top and paste the text into the box. Press send, or use Ctrl and Enter on a desktop keyboard.",
+            "A six character code and a QR code appear on the screen.",
+            "On your computer, open the same site, type the six characters into the pickup box and the text is there. Tap copy and paste it wherever you need it."
+          ]
+        },
+        {
+          "h2": "Why not email it to yourself",
+          "body": [
+            "Email works, but it means signing in on a shared or work computer and remembering to sign out again. Some office machines block webmail entirely.",
+            "Messaging apps need a QR login session before the first message works. If the computer belongs to somebody else, that session stays on their machine.",
+            "PasteHub needs neither. The computer only types six characters into a public page, and the code stops working ten minutes later."
+          ]
+        },
+        {
+          "h2": "When the other device is not next to you",
+          "body": [
+            "The pickup page also has a share link. Send that link to the other device through any channel you already trust.",
+            "If you want the content to be readable exactly once, tick the one time view box before sending. The first device that opens it gets the content, and every later attempt fails, even for you.",
+            "After the receiving side opens the content, the sending page shows that it was picked up, without revealing who opened it."
+          ]
+        },
+        {
+          "h2": "What works well for this",
+          "body": [
+            "Links you want to open on a bigger screen.",
+            "Addresses, tracking numbers and booking references.",
+            "Snippets you started typing on the phone and want to finish on a keyboard.",
+            "A screenshot you want on the computer, up to ten megabytes."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Do I need to install anything?",
+          "a": "No. It runs in any modern browser. The page can also be added to your home screen so it behaves like a small app, but that is optional."
+        },
+        {
+          "q": "Is my text private?",
+          "a": "It travels over HTTPS, but it passes through the server on its way to the other device, so it is not end to end encrypted. Do not send passwords or keys this way."
+        },
+        {
+          "q": "What happens to the text afterwards?",
+          "a": "It expires ten minutes after sending and is deleted from the server on a regular schedule."
+        },
+        {
+          "q": "Does it work between an iPhone and a Windows PC?",
+          "a": "Yes. Any browser on any platform works, including when the two devices are on different networks."
+        }
+      ]
+    },
+    "zh": {
+      "title": "不用 App，把手机上的文字传到电脑",
+      "description": "几秒钟把链接、地址、验证码或笔记从手机传到电脑。不用安装、不用注册、不用发邮件给自己。PasteHub 用六位取件码接力，内容十分钟后自动失效。",
+      "h1": "把手机上的文字传到电脑",
+      "lead": "你在手机上看到一个链接，走回电脑前，验证码却留在手机那头。有一条更短的路，不需要给自己发邮件。",
+      "sections": [
+        {
+          "h2": "三步版本",
+          "body": [
+            "在手机上打开 https://www.defu5.top ，把文字粘进输入框，按发送（桌面端可以按 Ctrl 加 Enter）。",
+            "屏幕上会出现六位取件码和一个二维码。",
+            "在电脑上打开同一个网址，在取件码框里输入那六个字符，内容就出现了。点复制，粘到你需要的地方。"
+          ]
+        },
+        {
+          "h2": "为什么不用发邮件给自己",
+          "body": [
+            "邮件当然可以，但你要在公用电脑或公司电脑上登录，还要记得退出。有些机器干脆把网页邮箱禁掉了。",
+            "即时通讯工具需要扫码登录，第一次用要等二维码会话建立。如果那台电脑不属于你，这个会话会留在别人的机器上。",
+            "PasteHub 两样都不需要。电脑只在一个公开页面上输入六个字符，十分钟后这个码就失效。"
+          ]
+        },
+        {
+          "h2": "另一台设备不在旁边的时候",
+          "body": [
+            "取件页面同时提供分享链接，通过你信任的任何方式发到另一台设备即可。",
+            "如果希望内容只能被打开一次，发送前勾选「仅可查看一次」。第一个打开的设备拿到内容，之后所有人（包括你自己）都打不开了。",
+            "接收端打开内容后，发送页面会显示「已提取」，但不会透露是谁打开的。"
+          ]
+        },
+        {
+          "h2": "特别适合这样用",
+          "body": [
+            "想在电脑大屏上打开的链接。",
+            "地址、物流单号、订单编号。",
+            "在手机上起了个头、想在键盘上接着写的句子。",
+            "想在电脑上看清楚的截图，最大 10 MB。"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "需要安装什么吗？",
+          "a": "不需要。任何现代浏览器都能用。也可以把页面添加到主屏幕，像个小应用一样打开，但这是可选的。"
+        },
+        {
+          "q": "我的文字安全吗？",
+          "a": "传输过程使用 HTTPS，但内容会经过服务器，不是端到端加密。请不要用它传递密码或密钥。"
+        },
+        {
+          "q": "之后内容会怎样？",
+          "a": "发送十分钟后过期，服务器会按计划清理。"
+        },
+        {
+          "q": "iPhone 和 Windows 电脑之间能用吗？",
+          "a": "可以。任何平台的浏览器都支持，两台设备不在同一个网络也没问题。"
+        }
+      ]
+    }
+  }
+}

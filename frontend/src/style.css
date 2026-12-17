@@ -21,6 +21,8 @@ button { min-height: 38px; border: 1px solid #1769e0; border-radius: 2px; backgr
 
 /* 语言切换与首页交互控件 */
 .header-actions { display: flex; align-items: center; gap: 14px; }
+.guides-link { color:#546982; font:500 12px 'DM Mono',monospace; text-decoration:none; padding:7px 0; }
+.guides-link:hover { color:#1769e0; }
 .demo-composer-bar,.result-meta { flex-wrap:wrap; }
 .minimal-demo h1,.result-minimal h1 { overflow-wrap:anywhere; }
 .page .minimal-demo { padding-block:clamp(26px,6vh,76px) clamp(44px,9vh,108px); }

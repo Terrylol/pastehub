@@ -20,6 +20,7 @@ function choose(e:Event){
         <select class="lang-toggle" :aria-label="tr('Switch language','切换语言')" :value="lang" @change="choose">
           <option v-for="(name,code) in languages" :key="code" :value="code">{{ name }}</option>
         </select>
+        <a class="guides-link" href="/guides/">{{ tr('Guides', '使用指南') }}</a>
       </div>
     </header>
 

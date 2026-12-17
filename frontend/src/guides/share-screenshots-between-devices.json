@@ -1,0 +1,100 @@
+{
+  "slug": "share-screenshots-between-devices",
+  "href": "/guides/share-screenshots-between-devices/",
+  "locales": {
+    "en": {
+      "title": "Move a screenshot from your phone to your computer",
+      "description": "Copy a photo or screenshot to another device with a QR code. PasteHub keeps images for ten minutes, needs no account and no app, and limits uploads to 10 MB.",
+      "h1": "Move a screenshot from your phone to your computer",
+      "lead": "Taking a screenshot twice is wasteful. Sending it through a chat app leaves a copy in someone else's history. Here is a way that leaves nothing behind.",
+      "sections": [
+        {
+          "h2": "How it works",
+          "body": [
+            "Open https://www.defu5.top on the device that holds the image. Press Ctrl and V to paste a screenshot straight from the clipboard, or drag the file onto the page.",
+            "The upload happens directly to storage, and the page hands you a six character code with a QR code next to it.",
+            "On the other device, scan the QR code or type the six characters. The image appears and stays available until the timer runs out.",
+            "Save it with the save button. Nothing is left in a chat history and no account was needed at any point."
+          ]
+        },
+        {
+          "h2": "Why the file never lands in a chat app",
+          "body": [
+            "Every messaging app keeps the file. That copy outlives the transfer and can be searched later by whoever owns the device.",
+            "A ten minute temporary transfer is a different shape: the image exists while you move it, and then it is gone.",
+            "If a single recipient should be the only one able to open it, use the one time view option. It is consumed on first open."
+          ]
+        },
+        {
+          "h2": "Limits worth knowing",
+          "body": [
+            "Images up to ten megabytes, in JPEG, PNG or WebP.",
+            "The content passes through the server, so it is not end to end encrypted. Do not send sensitive documents this way.",
+            "There is no file transfer yet, only text and images."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "How long do I have to pick it up?",
+          "a": "Ten minutes from sending. After that the code stops working."
+        },
+        {
+          "q": "Can I send any file type?",
+          "a": "Only images for now, up to ten megabytes. Documents and archives are not supported yet."
+        },
+        {
+          "q": "Does the recipient need an account?",
+          "a": "No. Scanning the QR code or typing six characters is enough."
+        }
+      ]
+    },
+    "zh": {
+      "title": "把手机上的截图传到电脑",
+      "description": "用二维码把照片或截图送到另一台设备。PasteHub 图片保留十分钟，不用注册也不用装 App，单张上限 10 MB。",
+      "h1": "把手机上的截图传到电脑",
+      "lead": "截两次图太浪费，发到聊天工具里又会留在对方的聊天记录里。有一条不留痕迹的路。",
+      "sections": [
+        {
+          "h2": "怎么用",
+          "body": [
+            "在有图片的设备上打开 https://www.defu5.top ，按 Ctrl 加 V 直接粘贴截图，或者把文件拖到页面上。",
+            "图片会直接上传到存储，页面给你一个六位取件码和二维码。",
+            "在另一台设备上扫二维码，或者输入六个字符，图片就出来了，在倒计时结束前都能保存。",
+            "点保存即可。全程没有账号，聊天记录里也不会留下副本。"
+          ]
+        },
+        {
+          "h2": "为什么不让它进聊天工具",
+          "body": [
+            "所有聊天工具都会把文件留下来。这份副本比传输本身活得更久，之后在别人的设备上还能被搜到。",
+            "十分钟的临时传输是另一种形态：图片在你搬运它的过程中存在，然后消失。",
+            "如果只允许一个接收者打开，用「仅可查看一次」，第一次打开即销毁。"
+          ]
+        },
+        {
+          "h2": "几个限制",
+          "body": [
+            "图片最大 10 MB，支持 JPEG、PNG 和 WebP。",
+            "内容会经过服务器，不是端到端加密。敏感文件请不要用这个方式传送。",
+            "目前只支持文本和图片，还没有文件传输。"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "多久之内要取走？",
+          "a": "发送后十分钟。超过时间码就失效。"
+        },
+        {
+          "q": "可以传任意文件吗？",
+          "a": "目前只能传图片，最大 10 MB。文档和压缩包还不支持。"
+        },
+        {
+          "q": "接收方需要注册吗？",
+          "a": "不需要。扫二维码或者输入六个字符就够了。"
+        }
+      ]
+    }
+  }
+}
