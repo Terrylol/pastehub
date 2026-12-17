@@ -19,8 +19,8 @@
   "Could not pick up. Try again.": "Retrait impossible. Réessayez.",
   "Paste something first.": "Collez du contenu.",
   "Could not send. Try again.": "Échec de l’envoi. Réessayez.",
-  "Your 10-minute": "Votre presse-papiers",
-  "temporary clipboard.": "pour 10 minutes.",
+  "Copy here.": "Copiez ici.",
+  "Paste anywhere.": "Collez partout.",
   "Paste text, or paste an image": "Collez du texte ou une image",
   "Content to send": "Contenu à envoyer",
   "Image to send": "Image à envoyer",
@@ -51,8 +51,8 @@
   "It may have expired or been deleted by its creator. Temporary content cannot be restored.": "Il a expiré ou a été supprimé. Restauration impossible.",
   "Create a new delivery": "Nouvel envoi",
   "Switch language": "Changer de langue",
-  "Temporary content, gone in 10 minutes.": "Le contenu disparaît après 10 minutes.",
+  "No sign-up. No installation. Gone in 10 minutes.": "Sans compte ni installation. Expire après 10 minutes.",
   "Code digit": "Position du code",
-  "10-minute clipboard": "Presse-papiers de 10 minutes",
+  "Online Clipboard for Sharing Text and Images Across Devices": "Presse-papiers en ligne pour partager du texte et des images",
   "Share text and images without an account. Expires in 10 minutes.": "Partagez du texte et des images sans compte. Expiration après 10 minutes."
 }

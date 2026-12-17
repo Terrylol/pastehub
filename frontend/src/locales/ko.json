@@ -19,8 +19,8 @@
   "Could not pick up. Try again.": "받지 못했습니다. 다시 시도하세요.",
   "Paste something first.": "먼저 내용을 붙여 넣으세요.",
   "Could not send. Try again.": "전송 실패. 다시 시도하세요.",
-  "Your 10-minute": "10분 동안 쓰는",
-  "temporary clipboard.": "임시 클립보드",
+  "Copy here.": "여기서 복사하고",
+  "Paste anywhere.": "어디서나 붙여넣기",
   "Paste text, or paste an image": "텍스트 또는 이미지 붙여넣기",
   "Content to send": "보낼 내용",
   "Image to send": "보낼 이미지",
@@ -51,8 +51,8 @@
   "It may have expired or been deleted by its creator. Temporary content cannot be restored.": "만료되었거나 보낸 사람이 삭제했습니다. 복구할 수 없습니다.",
   "Create a new delivery": "새로 보내기",
   "Switch language": "언어 변경",
-  "Temporary content, gone in 10 minutes.": "10분 후 자동으로 사라집니다.",
+  "No sign-up. No installation. Gone in 10 minutes.": "가입과 설치 없이 사용하세요. 10분 후 자동으로 사라집니다.",
   "Code digit": "코드 자리",
-  "10-minute clipboard": "10분 임시 클립보드",
+  "Online Clipboard for Sharing Text and Images Across Devices": "기기 간 텍스트와 이미지 공유를 위한 온라인 클립보드",
   "Share text and images without an account. Expires in 10 minutes.": "로그인 없이 텍스트와 이미지를 공유하세요. 10분 후 만료됩니다."
 }

@@ -19,8 +19,8 @@
   "Could not pick up. Try again.": "取件失败，请重试。",
   "Paste something first.": "先粘贴点内容。",
   "Could not send. Try again.": "发送失败，请重试。",
-  "Your 10-minute": "你的 10 分钟",
-  "temporary clipboard.": "临时剪贴板。",
+  "Copy here.": "随处复制，",
+  "Paste anywhere.": "随处粘贴。",
   "Paste text, or paste an image": "粘贴文本，或者粘贴图片",
   "Content to send": "要发送的内容",
   "Image to send": "要发送的图片",
@@ -51,8 +51,8 @@
   "It may have expired or been deleted by its creator. Temporary content cannot be restored.": "它可能已过期或被创建者删除。临时内容无法恢复。",
   "Create a new delivery": "创建新的投递",
   "Switch language": "切换语言",
-  "Temporary content, gone in 10 minutes.": "临时内容，10 分钟后消失。",
+  "No sign-up. No installation. Gone in 10 minutes.": "无需登录，无需安装，10 分钟后自动过期。",
   "Code digit": "取件码第",
-  "10-minute clipboard": "10 分钟临时剪贴板",
+  "Online Clipboard for Sharing Text and Images Across Devices": "在线剪贴板，跨设备传输文字和图片",
   "Share text and images without an account. Expires in 10 minutes.": "无需登录，跨设备分享文本与图片，10 分钟后自动过期。"
 }

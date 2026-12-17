@@ -19,8 +19,8 @@
   "Could not pick up. Try again.": "Could not pick up. Try again.",
   "Paste something first.": "Paste something first.",
   "Could not send. Try again.": "Could not send. Try again.",
-  "Your 10-minute": "Your 10-minute",
-  "temporary clipboard.": "temporary clipboard.",
+  "Copy here.": "Copy here.",
+  "Paste anywhere.": "Paste anywhere.",
   "Paste text, or paste an image": "Paste text, or paste an image",
   "Content to send": "Content to send",
   "Image to send": "Image to send",
@@ -51,8 +51,8 @@
   "It may have expired or been deleted by its creator. Temporary content cannot be restored.": "It may have expired or been deleted by its creator. Temporary content cannot be restored.",
   "Create a new delivery": "Create a new delivery",
   "Switch language": "Switch language",
-  "Temporary content, gone in 10 minutes.": "Temporary content, gone in 10 minutes.",
+  "No sign-up. No installation. Gone in 10 minutes.": "No sign-up. No installation. Gone in 10 minutes.",
   "Code digit": "Code digit",
-  "10-minute clipboard": "10-minute clipboard",
+  "Online Clipboard for Sharing Text and Images Across Devices": "Online Clipboard for Sharing Text and Images Across Devices",
   "Share text and images without an account. Expires in 10 minutes.": "Share text and images without an account. Expires in 10 minutes."
 }

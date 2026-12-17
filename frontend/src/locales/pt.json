@@ -19,8 +19,8 @@
   "Could not pick up. Try again.": "Falha ao receber. Tente novamente.",
   "Paste something first.": "Cole algo primeiro.",
   "Could not send. Try again.": "Falha ao enviar. Tente novamente.",
-  "Your 10-minute": "Área de transferência",
-  "temporary clipboard.": "por 10 minutos.",
+  "Copy here.": "Copie aqui.",
+  "Paste anywhere.": "Cole onde quiser.",
   "Paste text, or paste an image": "Cole texto ou uma imagem",
   "Content to send": "Conteúdo a enviar",
   "Image to send": "Imagem a enviar",
@@ -51,8 +51,8 @@
   "It may have expired or been deleted by its creator. Temporary content cannot be restored.": "Expirou ou foi excluído. Não é possível recuperá-lo.",
   "Create a new delivery": "Criar novo envio",
   "Switch language": "Alterar idioma",
-  "Temporary content, gone in 10 minutes.": "O conteúdo desaparece em 10 minutos.",
+  "No sign-up. No installation. Gone in 10 minutes.": "Sem cadastro nem instalação. Expira em 10 minutos.",
   "Code digit": "Posição do código",
-  "10-minute clipboard": "Área de transferência de 10 minutos",
+  "Online Clipboard for Sharing Text and Images Across Devices": "Área de transferência online para texto e imagens",
   "Share text and images without an account. Expires in 10 minutes.": "Compartilhe texto e imagens sem criar conta. O conteúdo expira em 10 minutos."
 }

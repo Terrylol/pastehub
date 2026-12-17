@@ -166,9 +166,9 @@ onBeforeUnmount(() => window.removeEventListener('keydown', onWindowKeydown))
 <template>
   <section class="minimal-demo" aria-labelledby="page-title">
     <h1 id="page-title">
-      {{ tr('Your 10-minute', '你的 10 分钟') }}<br />
-      <em>{{ tr('temporary clipboard.', '临时剪贴板。') }}</em>
+      <span>{{ tr('Copy here.', '随处复制，') }}</span><em>{{ tr('Paste anywhere.', '随处粘贴。') }}</em>
     </h1>
+    <p class="hero-caption">{{ tr('No sign-up. No installation. Gone in 10 minutes.', '无需登录，无需安装，10 分钟后自动过期。') }}</p>
 
     <form
       class="demo-composer"

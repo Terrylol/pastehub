@@ -19,8 +19,8 @@
   "Could not pick up. Try again.": "Не удалось получить. Повторите попытку.",
   "Paste something first.": "Сначала вставьте содержимое.",
   "Could not send. Try again.": "Ошибка отправки. Попробуйте снова.",
-  "Your 10-minute": "Буфер обмена",
-  "temporary clipboard.": "на 10 минут.",
+  "Copy here.": "Копируйте здесь.",
+  "Paste anywhere.": "Вставляйте где угодно.",
   "Paste text, or paste an image": "Вставьте текст или изображение",
   "Content to send": "Данные для отправки",
   "Image to send": "Изображение для отправки",
@@ -51,8 +51,8 @@
   "It may have expired or been deleted by its creator. Temporary content cannot be restored.": "Срок истёк или отправитель удалил данные. Восстановить их нельзя.",
   "Create a new delivery": "Новая отправка",
   "Switch language": "Сменить язык",
-  "Temporary content, gone in 10 minutes.": "Через 10 минут данные исчезнут.",
+  "No sign-up. No installation. Gone in 10 minutes.": "Без регистрации и установки. Через 10 минут данные исчезнут.",
   "Code digit": "Символ кода",
-  "10-minute clipboard": "Буфер обмена на 10 минут",
+  "Online Clipboard for Sharing Text and Images Across Devices": "Онлайн-буфер обмена для текста и изображений",
   "Share text and images without an account. Expires in 10 minutes.": "Обмен текстом и изображениями без регистрации. Данные исчезнут через 10 минут."
 }

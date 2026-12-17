@@ -19,8 +19,8 @@
   "Could not pick up. Try again.": "Gagal mengambil. Coba lagi.",
   "Paste something first.": "Tempel konten dahulu.",
   "Could not send. Try again.": "Gagal mengirim. Coba lagi.",
-  "Your 10-minute": "Papan klip Anda",
-  "temporary clipboard.": "selama 10 menit.",
+  "Copy here.": "Salin di sini.",
+  "Paste anywhere.": "Tempel di mana saja.",
   "Paste text, or paste an image": "Tempel teks atau gambar",
   "Content to send": "Konten yang dikirim",
   "Image to send": "Gambar yang dikirim",
@@ -51,8 +51,8 @@
   "It may have expired or been deleted by its creator. Temporary content cannot be restored.": "Sudah kedaluwarsa atau dihapus dan tidak dapat dipulihkan.",
   "Create a new delivery": "Buat kiriman baru",
   "Switch language": "Ganti bahasa",
-  "Temporary content, gone in 10 minutes.": "Konten hilang setelah 10 menit.",
+  "No sign-up. No installation. Gone in 10 minutes.": "Tanpa akun atau instalasi. Kedaluwarsa setelah 10 menit.",
   "Code digit": "Posisi kode",
-  "10-minute clipboard": "Papan klip 10 menit",
+  "Online Clipboard for Sharing Text and Images Across Devices": "Papan klip online untuk berbagi teks dan gambar",
   "Share text and images without an account. Expires in 10 minutes.": "Bagikan teks dan gambar tanpa akun. Otomatis kedaluwarsa setelah 10 menit."
 }

@@ -19,8 +19,8 @@
   "Could not pick up. Try again.": "Không thể nhận. Hãy thử lại.",
   "Paste something first.": "Hãy dán nội dung trước.",
   "Could not send. Try again.": "Không thể gửi. Hãy thử lại.",
-  "Your 10-minute": "Bộ nhớ tạm",
-  "temporary clipboard.": "trong 10 phút.",
+  "Copy here.": "Sao chép ở đây.",
+  "Paste anywhere.": "Dán ở mọi nơi.",
   "Paste text, or paste an image": "Dán văn bản hoặc hình ảnh",
   "Content to send": "Nội dung cần gửi",
   "Image to send": "Ảnh cần gửi",
@@ -51,8 +51,8 @@
   "It may have expired or been deleted by its creator. Temporary content cannot be restored.": "Nội dung đã hết hạn hoặc bị xóa và không thể khôi phục.",
   "Create a new delivery": "Tạo lượt gửi mới",
   "Switch language": "Đổi ngôn ngữ",
-  "Temporary content, gone in 10 minutes.": "Nội dung biến mất sau 10 phút.",
+  "No sign-up. No installation. Gone in 10 minutes.": "Không cần đăng ký hay cài đặt. Tự hết hạn sau 10 phút.",
   "Code digit": "Vị trí mã",
-  "10-minute clipboard": "Bộ nhớ tạm 10 phút",
+  "Online Clipboard for Sharing Text and Images Across Devices": "Bộ nhớ tạm trực tuyến để chia sẻ văn bản và hình ảnh",
   "Share text and images without an account. Expires in 10 minutes.": "Chia sẻ văn bản và ảnh không cần tài khoản. Tự hết hạn sau 10 phút."
 }

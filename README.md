@@ -13,7 +13,7 @@ PasteHub v1.0.0 lets you move text or an image between devices using a QR code, 
 - Node 22：`cd frontend && npm ci && npm run build && node scripts/release-check.mjs && npx vitest run && npx vitest run --config vitest.results.config.ts`。
 - Java 17：`cd backend && sh mvnw clean package`。生产升级前备份数据库，Flyway V3 添加一次性投递与首次打开字段。
 - 可选统计：等 Flyway V3 完成后，在 MySQL 应用库执行一次（不要重复执行） `deploy/stats-mysql.sql`，再设置随机的 `PASTEHUB_STATS_PASSWORD`。不要把生产配置提交到仓库。浏览器端使用本地随机标识估算访客数；汇总项包括来源类别、语言、设备与地区。
-- 流量统计默认关闭。勾选后本地保存随机 ID，取消后删除。浏览器启用 DNT 时不发送。Redis 流量汇总保留 35 天；MySQL 业务计数独立于流量统计。地区估算使用可选的 MaxMind GeoIP `/usr/share/GeoIP/GeoIP.dat`，缺失时显示未知。仅将覆盖写入 X-Forwarded-For 的反向代理加入 `PASTEHUB_TRUSTED_PROXIES`。
+- 流量统计默认开启，尊重已关闭的偏好及 DNT/GPC。页面不显示统计开关。随机 ID 仅保留在标签页的 sessionStorage。UV 估算的是独立会话，同一人多次打开可能重复计入。Redis 流量汇总保留 35 天；MySQL 业务计数独立于流量统计。地区估算使用可选的 MaxMind GeoIP `/usr/share/GeoIP/GeoIP.dat`，缺失时显示未知。仅将覆盖写入 X-Forwarded-For 的反向代理加入 `PASTEHUB_TRUSTED_PROXIES`。
 - 部署 `frontend/dist` 时保留各语言目录和根目录 `sw.js`。反向代理优先查找语言目录的 index.html，对 `/t/*`、`/created/*`、`/expired`、`/api/*` 和图片存储响应设置 `X-Robots-Tag: noindex` 与 `Cache-Control: no-store`。自托管需替换默认站点域名。
 
 ## 项目结构

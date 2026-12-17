@@ -11,7 +11,7 @@ const [html, robots, sitemap] = await Promise.all([
   read('public/sitemap.xml'),
 ])
 
-requireText(html, '<title>PasteHub — 10-Minute Temporary Clipboard</title>', 'index.html')
+requireText(html, '<title>PasteHub - Online Clipboard for Sharing Text and Images Across Devices</title>', 'index.html')
 requireText(html, 'name="description"', 'index.html')
 requireText(html, 'rel="canonical" href="https://www.defu5.top/"', 'index.html')
 requireText(html, 'property="og:title"', 'index.html')

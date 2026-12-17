@@ -19,8 +19,8 @@
   "Could not pick up. Try again.": "Abruf fehlgeschlagen. Erneut versuchen.",
   "Paste something first.": "Bitte zuerst etwas einfügen.",
   "Could not send. Try again.": "Senden fehlgeschlagen. Erneut versuchen.",
-  "Your 10-minute": "Deine Zwischenablage",
-  "temporary clipboard.": "für 10 Minuten.",
+  "Copy here.": "Hier kopieren.",
+  "Paste anywhere.": "Überall einfügen.",
   "Paste text, or paste an image": "Text oder Bild einfügen",
   "Content to send": "Zu sendender Inhalt",
   "Image to send": "Zu sendendes Bild",
@@ -51,8 +51,8 @@
   "It may have expired or been deleted by its creator. Temporary content cannot be restored.": "Abgelaufen oder gelöscht. Wiederherstellung nicht möglich.",
   "Create a new delivery": "Neue Übertragung",
   "Switch language": "Sprache wechseln",
-  "Temporary content, gone in 10 minutes.": "Nach 10 Minuten wird der Inhalt gelöscht.",
+  "No sign-up. No installation. Gone in 10 minutes.": "Ohne Anmeldung oder Installation. Nach 10 Minuten gelöscht.",
   "Code digit": "Codestelle",
-  "10-minute clipboard": "Zwischenablage für 10 Minuten",
+  "Online Clipboard for Sharing Text and Images Across Devices": "Online-Zwischenablage für Text und Bilder",
   "Share text and images without an account. Expires in 10 minutes.": "Text und Bilder ohne Anmeldung teilen. Nach 10 Minuten verfällt der Inhalt."
 }

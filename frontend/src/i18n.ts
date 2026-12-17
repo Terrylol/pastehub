@@ -23,7 +23,7 @@ export function setLang(next:Lang){lang.value=next;try{localStorage.setItem('pas
 export function toggleLang(){setLang(lang.value==='zh'?'en':'zh')}
 watch(lang,value=>{
  document.documentElement.lang=value==='zh'?'zh-CN':value
- document.title='PasteHub — '+tr('10-minute clipboard','10 分钟临时剪贴板')
+ document.title='PasteHub - '+tr('Online Clipboard for Sharing Text and Images Across Devices','在线剪贴板，跨设备传输文字和图片')
  const desc=tr('Share text and images without an account. Expires in 10 minutes.','无需登录，跨设备分享文本与图片，10 分钟后自动过期。')
  document.querySelectorAll('meta[name="description"],meta[property="og:description"]').forEach(el=>el.setAttribute('content',desc))
  document.querySelector('meta[property="og:title"]')?.setAttribute('content',document.title)

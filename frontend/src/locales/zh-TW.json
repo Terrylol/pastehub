@@ -19,8 +19,8 @@
   "Could not pick up. Try again.": "領取失敗，請重試。",
   "Paste something first.": "請先貼上內容。",
   "Could not send. Try again.": "傳送失敗，請重試。",
-  "Your 10-minute": "你的 10 分鐘",
-  "temporary clipboard.": "暫存剪貼簿。",
+  "Copy here.": "隨處複製，",
+  "Paste anywhere.": "隨處貼上。",
   "Paste text, or paste an image": "貼上文字或圖片",
   "Content to send": "要傳送的內容",
   "Image to send": "要傳送的圖片",
@@ -51,8 +51,8 @@
   "It may have expired or been deleted by its creator. Temporary content cannot be restored.": "可能已過期或遭傳送者刪除，無法復原。",
   "Create a new delivery": "建立新傳輸",
   "Switch language": "切換語言",
-  "Temporary content, gone in 10 minutes.": "暫存內容將在 10 分鐘後消失。",
+  "No sign-up. No installation. Gone in 10 minutes.": "免登入，免安裝，10 分鐘後自動過期。",
   "Code digit": "代碼位置",
-  "10-minute clipboard": "10 分鐘暫存剪貼簿",
+  "Online Clipboard for Sharing Text and Images Across Devices": "線上剪貼簿，跨裝置傳送文字與圖片",
   "Share text and images without an account. Expires in 10 minutes.": "免登入，跨裝置分享文字與圖片，10 分鐘後自動過期。"
 }
