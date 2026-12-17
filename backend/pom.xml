@@ -10,7 +10,7 @@
 	</parent>
 	<groupId>app.pastehub</groupId>
 	<artifactId>pastehub-api</artifactId>
-	<version>0.0.1-SNAPSHOT</version>
+	<version>1.0.0</version>
 	<name>pastehub-api</name>
 	<description>PasteHub API</description>
 	<url/>
@@ -30,6 +30,7 @@
 		<java.version>17</java.version>
 	</properties>
 	<dependencies>
+        <dependency><groupId>com.maxmind.geoip</groupId><artifactId>geoip-api</artifactId><version>1.3.1</version></dependency>
 		<dependency>
 			<groupId>org.springframework.boot</groupId>
 			<artifactId>spring-boot-starter-actuator</artifactId>

@@ -8,6 +8,7 @@ import java.time.Clock;
 import java.time.Duration;
 import java.time.Instant;
 import java.util.HexFormat;
+import java.util.Optional;
 import java.util.UUID;
 
 import org.springframework.dao.DataIntegrityViolationException;
@@ -39,7 +40,7 @@ public class TransferService {
     }
 
     @Transactional
-    CreatedTransfer create(String content) {
+    CreatedTransfer create(String content, boolean once) {
         Instant createdAt = clock.instant();
         String deleteToken = randomValue(TOKEN_ALPHABET, 43);
         String deleteTokenHash = sha256(deleteToken);
@@ -50,10 +51,11 @@ public class TransferService {
                     content,
                     deleteTokenHash,
                     createdAt,
-                    createdAt.plus(TRANSFER_TTL));
+                    createdAt.plus(TRANSFER_TTL),
+                    once);
             try {
                 repository.saveAndFlush(transfer);
-                return new CreatedTransfer(transfer.id(), transfer.pickupCode(), transfer.expiresAt(), deleteToken);
+                return new CreatedTransfer(transfer.id(), transfer.pickupCode(), transfer.expiresAt(), deleteToken, once);
             } catch (DataIntegrityViolationException exception) {
                 // A code collision is retried; UUID collisions and other database failures remain unlikely but visible.
                 if (attempt == MAX_CODE_ATTEMPTS - 1) throw exception;
@@ -62,9 +64,14 @@ public class TransferService {
         throw new IllegalStateException("Unable to allocate pickup code");
     }
 
+    /**
+     * Legacy read path. One-time transfers are never served here so that their single redemption stays unique.
+     */
     @Transactional
     RetrievedTransfer retrieve(String id) {
         Transfer transfer = requireLive(repository.findById(id).orElseThrow(TransferUnavailableException::new));
+        if (transfer.onceFlag()) throw new TransferUnavailableException();
+        transfer.markOpened(clock.instant());
         return new RetrievedTransfer(transfer.content(), transfer.expiresAt());
     }
 
@@ -82,6 +89,47 @@ public class TransferService {
         Transfer transfer = repository.findById(id).orElseThrow(TransferUnavailableException::new);
         if (!matchesToken(transfer.deleteTokenHash(), token)) throw new DeleteTokenInvalidException();
         if (!transfer.isExpired(clock.instant())) transfer.markDeleted(clock.instant());
+    }
+
+    /**
+     * Describes a transfer without revealing its content and without consuming a one-time redemption.
+     */
+    @Transactional
+    public Optional<TransferMeta> meta(String id) {
+        Transfer transfer = repository.findById(id).orElse(null);
+        if (transfer == null) return Optional.empty();
+        if (transfer.isDeleted()) return Optional.empty();
+        if (transfer.isExpired(clock.instant())) {
+            repository.delete(transfer);
+            return Optional.empty();
+        }
+        return Optional.of(new TransferMeta(transfer.onceFlag(), transfer.expiresAt()));
+    }
+
+    /**
+     * Redeems a transfer. The row is locked for update so that a one-time transfer is handed out to exactly one
+     * caller; repeatable transfers keep serving their content.
+     */
+    @Transactional
+    public Optional<OpenedTransfer> open(String id) {
+        Transfer transfer = repository.findByIdForUpdate(id).orElse(null);
+        if (transfer == null) return Optional.empty();
+        Instant now = clock.instant();
+        if (transfer.isDeleted() || transfer.isExpired(now)) return Optional.empty();
+        if (transfer.onceFlag() && transfer.openedAt() != null) return Optional.empty();
+        transfer.markOpened(now);
+        return Optional.of(new OpenedTransfer(transfer.content(), transfer.expiresAt()));
+    }
+
+    /**
+     * Reports whether the content has already been handed out. Only the creator holding the delete token may ask.
+     */
+    @Transactional
+    public Optional<Boolean> status(String id, String token) {
+        Transfer transfer = repository.findById(id).orElse(null);
+        if (transfer == null) return Optional.empty();
+        if (!matchesToken(transfer.deleteTokenHash(), token)) throw new DeleteTokenInvalidException();
+        return Optional.of(transfer.openedAt() != null);
     }
 
     @Transactional
@@ -120,6 +168,8 @@ public class TransferService {
         }
     }
 
-    record CreatedTransfer(String id, String pickupCode, Instant expiresAt, String deleteToken) { }
+    record CreatedTransfer(String id, String pickupCode, Instant expiresAt, String deleteToken, boolean once) { }
     record RetrievedTransfer(String content, Instant expiresAt) { }
+    public record TransferMeta(boolean once, Instant expiresAt) { }
+    public record OpenedTransfer(String content, Instant expiresAt) { }
 }

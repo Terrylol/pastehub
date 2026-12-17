@@ -1,6 +1,20 @@
 # PasteHub
 
-匿名、临时的跨设备文本与图片传送站。
+[打开 PasteHub](https://www.defu5.top/) · [中文界面](https://www.defu5.top/zh/)
+
+PasteHub v1.0.0 lets you move text or an image between devices using a QR code, a link or a six-character code. No sign-up. Transfers expire after ten minutes.
+
+在电脑上粘贴截图或文字，按 Ctrl / Cmd + Enter 发送。用手机扫码，或在另一台设备上输入六位取件码。选中「仅可查看一次」后，接收者须主动打开，成功后不能再次提取。接收者仍可自行保存副本。服务端可读取内容，请勿发送密码或密钥。
+
+支持 12 种界面语言。在支持安装的浏览器中，可将网站加入主屏幕。发送与提取需要联网，Service Worker 仅缓存离线提示页。
+
+## 发布与验证
+
+- Node 22：`cd frontend && npm ci && npm run build && node scripts/release-check.mjs && npx vitest run && npx vitest run --config vitest.results.config.ts`。
+- Java 17：`cd backend && sh mvnw clean package`。生产升级前备份数据库，Flyway V3 添加一次性投递与首次打开字段。
+- 可选统计：等 Flyway V3 完成后，在 MySQL 应用库执行一次（不要重复执行） `deploy/stats-mysql.sql`，再设置随机的 `PASTEHUB_STATS_PASSWORD`。不要把生产配置提交到仓库。浏览器端使用本地随机标识估算访客数；汇总项包括来源类别、语言、设备与地区。
+- 流量统计默认关闭。勾选后本地保存随机 ID，取消后删除。浏览器启用 DNT 时不发送。Redis 流量汇总保留 35 天；MySQL 业务计数独立于流量统计。地区估算使用可选的 MaxMind GeoIP `/usr/share/GeoIP/GeoIP.dat`，缺失时显示未知。仅将覆盖写入 X-Forwarded-For 的反向代理加入 `PASTEHUB_TRUSTED_PROXIES`。
+- 部署 `frontend/dist` 时保留各语言目录和根目录 `sw.js`。反向代理优先查找语言目录的 index.html，对 `/t/*`、`/created/*`、`/expired`、`/api/*` 和图片存储响应设置 `X-Robots-Tag: noindex` 与 `Cache-Control: no-store`。自托管需替换默认站点域名。
 
 ## 项目结构
 

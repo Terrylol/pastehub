@@ -17,3 +17,17 @@ button { min-height: 38px; border: 1px solid #1769e0; border-radius: 2px; backgr
 .demo-composer-bar > button { margin-left: auto; }
 .demo-divider { display: none; }.demo-pickup > label { margin-top: 48px; font-size: 20px; }
 .result-minimal { width:min(620px,calc(100% - 44px)); margin:auto; padding:clamp(80px,14vh,150px) 0 70px; text-align:center; }.result-minimal h1 { font-family:'DM Mono',monospace; font-size:clamp(44px,6vw,68px); }.sent-details,.received-details { margin-top:38px; }.result-qr { display:block; width:260px; height:260px; margin:auto; }.result-code { display:block; margin:18px 0 6px; font:600 34px 'DM Mono',monospace; letter-spacing:.17em; }.sent-details p { margin:0; color:#758196; font-size:13px; }.result-meta { display:flex; justify-content:center; align-items:center; gap:14px; margin-top:28px; color:#8d99aa; font:12px 'DM Mono',monospace; }.quiet-action { min-height:32px; border:1px solid #b8cdea; border-radius:6px; background:#fff; color:#1769e0; padding:0 12px; font:600 12px 'DM Mono',monospace; text-decoration:none; }.received-details { text-align:left; }.received-details pre { margin:0; padding:24px; border:1px solid #d4dfed; border-radius:10px; background:#fff; white-space:pre-wrap; word-break:break-word; font:15px/1.7 'DM Mono',monospace; }.result-image { display:block; max-width:100%; max-height:58vh; margin:auto; border-radius:10px; background:#fff; object-fit:contain; }
+
+
+/* 语言切换与首页交互控件 */
+.header-actions { display: flex; align-items: center; gap: 14px; }
+.demo-composer-bar,.result-meta { flex-wrap:wrap; }
+.minimal-demo h1,.result-minimal h1 { overflow-wrap:anywhere; }
+.lang-toggle { min-height: 30px; border: 1px solid #d2dae5; border-radius: 7px; background: #fff; color: #172436; padding: 0 11px; font: 500 12px 'DM Mono', monospace; }
+.lang-toggle:hover { border-color: #1769e0; background: #fff; color: #1769e0; }
+.demo-composer-bar .demo-once { display: inline-flex; align-items: center; gap: 7px; color: #667386; font-size: 12px; cursor: pointer; }
+.demo-composer-bar .demo-once input { width: 15px; height: 15px; accent-color: #1769e0; }
+.demo-composer-bar .demo-file-button { color: #1769e0; font-size: 12px; cursor: pointer; }
+.demo-image-state img { display: block; width: 84px; height: 84px; border-radius: 8px; object-fit: cover; background: #eef3fb; }
+.demo-composer-bar .demo-once + button { margin-left: auto; }
+.demo-pickup .form-error { text-align: center; }

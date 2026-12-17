@@ -16,17 +16,17 @@ public class RateLimitInterceptor implements HandlerInterceptor {
         String action = action(path, method); if (action != null) service.check(action, clientIp(request)); return true;
     }
     private String action(String path, String method) {
+        if ("POST".equals(method) && path.endsWith("/open")) return "open";
+        if ("GET".equals(method) && path.contains("/code/")) return "lookup";
         if ("POST".equals(method) && path.endsWith("/text")) return "text-create";
         if ("POST".equals(method) && path.endsWith("/image/init")) return "image-init";
         if ("POST".equals(method) && path.endsWith("/image/complete")) return "image-complete";
         if ("DELETE".equals(method) && path.startsWith("/api/v1/transfers/")) return "delete";
         return null;
     }
-    private String clientIp(HttpServletRequest request) {
+    public String clientIp(HttpServletRequest request) {
         String remote = request.getRemoteAddr();
         if (!trustedProxies.isBlank() && java.util.Arrays.stream(trustedProxies.split(",")).map(String::trim).anyMatch(remote::equals)) {
-            String connectingIp = request.getHeader("CF-Connecting-IP");
-            if (connectingIp != null && !connectingIp.isBlank()) return connectingIp.trim();
             String forwarded = request.getHeader("X-Forwarded-For"); if (forwarded != null && !forwarded.isBlank()) return forwarded.split(",")[0].trim();
         }
         return remote;

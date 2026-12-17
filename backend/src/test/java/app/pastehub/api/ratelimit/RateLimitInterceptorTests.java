@@ -24,6 +24,15 @@ class RateLimitInterceptorTests {
         verify(service).check(eq("text-create"), eq("198.51.100.2"));
     }
 
+    @Test void limitsOpenAndCodeLookup() {
+        var service = mock(RateLimitService.class);
+        var guard = new RateLimitInterceptor(service, "");
+        guard.preHandle(new MockHttpServletRequest("POST", "/api/v1/transfers/abc/open"), null, this);
+        guard.preHandle(new MockHttpServletRequest("GET", "/api/v1/transfers/image/code/AB1234"), null, this);
+        verify(service).check(eq("open"),eq("127.0.0.1"));
+        verify(service).check(eq("lookup"),eq("127.0.0.1"));
+    }
+
     private MockHttpServletRequest request(String remoteAddress, String forwardedFor) {
         MockHttpServletRequest request = new MockHttpServletRequest("POST", "/api/v1/transfers/text");
         request.setRemoteAddr(remoteAddress); request.addHeader("X-Forwarded-For", forwardedFor); return request;

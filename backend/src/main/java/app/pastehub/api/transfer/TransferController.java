@@ -33,14 +33,16 @@ public class TransferController {
     @PostMapping("/text")
     public ResponseEntity<CreateTransferResponse> create(@Valid @RequestBody CreateTextTransferRequest request,
             @RequestHeader(value = HttpHeaders.ORIGIN, required = false) String origin) {
-        TransferService.CreatedTransfer created = transferService.create(request.content());
+        boolean once = Boolean.TRUE.equals(request.once());
+        TransferService.CreatedTransfer created = transferService.create(request.content(), once);
         String pickupUrl = origin == null || origin.isBlank()
                 ? ServletUriComponentsBuilder.fromCurrentContextPath()
                         .path("/t/{id}").buildAndExpand(created.id()).toUriString()
                 : origin.replaceAll("/+$", "") + "/t/" + created.id();
         return ResponseEntity.status(HttpStatus.CREATED)
                 .cacheControl(CacheControl.noStore())
-                .body(new CreateTransferResponse(created.id(), created.pickupCode(), pickupUrl, created.expiresAt(), created.deleteToken()));
+                .body(new CreateTransferResponse(created.id(), created.pickupCode(), pickupUrl, created.expiresAt(),
+                        created.deleteToken(), created.once()));
     }
 
     @GetMapping("/{id}")
@@ -68,8 +70,9 @@ public class TransferController {
         return authorization.substring("Bearer ".length());
     }
 
-    record CreateTextTransferRequest(@NotBlank @Size(max = 10_000) String content) { }
-    record CreateTransferResponse(String id, String code, String pickupUrl, Instant expiresAt, String deleteToken) { }
+    record CreateTextTransferRequest(@NotBlank @Size(max = 10_000) String content, Boolean once) { }
+    record CreateTransferResponse(String id, String code, String pickupUrl, Instant expiresAt, String deleteToken,
+            boolean once) { }
     record RetrieveTransferResponse(String content, Instant expiresAt) { }
     record ResolveCodeResponse(String id) { }
 }

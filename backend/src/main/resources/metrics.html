@@ -1,0 +1,15 @@
+<!doctype html><html lang=zh><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>PasteHub · 访问分析</title>
+<style>body{margin:5vw auto;padding:0 5vw;max-width:1024px;background:#f4f6fa;color:#142543;font:16px/1.6 system-ui}select{float:right;padding:9px;border-radius:10px}article{background:white;padding:20px;border-radius:15px;margin:14px 0;overflow:auto}section{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px}b{display:block;font-size:26px}small{color:#566483}.bar{height:8px;border-radius:4px;background:#326fcb;margin-bottom:3px}table{width:100%;text-align:left;white-space:nowrap}td{padding:5px 12px 5px 0}td:nth-child(2){width:55%}</style>
+<select id=spanSel><option value=1>今天</option><option value=-1>昨天</option><option selected value=7>近 7 天</option><option value=30>近 30 天</option></select><h2>PasteHub / 访问分析</h2><small>北京时间 · 每分钟更新 · 在线指最近两分钟活跃的浏览器</small><main id=report>加载中…</main>
+<script>
+const sel=document.querySelector('select'),root=document.querySelector('main');
+async function update(){try{
+const res=await fetch('data?days='+sel.value,{cache:'no-store'});if(!res.ok)throw Error();const {rows,uv,online}=await res.json();
+const sum=k=>rows.reduce((s,r)=>s+(r[k]||0),0),n=sum('txt')+sum('img'),p=sum('picked'),pct=(a,b)=>b?(100*a/b).toFixed(1)+'%':'—';
+const cards={'浏览量 PV':sum('PV'),'访客 UV ≈':uv,'当前在线':online,'文本发送':sum('txt'),'图片发送':sum('img'),'一次性发送':sum('single_use'),'一次性占比':pct(sum('single_use'),n),'首次提取':p,'提取率':pct(p,n),'平均提取耗时':p?(sum('delay_sec')/p).toFixed(1)+' 秒':'—','未取过期':sum('expired'),'未取过期率':pct(sum('expired'),n)};
+const max=Math.max(1,...rows.map(r=>Math.max(r.PV||0,r.UV)));
+const region=[...new Set(rows.flatMap(r=>Object.keys(r).filter(k=>/^地区 ([A-Z]{2}|未知)$/.test(k))))].sort((a,b)=>sum(b)-sum(a));
+const groups=(name,keys)=>`<article>${name} · PV<p>${keys.map(k=>`${k}　${sum(k)} (${pct(sum(k),sum('PV'))})`).join('　 ·　 ')||'暂无数据'}</p></article>`;
+root.innerHTML='<section>'+Object.entries(cards).map(([k,v])=>`<article><small>${k}</small><b>${v}</b></article>`).join('')+'</section><article>每日趋势 · 蓝色 PV / 绿色 UV<table><tr><th>日期<th>趋势<th>PV<th>UV<th>发送<th>提取</tr>'+rows.map(r=>`<tr><td>${r.date}<td><div class=bar style="width:${100*(r.PV||0)/max}%"></div><div class=bar style="background:#119384;width:${100*r.UV/max}%"></div><td>${r.PV||0}<td>${r.UV}<td>${(r.txt||0)+(r.img||0)}<td>${r.picked||0}</tr>`).join('')+'</table></article>'+groups('访客语言分布（浏览器偏好）',["语言 en", "语言 zh", "语言 zh-TW", "语言 ja", "语言 ko", "语言 es", "语言 fr", "语言 de", "语言 pt", "语言 ru", "语言 vi", "语言 id", "语言 unknown"].filter(k=>sum(k)))+groups('设备',['移动端','桌面端'])+groups('访问来源',['直接','搜索','社交','外链'])+groups('国家与地区（估算）',region)+'<small>UV 按匿名浏览器标识估算。业务指标按发送日归属，提取仅计首次；主动删除不算过期。上线前没有记录的日期显示为 0。地理数据：MaxMind GeoLite / GeoIP。</small>'
+}catch{root.textContent='数据加载失败，请刷新重试。'}}sel.onchange=update;update();setInterval(update,60000)
+</script></html>

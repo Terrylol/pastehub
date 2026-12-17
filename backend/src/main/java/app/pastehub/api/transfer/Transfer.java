@@ -33,16 +33,24 @@ class Transfer {
     @Column(name = "deleted_at")
     private Instant deletedAt;
 
+    @Column(name = "once_flag", nullable = false)
+    private boolean onceFlag;
+
+    @Column(name = "opened_at")
+    private Instant openedAt;
+
     protected Transfer() {
     }
 
-    Transfer(String id, String pickupCode, String content, String deleteTokenHash, Instant createdAt, Instant expiresAt) {
+    Transfer(String id, String pickupCode, String content, String deleteTokenHash, Instant createdAt, Instant expiresAt,
+            boolean onceFlag) {
         this.id = id;
         this.pickupCode = pickupCode;
         this.content = content;
         this.deleteTokenHash = deleteTokenHash;
         this.createdAt = createdAt;
         this.expiresAt = expiresAt;
+        this.onceFlag = onceFlag;
     }
 
     String id() { return id; }
@@ -51,8 +59,11 @@ class Transfer {
     String deleteTokenHash() { return deleteTokenHash; }
     Instant expiresAt() { return expiresAt; }
     Instant deletedAt() { return deletedAt; }
+    boolean onceFlag() { return onceFlag; }
+    Instant openedAt() { return openedAt; }
 
     boolean isExpired(Instant now) { return !expiresAt.isAfter(now); }
     boolean isDeleted() { return deletedAt != null; }
     void markDeleted(Instant now) { if (deletedAt == null) deletedAt = now; }
+    void markOpened(Instant now) { if (openedAt == null) openedAt = now; }
 }

@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://paste.defu5.top/sitemap.xml
+Sitemap: https://www.defu5.top/sitemap.xml

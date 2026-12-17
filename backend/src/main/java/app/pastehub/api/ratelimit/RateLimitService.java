@@ -24,7 +24,7 @@ public class RateLimitService {
             @Value("${pastehub.rate-limit.delete-limit:20}") int deleteLimit) {
         this.redis = redis; this.enabled = enabled; this.windowSeconds = windowSeconds;
         limits = Map.of("text-create", textCreateLimit, "image-init", imageInitLimit,
-                "image-complete", imageCompleteLimit, "delete", deleteLimit);
+                "image-complete", imageCompleteLimit, "delete", deleteLimit, "open", 40, "lookup", 60);
     }
 
     public void check(String action, String clientIp) {

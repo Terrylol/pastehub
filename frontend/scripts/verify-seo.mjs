@@ -13,12 +13,12 @@ const [html, robots, sitemap] = await Promise.all([
 
 requireText(html, '<title>PasteHub — 10-Minute Temporary Clipboard</title>', 'index.html')
 requireText(html, 'name="description"', 'index.html')
-requireText(html, 'rel="canonical" href="https://paste.defu5.top/"', 'index.html')
+requireText(html, 'rel="canonical" href="https://www.defu5.top/"', 'index.html')
 requireText(html, 'property="og:title"', 'index.html')
 requireText(html, 'property="og:description"', 'index.html')
-requireText(html, 'property="og:url" content="https://paste.defu5.top/"', 'index.html')
-requireText(robots, 'Sitemap: https://paste.defu5.top/sitemap.xml', 'robots.txt')
-requireText(sitemap, '<loc>https://paste.defu5.top/</loc>', 'sitemap.xml')
+requireText(html, 'property="og:url" content="https://www.defu5.top/"', 'index.html')
+requireText(robots, 'Sitemap: https://www.defu5.top/sitemap.xml', 'robots.txt')
+requireText(sitemap, '<loc>https://www.defu5.top/</loc>', 'sitemap.xml')
 
 if (sitemap.includes('/t/') || sitemap.includes('/created/') || sitemap.includes('/api/')) {
   throw new Error('sitemap.xml must not list temporary or API routes')
