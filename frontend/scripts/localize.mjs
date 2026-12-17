@@ -19,5 +19,7 @@ for(const c of codes){
  const doc=html.replace('lang="en"',`lang="${c==='zh'?'zh-CN':c}"`).replaceAll('PasteHub - Online Clipboard for Sharing Text and Images Across Devices',title).replace(/(description" content=")[^"]*/g,(_,s)=>s+desc).replace('canonical" href="'+base,'canonical" href="'+url).replace('og:url" content="'+base,'og:url" content="'+url)
  await mkdir(`dist/${c}`,{recursive:true});await writeFile(`dist/${c}/index.html`,render(doc,url,c==='zh'?'zh-CN':c,t))
 }
-await writeFile('dist/robots.txt',`User-agent: *\nAllow: /\nSitemap: ${base}sitemap.xml\n`)
-await writeFile('dist/sitemap.xml','<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+urls.map(u=>`<url><loc>${u}</loc></url>`).join('\n')+'</urlset>')
+const alternates=codes.map(c=>`<xhtml:link rel="alternate" hreflang="${c==='zh'?'zh-CN':c}" href="${base}${c}/"/>`).join('')+`<xhtml:link rel="alternate" hreflang="x-default" href="${base}"/>`
+await writeFile('dist/robots.txt',`User-agent: *\nAllow: /\nDisallow: /api/\nDisallow: /t/\nDisallow: /created/\nDisallow: /expired\nDisallow: /pastehub/\n\nSitemap: ${base}sitemap.xml\n`)
+const stamp=new Date().toISOString().slice(0,10)
+await writeFile('dist/sitemap.xml','<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">'+urls.map(u=>`<url><loc>${u}</loc><lastmod>${stamp}</lastmod>${alternates}</url>`).join('\n')+'</urlset>')

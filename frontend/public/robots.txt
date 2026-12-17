@@ -1,4 +1,9 @@
 User-agent: *
 Allow: /
+Disallow: /api/
+Disallow: /t/
+Disallow: /created/
+Disallow: /expired
+Disallow: /pastehub/
 
 Sitemap: https://www.defu5.top/sitemap.xml
