@@ -24,10 +24,10 @@
   "sourceLabel": "Source code on GitHub"
  },
  "zh": {
-  "title": "得福传输 Tampermonkey 油猴脚本",
+  "title": "PasteHub Tampermonkey 油猴脚本",
   "headline": "选中就发，",
   "accent": "手机扫码取件。",
-  "intro": "在任意网页选中文字、链接或图片，用 Tampermonkey 油猴脚本一键发到得福传输。手机扫码取件，或在另一台设备用六位码接收。",
+  "intro": "在任意网页选中文字、链接或图片，用 Tampermonkey 油猴脚本一键发到 PasteHub。手机扫码取件，或在另一台设备用六位码接收。",
   "cta": "去 Greasy Fork 安装",
   "directNote": "需先安装 Tampermonkey（油猴）扩展。也可以直接安装脚本文件：pastehub.user.js",
   "install": "三步装好",
@@ -48,10 +48,10 @@
   "sourceLabel": "GitHub 源码"
  },
  "zh-TW": {
-  "title": "得福傳輸 Tampermonkey 油猴腳本",
+  "title": "PasteHub Tampermonkey 油猴腳本",
   "headline": "選取就傳，",
   "accent": "手機掃碼取件。",
-  "intro": "在任意網頁選取文字、連結或圖片，用 Tampermonkey 油猴腳本一鍵傳到得福傳輸。手機掃碼取件，或在另一台裝置用六位碼接收。",
+  "intro": "在任意網頁選取文字、連結或圖片，用 Tampermonkey 油猴腳本一鍵傳到 PasteHub。手機掃碼取件，或在另一台裝置用六位碼接收。",
   "cta": "到 Greasy Fork 安裝",
   "directNote": "需先安裝 Tampermonkey（油猴）擴充功能。也可以直接安裝腳本檔案：pastehub.user.js",
   "install": "三步裝好",

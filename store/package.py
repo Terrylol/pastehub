@@ -13,7 +13,7 @@ with ZipFile(base/zipname,'w',ZIP_DEFLATED) as z:
 shutil.copy(store/'send.png',base/'send.png')
 for name,title,sub in [('send','选中，确认，发送。','文字、链接和图片，随手传到手机。'),('receive','六位码，跨设备取件。','在浏览器打开取件页，无需登录。')]:
  im=Image.new('RGB',(1280,800),'#edf4ff');d=ImageDraw.Draw(im)
- for y,t,size,color in [(194,'PASTEHUB   /   得福传输',27,'#175bcc'),(314,title,52,'#152c47'),(410,sub,28,'#526982'),(568,'10 分钟有效   ·   可选单次提取',22,'#175bcc')]:d.text((72,y),t,font=ImageFont.truetype('/usr/share/fonts/truetype/wqy/wqy-zenhei.ttc',size),fill=color)
+ for y,t,size,color in [(194,'PASTEHUB',27,'#175bcc'),(314,title,52,'#152c47'),(410,sub,28,'#526982'),(568,'10 分钟有效   ·   可选单次提取',22,'#175bcc')]:d.text((72,y),t,font=ImageFont.truetype('/usr/share/fonts/truetype/wqy/wqy-zenhei.ttc',size),fill=color)
  pic=Image.open(store/(name+'.png'));pic=pic.resize((455,round(pic.height*455/pic.width)));im.paste(pic,(735,(800-pic.height)//2));im.save(store/('screen-'+name+'.png'))
 for x,y in [(440,280),(1400,560)]:
  im=Image.new('RGB',(x,y),'#1256cc');d=ImageDraw.Draw(im);s=y//2

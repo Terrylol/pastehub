@@ -1,18 +1,18 @@
 {
  "extName": {
-  "message": "得福傳輸 · PasteHub"
+  "message": "PasteHub"
  },
  "extDescription": {
   "message": "在瀏覽器裡發送文字、網頁連結和圖片，用 QR 碼或六位取件碼跨裝置接收。"
  },
  "popupTitle": {
-  "message": "得福傳輸"
+  "message": "PasteHub"
  },
  "brandName": {
-  "message": "得福傳輸"
+  "message": "PasteHub"
  },
  "brandTag": {
-  "message": "PASTEHUB"
+  "message": "PasteHub"
  },
  "navSend": {
   "message": "發送"
@@ -48,7 +48,7 @@
   "message": "立即發送 →"
  },
  "uploadNotice": {
-  "message": "確認後上傳到得福伺服器，非端到端加密。"
+  "message": "確認後上傳到 PasteHub 伺服器，非端到端加密。"
  },
  "qrAlt": {
   "message": "取件 QR 碼"
@@ -69,7 +69,7 @@
   "message": "開啟取件頁 →"
  },
  "pickupNotice": {
-  "message": "在得福官網查看內容，無需登入。"
+  "message": "在 PasteHub 官網查看內容，無需登入。"
  },
  "privacyLink": {
   "message": "隱私說明"
@@ -78,7 +78,7 @@
   "message": "開啟官網 ↗"
  },
  "menuSend": {
-  "message": "用得福傳輸發送…"
+  "message": "用 PasteHub 發送…"
  },
  "errImageType": {
   "message": "請選擇 10 MB 內的 PNG、JPEG 或 WebP"

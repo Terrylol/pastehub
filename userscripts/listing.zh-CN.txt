@@ -1,6 +1,6 @@
-得福传输 PasteHub · 划词发送与跨设备剪贴板
+PasteHub · 划词发送与跨设备剪贴板
 
-在任意网页选中文字、链接或图片，确认后发送到得福传输（https://www.defu5.top/），用手机扫码或六位取件码在另一台设备取回。
+在任意网页选中文字、链接或图片，确认后发送到 PasteHub（https://www.defu5.top/），用手机扫码或六位取件码在另一台设备取回。
 
 【主要功能】
 · 划词发送：鼠标选中任意文本，右下角出现「↗ PasteHub」按钮，点击后确认即可发送。
@@ -29,7 +29,7 @@ Chrome、Edge、Firefox 等支持 Tampermonkey 的浏览器，桌面端体验最
 · 传输记录 10 分钟后过期。
 
 【关于】
-得福传输是一个跨设备临时传输工具，不注册、不登录、不留存内容。
+PasteHub 是一个跨设备临时传输工具，不注册、不登录、不留存内容。
 官网：https://www.defu5.top/
 源码：https://github.com/Terrylol/pastehub
 问题反馈：https://github.com/Terrylol/pastehub/issues

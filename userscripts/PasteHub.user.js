@@ -1,9 +1,9 @@
 // ==UserScript==
 // @name         PasteHub — Quick Share
-// @name:zh-CN   PasteHub 得福传输 · 划词发送与跨设备剪贴板
+// @name:zh-CN   PasteHub · 划词发送与跨设备剪贴板
 // @name:zh-TW   PasteHub 跨裝置剪貼簿
 // @description  Review and send selected text, links or images to PasteHub. Receive by QR or code. Alt+Shift+U.
-// @description:zh-CN  划词后确认发送文字、链接或图片到得福传输，扫码或用取件码接收。Alt+Shift+U。
+// @description:zh-CN  划词后确认发送文字、链接或图片到 PasteHub，扫码或用取件码接收。Alt+Shift+U。
 // @description:zh-TW  選取後確認傳送文字、連結或圖片到 PasteHub，掃碼或輸入取件碼接收。
 // @description:ja  選択したテキスト、リンク、画像を確認して送信。QR またはコードで受け取り。
 // @description:ko  선택한 텍스트, 링크, 이미지를 확인 후 전송하고 QR 또는 코드로 받으세요.
@@ -15,7 +15,7 @@
 // @description:vi  Kiểm tra và gửi văn bản, liên kết hoặc ảnh. Nhận bằng mã QR hoặc mã lấy.
 // @description:id  Periksa lalu kirim teks, tautan atau gambar. Terima lewat QR atau kode.
 // @namespace    https://www.defu5.top/
-// @version      1.0.0
+// @version      1.0.1
 // @author       Terrylol
 // @license      MIT
 // @homepageURL  https://www.defu5.top/
@@ -87,16 +87,16 @@
       onceOnly: "仅可提取一次",
       validFor: "10 分钟有效",
       sendNow: "立即发送 →",
-      uploadNotice: "确认后上传到得福服务器，非端到端加密。",
+      uploadNotice: "确认后上传到 PasteHub 服务器，非端到端加密。",
       qrAlt: "取件二维码",
       copyCode: "复制取件码",
       copyLink: "复制链接",
       sendAgain: "继续发送",
       pickupHeading: "输入 6 位取件码",
       openPickup: "打开取件页 →",
-      pickupNotice: "在得福官网查看内容，无需登录。",
+      pickupNotice: "在 PasteHub 官网查看内容，无需登录。",
       openSite: "打开官网 ↗",
-      menuSend: "用得福传输发送…",
+      menuSend: "用 PasteHub 发送…",
       errImageType: "请选择 10 MB 内的 PNG、JPEG 或 WebP",
       statusWorking: "处理中，请勿关闭…",
       errInvalid: "取件码无效或已过期",
@@ -123,16 +123,16 @@
       onceOnly: "僅可提取一次",
       validFor: "10 分鐘有效",
       sendNow: "立即發送 →",
-      uploadNotice: "確認後上傳到得福伺服器，非端到端加密。",
+      uploadNotice: "確認後上傳到 PasteHub 伺服器，非端到端加密。",
       qrAlt: "取件 QR 碼",
       copyCode: "複製取件碼",
       copyLink: "複製連結",
       sendAgain: "繼續發送",
       pickupHeading: "輸入 6 位取件碼",
       openPickup: "開啟取件頁 →",
-      pickupNotice: "在得福官網查看內容，無需登入。",
+      pickupNotice: "在 PasteHub 官網查看內容，無需登入。",
       openSite: "開啟官網 ↗",
-      menuSend: "用得福傳輸發送…",
+      menuSend: "用 PasteHub 發送…",
       errImageType: "請選擇 10 MB 內的 PNG、JPEG 或 WebP",
       statusWorking: "處理中，請勿關閉…",
       errInvalid: "取件碼無效或已過期",

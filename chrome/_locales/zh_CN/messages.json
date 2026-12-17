@@ -1,18 +1,18 @@
 {
  "extName": {
-  "message": "得福传输 · PasteHub"
+  "message": "PasteHub"
  },
  "extDescription": {
   "message": "在浏览器里发送文字、网页链接和图片，用二维码或六位取件码跨设备接收。"
  },
  "popupTitle": {
-  "message": "得福传输"
+  "message": "PasteHub"
  },
  "brandName": {
-  "message": "得福传输"
+  "message": "PasteHub"
  },
  "brandTag": {
-  "message": "PASTEHUB"
+  "message": "PasteHub"
  },
  "navSend": {
   "message": "发送"
@@ -48,7 +48,7 @@
   "message": "立即发送 →"
  },
  "uploadNotice": {
-  "message": "确认后上传到得福服务器，非端到端加密。"
+  "message": "确认后上传到 PasteHub 服务器，非端到端加密。"
  },
  "qrAlt": {
   "message": "取件二维码"
@@ -69,7 +69,7 @@
   "message": "打开取件页 →"
  },
  "pickupNotice": {
-  "message": "在得福官网查看内容，无需登录。"
+  "message": "在 PasteHub 官网查看内容，无需登录。"
  },
  "privacyLink": {
   "message": "隐私说明"
@@ -78,7 +78,7 @@
   "message": "打开官网 ↗"
  },
  "menuSend": {
-  "message": "用得福传输发送…"
+  "message": "用 PasteHub 发送…"
  },
  "errImageType": {
   "message": "请选择 10 MB 内的 PNG、JPEG 或 WebP"
