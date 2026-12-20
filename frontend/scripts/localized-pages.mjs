@@ -36,7 +36,7 @@ const ld=obj=>`<script type="application/ld+json">${JSON.stringify({'@context':'
 function emit(l,part,title,desc,body,schema=''){
  const t=ui[l],e=extension[l],home=`/${l}/`,path=l+'/'+part,url=base+path
  const alternates=[...langs,'x-default'].map(k=>`rel="alternate" hreflang="${tag(k)}" href="${base}${k==='x-default'?'en':k}/${part}"`)
- const links=`<a href="${home}guides/">${esc(t.Guides)}</a><a class="extension" href="${home}extension/">${esc(t['Chrome extension'])}</a><a class="script" href="${home}userscript/">${esc(t['Userscript'])}</a>`
+ const links=`<a href="/tools/?lang=${l}">${esc(t.Tools)}</a><a href="${home}guides/">${esc(t.Guides)}</a><a class="extension" href="${home}extension/">${esc(t['Chrome extension'])}</a><a class="script" href="${home}userscript/">${esc(t['Userscript'])}</a>`
  const page=`<!doctype html><html lang="${tag(l)}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(title)} | PasteHub</title>
 <meta name="description" content="${esc(desc)}"><link rel="canonical" href="${url}">${alternates.map(a=>`<link ${a}>`).join('')}
 <meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${url}"><meta property="og:image" content="${base}share-clipboard.png"><meta property="og:type" content="${schema?'article':'website'}"><link rel="stylesheet" href="/pages.css">${schema}</head>
