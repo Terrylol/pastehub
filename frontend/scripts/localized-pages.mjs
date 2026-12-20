@@ -67,7 +67,11 @@ for(const l of langs){
  emit(l,'userscript/',u.title,u.intro,`<main class="wide"><div class="hero"><div><b>TAMPERMONKEY · ${esc(u.title)}</b><h1>${esc(u.headline)} <span>${esc(u.accent)}</span></h1><p>${esc(u.intro)}</p><a class="cta" href="${gfUrl(l)}">${esc(u.cta)} ↓</a><small>${esc(u.directNote)} · <a href="${gfInstall}">pastehub.user.js</a></small></div><img src="/extension/send.png" alt="${esc(u.title)}"></div><h2>${esc(u.install)}</h2><div class="steps">${[['step1','step1Body'],['step2','step2Body'],['step3','step3Body']].map(([a,b])=>`<section><h2>${esc(u[a])}</h2><p>${esc(u[b])}</p></section>`).join('')}</div><article><h2>${esc(u.tryTitle)}</h2><p>${esc(u.tryBody)}</p><h2>${esc(u.featuresTitle)}</h2><p>${esc(u.featuresBody)}</p><h2>${esc(u.limitsTitle)}</h2><p>${esc(u.limitsBody)}</p><h2>${esc(u.versionsTitle)}</h2><p>${esc(u.versionsBody)}</p><p><a href="https://github.com/Terrylol/pastehub/tree/master/userscripts">${esc(u.sourceLabel)} ↗</a> · <a href="${gfUrl(l)}">Greasy Fork ↗</a></p></article></main>`)
 }
 const sitemap=readFileSync('dist/sitemap.xml','utf8')
-writeFileSync('dist/sitemap.xml',sitemap.replace('</urlset>',entries.join('\n')+'</urlset>'))
+const toolsAlts=`<xhtml:link rel="alternate" hreflang="en" href="${base}tools/"/><xhtml:link rel="alternate" hreflang="zh-CN" href="${base}tools/?lang=zh"/><xhtml:link rel="alternate" hreflang="x-default" href="${base}tools/"/>`
+const toolsStamp=new Date().toISOString().slice(0,10)
+const toolsEntries=`<url><loc>${base}tools/</loc><lastmod>${toolsStamp}</lastmod>${toolsAlts}</url>
+<url><loc>${base}tools/?lang=zh</loc><lastmod>${toolsStamp}</lastmod>${toolsAlts}</url>`
+writeFileSync('dist/sitemap.xml',sitemap.replace('</urlset>',entries.join('\n')+'\n'+toolsEntries+'</urlset>'))
 const notices={
  en:'You’re offline. Reconnect to send or receive content.',zh:'网络已断开。恢复连接后即可发送或取件。','zh-TW':'網路已中斷。恢復連線後即可傳送或取件。',ja:'オフラインです。送受信するにはネットワークに接続してください。',ko:'오프라인입니다. 인터넷에 다시 연결한 후 보내거나 받으세요.',es:'Sin conexión. Vuelve a conectarte para enviar o recibir contenido.',fr:'Vous êtes hors ligne. Reconnectez-vous pour envoyer ou recevoir du contenu.',de:'Du bist offline. Zum Senden und Empfangen ist eine Internetverbindung erforderlich.',pt:'Sem conexão. Reconecte-se para enviar ou receber conteúdo.',ru:'Нет подключения к сети. Для отправки и получения данных нужен интернет.',vi:'Bạn đang ngoại tuyến. Hãy kết nối lại để gửi hoặc nhận nội dung.',id:'Anda sedang offline. Sambungkan kembali untuk mengirim atau menerima konten.'
 }

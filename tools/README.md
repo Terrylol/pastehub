@@ -20,6 +20,8 @@ pnpm dev      # 本地开发（base 为 /tools/）
 pnpm build    # 类型检查并构建到 dist/
 ```
 
+为避免在 4 GB 内存以下的小机器上 OOM，构建脚本已限制 Node 堆为 3072 MB 并关闭 js 压缩（`--minify false`，由 Caddy 的 gzip/zstd 补偿传输体积）；构建时请确保没有其他占用 1 GB 以上的浏览器进程。
+
 构建产物 `dist/` 由本仓库前端构建流程复制到网站目录的 `/tools/` 下，并由 Caddy 为 `/tools/*` 提供 SPA 回退。
 
 ## 目录说明
