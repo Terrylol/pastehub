@@ -44,9 +44,10 @@ docker compose --env-file .env -f compose.yml up -d --force-recreate seaweedfs
 
 ## 搜索收录验证
 
-- `https://paste.defu5.top/robots.txt` 会指向只包含首页的 `https://paste.defu5.top/sitemap.xml`；临时取件页、创建结果页和 API 会返回 `X-Robots-Tag: noindex, nofollow, nosnippet`，不会被设计为可收录页面。
-- 在 Google Search Console 添加 `defu5.top` 的 Domain Property，完成 DNS 验证后提交 `https://paste.defu5.top/sitemap.xml`。
-- 每次部署后，可检查首页 HTML 是否包含 canonical 与 Open Graph 元信息，并检查 `/t/example` 响应中是否包含上述 `X-Robots-Tag`。
+- `https://www.defu5.top/robots.txt` 指向 `https://www.defu5.top/sitemap.xml`。站点按语言生成静态页面：首页 13 个语言版本、12 语言的指南/扩展/油猴页面，以及 `/tools/`（英文）、`/zh/tools/`（中文）与 86 个工具各自的英/中页面（`/tools/<slug>`、`/zh/tools/<slug>/`），另含 `/five/`。工具箱的英文工具页由 `tools/scripts/generate-seo-pages.mjs` 在构建后生成静态 HTML（标题、描述、canonical、hreflang、JSON-LD），中文页由 `frontend/scripts/localized-pages.mjs` 读取 `tools/dist/seo-manifest.json` 生成；因此重新构建需先构建 `tools/` 再构建 `frontend/`。
+- 临时取件页 `/t/*`、创建结果页 `/created/*`、`/expired`、`/api/*`、`/pastehub/*`、`/offline.html` 以及 `/downloads/*` 会返回 `X-Robots-Tag: noindex, nofollow`；其余可收录页面返回自引用 canonical 与 `hreflang`。
+- 在 Google Search Console 添加 `defu5.top` 的 Domain Property，完成 DNS TXT 验证后提交 `https://www.defu5.top/sitemap.xml`；Bing Webmaster Tools 可直接导入 Search Console 验证或单独添加站点并提交同一 sitemap。
+- 部署后检查：`curl -s https://www.defu5.top/sitemap.xml | grep -c '<loc>'` 应为 272；`curl -sI https://www.defu5.top/t/example` 与 `/downloads/<hash>/<file>` 响应应含 `X-Robots-Tag: noindex`。
 
 ## 备份、升级与回滚
 

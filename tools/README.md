@@ -34,3 +34,7 @@ pnpm build    # 类型检查并构建到 dist/
 ## License
 
 GPL-3.0，原项目版权归 Corentin Thomasset 所有。
+
+## SEO 静态页
+
+`pnpm build` 末尾会运行 `scripts/generate-seo-pages.mjs`：它读取 `src/tools/*/index.ts` 与 `locales/{en,zh}.yml`，重写 `dist/index.html` 的 head 与静态回退内容，并为每个工具生成 `dist/<slug>/index.html`（独立标题、描述、canonical、`hreflang`、JSON-LD，挂载同一 SPA，Vue 启动后替换 `#app` 内的回退内容），同时输出 `dist/seo-manifest.json` 供 `frontend/scripts/localized-pages.mjs` 生成 `/zh/tools/` 中文页并写入 sitemap。先构建本目录、再构建 `frontend/`，否则后者找不到 manifest。新增或改名的工具必须同时补齐 `locales/zh.yml` 的 `tools.<key>.title/description`。

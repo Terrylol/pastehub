@@ -1,6 +1,7 @@
 import {readFileSync,writeFileSync,mkdirSync,readdirSync,existsSync} from 'node:fs'
 import assert from 'node:assert/strict'
 const base='https://www.defu5.top/'
+const localDate=()=>{const d=new Date(),z=n=>String(n).padStart(2,'0');return `${d.getFullYear()}-${z(d.getMonth()+1)}-${z(d.getDate())}`}
 const load=p=>JSON.parse(readFileSync(p,'utf8'))
 const names={en:'English',zh:'简体中文','zh-TW':'繁體中文',ja:'日本語',ko:'한국어',es:'Español',fr:'Français',de:'Deutsch',pt:'Português',ru:'Русский',vi:'Tiếng Việt',id:'Bahasa Indonesia'}
 const langs=Object.keys(names), tag=l=>l==='zh'?'zh-CN':l
@@ -36,12 +37,12 @@ const ld=obj=>`<script type="application/ld+json">${JSON.stringify({'@context':'
 function emit(l,part,title,desc,body,schema=''){
  const t=ui[l],e=extension[l],home=`/${l}/`,path=l+'/'+part,url=base+path
  const alternates=[...langs,'x-default'].map(k=>`rel="alternate" hreflang="${tag(k)}" href="${base}${k==='x-default'?'en':k}/${part}"`)
- const links=`<a href="/tools/?lang=${l}">${esc(t.Tools)}</a><a href="${home}guides/">${esc(t.Guides)}</a><a class="extension" href="${home}extension/">${esc(t['Chrome extension'])}</a><a class="script" href="${home}userscript/">${esc(t['Userscript'])}</a>`
+ const links=`<a href="${l==='zh'?'/zh/tools/':l==='zh-TW'?'/tools/?lang=zh':'/tools/'}">${esc(t.Tools)}</a><a href="${home}guides/">${esc(t.Guides)}</a><a class="extension" href="${home}extension/">${esc(t['Chrome extension'])}</a><a class="script" href="${home}userscript/">${esc(t['Userscript'])}</a>`
  const page=`<!doctype html><html lang="${tag(l)}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(title)} | PasteHub</title>
 <meta name="description" content="${esc(desc)}"><link rel="canonical" href="${url}">${alternates.map(a=>`<link ${a}>`).join('')}
 <meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${url}"><meta property="og:image" content="${base}share-clipboard.png"><meta property="og:type" content="${schema?'article':'website'}"><link rel="stylesheet" href="/pages.css">${schema}</head>
 <body><header><a class="brand" href="${home}"><img src="/icon-192.png" width="30" height="30" alt="">Paste<span>Hub</span></a><nav>${links}${selector(l)}<details><summary aria-label="${esc(t.Menu)}">☰</summary><div>${links}</div></details></nav></header>
-${body}<footer><a href="${home}">PasteHub</a> · <a href="${home}extension/privacy/">${esc(e.privacy)}</a></footer>
+${body}<footer><a href="${home}">PasteHub</a> · <a href="${home}extension/privacy/">${esc(e.privacy)}</a> · <a href="/five/">五人席</a></footer>
 <script>${save};try{sessionStorage.setItem('pastehub:route','${l}')}catch{};document.querySelector('#locale').onchange=event=>{const k=event.target.value;if(!${JSON.stringify(langs)}.includes(k))return;save(k);location.assign('/'+k+'/${part}'+location.hash)};addEventListener('pageshow',()=>document.querySelector('#locale').value='${l}')</script></body></html>`
  mkdirSync('dist/'+path,{recursive:true});writeFileSync('dist/'+path+'index.html',page)
  if(l==='en'){
@@ -66,12 +67,45 @@ for(const l of langs){
  const u=userscript[l]
  emit(l,'userscript/',u.title,u.intro,`<main class="wide"><div class="hero"><div><b>TAMPERMONKEY · ${esc(u.title)}</b><h1>${esc(u.headline)} <span>${esc(u.accent)}</span></h1><p>${esc(u.intro)}</p><a class="cta" href="${gfUrl(l)}">${esc(u.cta)} ↓</a><small>${esc(u.directNote)} · <a href="${gfInstall}">pastehub.user.js</a></small></div><img src="/extension/send.png" alt="${esc(u.title)}"></div><h2>${esc(u.install)}</h2><div class="steps">${[['step1','step1Body'],['step2','step2Body'],['step3','step3Body']].map(([a,b])=>`<section><h2>${esc(u[a])}</h2><p>${esc(u[b])}</p></section>`).join('')}</div><article><h2>${esc(u.tryTitle)}</h2><p>${esc(u.tryBody)}</p><h2>${esc(u.featuresTitle)}</h2><p>${esc(u.featuresBody)}</p><h2>${esc(u.limitsTitle)}</h2><p>${esc(u.limitsBody)}</p><h2>${esc(u.versionsTitle)}</h2><p>${esc(u.versionsBody)}</p><p><a href="https://github.com/Terrylol/pastehub/tree/master/userscripts">${esc(u.sourceLabel)} ↗</a> · <a href="${gfUrl(l)}">Greasy Fork ↗</a></p></article></main>`)
 }
-const sitemap=readFileSync('dist/sitemap.xml','utf8')
-const toolsAlts=`<xhtml:link rel="alternate" hreflang="en" href="${base}tools/"/><xhtml:link rel="alternate" hreflang="zh-CN" href="${base}tools/?lang=zh"/><xhtml:link rel="alternate" hreflang="x-default" href="${base}tools/"/>`
-const toolsStamp=new Date().toISOString().slice(0,10)
-const toolsEntries=`<url><loc>${base}tools/</loc><lastmod>${toolsStamp}</lastmod>${toolsAlts}</url>
-<url><loc>${base}tools/?lang=zh</loc><lastmod>${toolsStamp}</lastmod>${toolsAlts}</url>`
-writeFileSync('dist/sitemap.xml',sitemap.replace('</urlset>',entries.join('\n')+'\n'+toolsEntries+'</urlset>'))
+const sitemap=readFileSync('dist/sitemap.xml','utf8').replace(/<url><loc>https:\/\/www\.defu5\.top\/(?:zh\/)?tools[^<]*<\/loc>[\s\S]*?<\/url>/g,'').replace(/<url><loc>https:\/\/www\.defu5\.top\/five\/<\/loc>[\s\S]*?<\/url>/g,'')
+const manifest=load('../tools/dist/seo-manifest.json')
+const today=localDate()
+const toolEn=p=>`${base}tools${p}`,toolZh=p=>`${base}zh/tools${p}/`
+const pairAlts=(en,zh)=>`<xhtml:link rel="alternate" hreflang="en" href="${en}"/><xhtml:link rel="alternate" hreflang="zh-CN" href="${zh}"/><xhtml:link rel="alternate" hreflang="x-default" href="${en}"/>`
+const toolsEntries=[`<url><loc>${toolEn('/')}</loc><lastmod>${today}</lastmod>${pairAlts(toolEn('/'),toolZh(''))}</url>`,`<url><loc>${toolZh('')}</loc><lastmod>${today}</lastmod>${pairAlts(toolEn('/'),toolZh(''))}</url>`]
+for(const t of manifest.tools){
+ const en=toolEn(t.path),zh=toolZh(t.path)
+ toolsEntries.push(`<url><loc>${en}</loc><lastmod>${today}</lastmod>${pairAlts(en,zh)}</url>`,`<url><loc>${zh}</loc><lastmod>${today}</lastmod>${pairAlts(en,zh)}</url>`)
+}
+const zhToolsTitle='开发者工具箱'
+const zhToolsDesc=`PasteHub 工具箱：JSON 格式化、时间戳转换、URL 解析、编码解码、哈希、正则测试等 ${manifest.tools.length} 个开发者在线工具，全部在浏览器本地运行。`
+const zhSchema=obj=>`<script type="application/ld+json">${JSON.stringify({'@context':'https://schema.org',...obj}).replaceAll('<','\\u003c')}</script>`
+function writeZhToolPage(sub,title,desc,body,schemas,enHref,zhUrl){
+ const alts=`<link rel="alternate" hreflang="en" href="${enHref}"><link rel="alternate" hreflang="zh-CN" href="${zhUrl}"><link rel="alternate" hreflang="x-default" href="${enHref}">`
+ const page=`<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(title)}</title>
+<meta name="description" content="${esc(desc)}"><link rel="canonical" href="${zhUrl}">${alts}
+<meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${zhUrl}"><meta property="og:image" content="${base}share-clipboard.png"><meta property="og:type" content="website"><link rel="stylesheet" href="/pages.css">${schemas.join('')}</head>
+<body><header><a class="brand" href="/zh/"><img src="/icon-192.png" width="30" height="30" alt="">Paste<span>Hub</span></a><nav><a href="/zh/tools/">工具箱</a><a href="/zh/guides/">使用指南</a><a class="extension" href="/zh/extension/">Chrome 扩展</a><a class="script" href="/zh/userscript/">油猴脚本</a><a href="${enHref}" hreflang="en" lang="en">English</a></nav></header>
+${body}<footer><a href="/zh/">PasteHub</a> · <a href="/zh/extension/privacy/">隐私说明</a> · <a href="/five/">五人席</a></footer></body></html>`
+ mkdirSync(`dist/zh/tools/${sub}`,{recursive:true});writeFileSync(`dist/zh/tools/${sub}index.html`,page)
+}
+const zhCards=manifest.tools.map(t=>`<a class="card" href="/zh/tools${t.path}/"><h2>${esc(t.nameZh)} ↗</h2><p>${esc(t.descZh)}</p></a>`).join('')
+writeZhToolPage('',`${zhToolsTitle} | PasteHub`,zhToolsDesc,
+ `<main class="wide"><h1>${zhToolsTitle}</h1><p>${esc(zhToolsDesc)}</p><p>共 ${manifest.tools.length} 个工具，全部在浏览器本地运行，无需注册或安装。<a href="/tools/" hreflang="en" lang="en">English</a></p>${zhCards}</main>`,
+ [zhSchema({'@type':'CollectionPage',name:zhToolsTitle,description:zhToolsDesc,url:toolZh(''),inLanguage:'zh-CN',isPartOf:{'@type':'WebSite',name:'PasteHub',url:base},mainEntity:{'@type':'ItemList',numberOfItems:manifest.tools.length,itemListElement:manifest.tools.map((t,i)=>({'@type':'ListItem',position:i+1,name:t.nameZh,url:toolZh(t.path)}))}})],
+ toolEn('/'),toolZh(''))
+for(const t of manifest.tools){
+ const enHref=toolEn(t.path),zhUrl=toolZh(t.path)
+ const title=`${t.nameZh} - 工具箱 | PasteHub`
+ const schemas=[zhSchema({'@type':'WebApplication',name:t.nameZh,description:t.descZh,url:zhUrl,inLanguage:'zh-CN',applicationCategory:'DeveloperApplication',operatingSystem:'Any',isAccessibleForFree:true,keywords:(t.keywords||[]).join(', '),isPartOf:{'@type':'WebSite',name:'PasteHub 工具箱',url:toolZh('')},publisher:{'@type':'Organization',name:'PasteHub',url:base}}),
+  zhSchema({'@type':'BreadcrumbList',itemListElement:[{'@type':'ListItem',position:1,name:'PasteHub',item:base},{'@type':'ListItem',position:2,name:'工具箱',item:toolZh('')},{'@type':'ListItem',position:3,name:t.nameZh,item:zhUrl}]})]
+ const kw=t.keywords&&t.keywords.length?`<p>标签：${esc(t.keywords.join('、'))}</p>`:''
+ writeZhToolPage(`${t.path.slice(1)}/`,title,t.descZh,
+  `<main><a href="/zh/tools/">← ${zhToolsTitle}</a><article><h1>${esc(t.nameZh)}</h1><p>${esc(t.descZh)}</p>${kw}<p>在浏览器中本地运行，输入内容不会上传服务器。</p><a class="cta" href="/tools${t.path}?lang=zh">打开工具 →</a></article><p><a href="/zh/tools/">更多工具</a> · <a href="${enHref}" hreflang="en" lang="en">English</a></p></main>`,
+  schemas,enHref,zhUrl)
+}
+const fiveEntries=[`<url><loc>${base}five/</loc><lastmod>${today}</lastmod></url>`]
+writeFileSync('dist/sitemap.xml',sitemap.replace('</urlset>',entries.join('\n')+'\n'+toolsEntries.join('\n')+'\n'+fiveEntries.join('\n')+'</urlset>'))
 const notices={
  en:'You’re offline. Reconnect to send or receive content.',zh:'网络已断开。恢复连接后即可发送或取件。','zh-TW':'網路已中斷。恢復連線後即可傳送或取件。',ja:'オフラインです。送受信するにはネットワークに接続してください。',ko:'오프라인입니다. 인터넷에 다시 연결한 후 보내거나 받으세요.',es:'Sin conexión. Vuelve a conectarte para enviar o recibir contenido.',fr:'Vous êtes hors ligne. Reconnectez-vous pour envoyer ou recevoir du contenu.',de:'Du bist offline. Zum Senden und Empfangen ist eine Internetverbindung erforderlich.',pt:'Sem conexão. Reconecte-se para enviar ou receber conteúdo.',ru:'Нет подключения к сети. Для отправки и получения данных нужен интернет.',vi:'Bạn đang ngoại tuyến. Hãy kết nối lại để gửi hoặc nhận nội dung.',id:'Anda sedang offline. Sambungkan kembali untuk mengirim atau menerima konten.'
 }

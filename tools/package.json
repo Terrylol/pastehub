@@ -23,7 +23,7 @@
   ],
   "scripts": {
     "dev": "vite",
-    "build": "vue-tsc --noEmit && NODE_OPTIONS=--max_old_space_size=3072 VITE_VERCEL_ENV=production vite build --minify false",
+    "build": "vue-tsc --noEmit && NODE_OPTIONS=--max_old_space_size=3072 VITE_VERCEL_ENV=production vite build --minify false && node scripts/generate-seo-pages.mjs",
     "preview": "vite preview --port 5050",
     "test": "npm run test:unit",
     "test:unit": "vitest --environment jsdom",
