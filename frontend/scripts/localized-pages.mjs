@@ -37,7 +37,7 @@ const ld=obj=>`<script type="application/ld+json">${JSON.stringify({'@context':'
 function emit(l,part,title,desc,body,schema=''){
  const t=ui[l],e=extension[l],home=`/${l}/`,path=l+'/'+part,url=base+path
  const alternates=[...langs,'x-default'].map(k=>`rel="alternate" hreflang="${tag(k)}" href="${base}${k==='x-default'?'en':k}/${part}"`)
- const links=`<a href="${l==='zh'?'/zh/tools/':l==='zh-TW'?'/tools/?lang=zh':'/tools/'}">${esc(t.Tools)}</a><a href="${home}guides/">${esc(t.Guides)}</a><a class="extension" href="${home}extension/">${esc(t['Chrome extension'])}</a><a class="script" href="${home}userscript/">${esc(t['Userscript'])}</a>`
+ const links=`<a href="${l==='zh'||l==='zh-TW'?'/tools/?lang=zh':'/tools/'}">${esc(t.Tools)}</a><a href="${home}guides/">${esc(t.Guides)}</a><a class="extension" href="${home}extension/">${esc(t['Chrome extension'])}</a><a class="script" href="${home}userscript/">${esc(t['Userscript'])}</a>`
  const page=`<!doctype html><html lang="${tag(l)}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(title)} | PasteHub</title>
 <meta name="description" content="${esc(desc)}"><link rel="canonical" href="${url}">${alternates.map(a=>`<link ${a}>`).join('')}
 <meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${url}"><meta property="og:image" content="${base}share-clipboard.png"><meta property="og:type" content="${schema?'article':'website'}"><link rel="stylesheet" href="/pages.css">${schema}</head>
@@ -85,13 +85,13 @@ function writeZhToolPage(sub,title,desc,body,schemas,enHref,zhUrl){
  const page=`<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(title)}</title>
 <meta name="description" content="${esc(desc)}"><link rel="canonical" href="${zhUrl}">${alts}
 <meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${zhUrl}"><meta property="og:image" content="${base}share-clipboard.png"><meta property="og:type" content="website"><link rel="stylesheet" href="/pages.css">${schemas.join('')}</head>
-<body><header><a class="brand" href="/zh/"><img src="/icon-192.png" width="30" height="30" alt="">Paste<span>Hub</span></a><nav><a href="/zh/tools/">工具箱</a><a href="/zh/guides/">使用指南</a><a class="extension" href="/zh/extension/">Chrome 扩展</a><a class="script" href="/zh/userscript/">油猴脚本</a><a href="${enHref}" hreflang="en" lang="en">English</a></nav></header>
+<body><header><a class="brand" href="/zh/"><img src="/icon-192.png" width="30" height="30" alt="">Paste<span>Hub</span></a><nav><a href="/tools/?lang=zh">工具箱</a><a href="/zh/guides/">使用指南</a><a class="extension" href="/zh/extension/">Chrome 扩展</a><a class="script" href="/zh/userscript/">油猴脚本</a><a href="${enHref}" hreflang="en" lang="en">English</a></nav></header>
 ${body}<footer><a href="/zh/">PasteHub</a> · <a href="/zh/extension/privacy/">隐私说明</a> · <a href="/five/">五人席</a></footer></body></html>`
  mkdirSync(`dist/zh/tools/${sub}`,{recursive:true});writeFileSync(`dist/zh/tools/${sub}index.html`,page)
 }
 const zhCards=manifest.tools.map(t=>`<a class="card" href="/zh/tools${t.path}/"><h2>${esc(t.nameZh)} ↗</h2><p>${esc(t.descZh)}</p></a>`).join('')
 writeZhToolPage('',`${zhToolsTitle} | PasteHub`,zhToolsDesc,
- `<main class="wide"><h1>${zhToolsTitle}</h1><p>${esc(zhToolsDesc)}</p><p>共 ${manifest.tools.length} 个工具，全部在浏览器本地运行，无需注册或安装。<a href="/tools/" hreflang="en" lang="en">English</a></p>${zhCards}</main>`,
+ `<main class="wide"><h1>${zhToolsTitle}</h1><p>共 ${manifest.tools.length} 个工具，全部在浏览器本地运行，无需注册或安装。<a class="cta" href="/tools/?lang=zh">进入工具箱（可搜索）→</a></p><div class="grid">${zhCards}</div></main>`,
  [zhSchema({'@type':'CollectionPage',name:zhToolsTitle,description:zhToolsDesc,url:toolZh(''),inLanguage:'zh-CN',isPartOf:{'@type':'WebSite',name:'PasteHub',url:base},mainEntity:{'@type':'ItemList',numberOfItems:manifest.tools.length,itemListElement:manifest.tools.map((t,i)=>({'@type':'ListItem',position:i+1,name:t.nameZh,url:toolZh(t.path)}))}})],
  toolEn('/'),toolZh(''))
 for(const t of manifest.tools){

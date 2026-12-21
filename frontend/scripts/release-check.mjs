@@ -70,5 +70,5 @@ assert(zhToolsIndex.includes('hreflang="en" href="https://www.defu5.top/tools/"'
 for(const t of toolPages)assert(zhToolsIndex.includes(`/zh/tools${t.path}/`))
 assert(urls.includes('https://www.defu5.top/five/'))
 assert(text('zh/guides/index.html').includes('href="/five/"'))
-assert(text('zh/guides/index.html').includes('href="/zh/tools/"'))
+assert(text('zh/guides/index.html').includes('href="/tools/?lang=zh"'))
 assert.match(text('sw.js'),/offline.html/);console.log('Release assets verified:',urls.length,'pages')
