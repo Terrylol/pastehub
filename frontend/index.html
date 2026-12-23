@@ -17,6 +17,7 @@
     <link rel="manifest" href="/manifest.webmanifest" />
     <link rel="apple-touch-icon" href="/icon-180.png" />
     <title>PasteHub - Online Clipboard for Sharing Text and Images Across Devices</title>
+    <script>if ('serviceWorker' in navigator && location.protocol === 'https:') { navigator.serviceWorker.register('/sw.js').catch(function () {}); }</script>
   </head>
   <body>
     <div id="app"></div>
