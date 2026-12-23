@@ -7,7 +7,7 @@ function render(doc,url,lang,t){
  const description=doc.match(/name="description" content="([^"]+)"/)[1]
  const data={'@context':'https://schema.org','@type':'WebApplication',name:'PasteHub',url,description,inLanguage:lang,applicationCategory:'UtilitiesApplication',operatingSystem:'Web',image:base+'share-clipboard.png'}
  return doc.replace('</head>',`<script type="application/ld+json">${JSON.stringify(data)}</script></head>`)
-  .replace('<div id="app"></div>',`<div id="app"><h1>${t['Copy here.']} <em>${t['Paste anywhere.']}</em></h1><p>${t['No sign-up. No installation. Gone in 10 minutes.']}</p></div>`)
+  .replace('<div id="app"></div>',`<div id="app"><h1>${t['Copy here.']} <em>${t['Paste anywhere.']}</em></h1><p>${t['No sign-up. No installation. Gone in 10 minutes.']}</p><nav><a href="/en/guides/">Guides</a> · <a href="/en/guides/phone-to-computer/">Phone to computer</a> · <a href="/en/guides/share-screenshots-between-devices/">Screenshots</a> · <a href="/en/guides/one-time-secret-link/">One-time link</a> · <a href="/tools/">Tools</a> · <a href="/en/extension/">Chrome extension</a> · <a href="/en/userscript/">Userscript</a> · <a href="/zh/">中文</a></nav></div>`)
 }
 await writeFile('dist/index.html',render(html,base,'en',JSON.parse(await readFile('src/locales/en.json','utf8'))))
 const urls=[base]
