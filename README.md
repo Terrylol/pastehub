@@ -1,8 +1,8 @@
 # PasteHub
 
-[打开 PasteHub](https://www.defu5.top/) · [中文界面](https://www.defu5.top/zh/)
+[打开 PasteHub](https://www.defu5.top/) · [中文界面](https://www.defu5.top/zh/) · [Guides](https://www.defu5.top/guides/) · [Chrome extension](https://www.defu5.top/extension/) · [Userscript](https://www.defu5.top/userscript/)
 
-PasteHub v1.0.0 lets you move text or an image between devices using a QR code, a link or a six-character code. No sign-up. Transfers expire after ten minutes.
+PasteHub v1.0.0 lets you move text or an image between devices using a QR code, a link or a six-character code. No sign-up. Transfers expire after ten minutes. The server can read what you send, so don't use it for passwords or keys; it does not transfer files.
 
 在电脑上粘贴截图或文字，按 Ctrl / Cmd + Enter 发送。用手机扫码，或在另一台设备上输入六位取件码。选中「仅可查看一次」后，接收者须主动打开，成功后不能再次提取。接收者仍可自行保存副本。服务端可读取内容，请勿发送密码或密钥。
 
